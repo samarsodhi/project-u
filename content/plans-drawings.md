@@ -4,7 +4,7 @@ aliases: [u-drawings, builder-drawings, mep-drawings, floor-plans, drawings, b42
 tags: [u-setup, architecture, mep, hvac, electrical, plumbing, drawings]
 status: evergreen
 created: 2026-10-18
-updated: 2026-11-06
+updated: 2026-11-29
 ---
 
 [[index|← Back to Home Overview]] · [[gotchas-and-tips|Gotchas & Field Protips]]
@@ -25,6 +25,11 @@ Definitive Good-For-Construction (GFC) engineering records for Unit B-6 (B4206, 
 | **HVAC (VRV Layout)** | MEP DRAWING TOWER-B FLOOR PLAN | [hvac-b6.pdf](assets/builder-drawings/hvac-b6.pdf) | [hvac-b6.png](assets/builder-drawings/hvac-b6.png) | A3 (AutoCAD) | 2023-08-24 | 10 HP Daikin VRV, 7 IDUs, copper sizes, condensate drains |
 | **Plumbing & Sanitary** | PLUMBING TOWER-B FLOOR PLAN | [plumbing-b6.pdf](assets/builder-drawings/plumbing-b6.pdf) | [plumbing-b6.png](assets/builder-drawings/plumbing-b6.png) | A4 (2 Sheets) | 2026-04-08 | 7 plumbing shafts, DWS/MWS/FWS, soil/waste risers |
 | **Electrical & Low Voltage** | ELECTRICAL TOWER-B FLOOR PLAN | [electrical-b6.pdf](assets/builder-drawings/electrical-b6.pdf) | [electrical-b6.png](assets/builder-drawings/electrical-b6.png) | A4 (3 Sheets) | 2026-04-08 | DB, CJB, 20A geysers, 16A power drops, lighting conduits |
+| **Homz Kitchen Countertop** | Kitchen Countertop A/B/C Layout | [kitchen-slab.pdf](assets/homz-drawings/kitchen-slab.pdf) | — | PDF | 2026-11-29 | U-shaped slab: `49.62 sq ft` net (`605 mm` depth) |
+| **Homz Kitchen Tiles** | Kitchen Backsplash Zones 1–3 | [kitchen-tiles.pdf](assets/homz-drawings/kitchen-tiles.pdf) | — | PDF | 2026-11-29 | Dado zones 1–3: `62.31 sq ft` net |
+| **Homz Utility Slab** | Utility Counter & Sink Area | [utility-slab.pdf](assets/homz-drawings/utility-slab.pdf) | — | PDF | 2026-11-29 | `1,590×600` + `550×910 mm` (`15.66 sq ft` net) |
+| **Homz Kitchen Gas Pipe** | BGL Gas Pipe Elevation | [gas-pipe.pdf](assets/homz-drawings/gas-pipe.pdf) | — | PDF | 2026-11-29 | Existing `1,080/1,530 mm` → Proposed `580/1,050 mm` |
+| **Homz Common Vanity** | Common Vanity Slab & Wall Tiles | [common-vanity-countertop-and-tiles.pdf](assets/homz-drawings/common-vanity-countertop-and-tiles.pdf) | — | PDF | 2026-11-29 | Counter `980×545 mm` (`5.75 sq ft`), tiles `980×1,970 mm` (`20.78 sq ft`) |
 
 ---
 
