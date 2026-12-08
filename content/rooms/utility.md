@@ -7,13 +7,13 @@ created: 2026-11-22
 updated: 2026-12-08
 ---
 
-[[index|← Back to Home Overview]] · [[kitchen-laundry|Kitchen Spec]] · [[wardrobe-internal-storage#5-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Janitor 65:35 Internals]]
+[[index|← Back to Home Overview]] · [[kitchen-laundry|Kitchen Spec]] · [[wardrobe-internal-storage#4-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Janitor 65:35 Internals]]
 
 # Utility & Laundry Balcony (4'11" × 13'1" / 1,500 × 3,980 mm)
 
 Semi-wet laundry, ironing, and service zone off the Kitchen East wall (`D2`). Runs left-to-right along the West partition wall: **South Service Scrub Sink with Over-Sink Wall Cabinet (`1,600–2,180 mm` AFF)** $\rightarrow$ **Side-by-Side Bosch Heat-Pump Dryer + Front-Load Washer (`1,200 mm`) under a `1,220 × 665 mm` Ivory Fantasy Granite Counter (`890 mm` AFF, open wall above — zero overhead cabinets)** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit** beside door `D2`.
 
-> **Internal Storage Reference:** For the `65:35` internal partition schedule of the `560 × 520 mm` Janitor Tall Unit (Dyson V15 bay + child-safe supply shelves) and Over-Sink Cabinet, see [[wardrobe-internal-storage#5-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Wardrobe & Utility Storage §5]].
+> **Internal Storage Reference:** For the `65:35` internal partition schedule of the `560 × 520 mm` Janitor Tall Unit (Dyson V15 bay + child-safe supply shelves) and Over-Sink Cabinet, see [[wardrobe-internal-storage#4-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Wardrobe & Utility Storage §4]].
 
 Top reasons to reject common utility designs here: (1) cutting the fixed granite slab into a tapered ironing nose blocks garments from slipping underneath, traps steam condensation against cold stone, and creates a hip-strike hazard in the `835 mm` standing aisle; (2) hanging a fabric ironing wing on the Left (South) gable exposes it to haldi/grease splashes from the adjacent scrub sink (`~480 mm` away), while stowing the board *inside* the Janitor bay exposes it to damp mop odors; (3) under-counter pull-out swivel boards (`Häfele Ironfix`) add `+110 mm` height (`990 mm` AFF) and collide with the East parapet wall (`950 mm` throw vs `835 mm` aisle).
 
