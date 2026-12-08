@@ -60,7 +60,7 @@ Homz Contract `SEP2026-8287` baseline specifies **Century Maxima 18 mm** (`MR` d
 | **Airolam 1 mm `424 1D Cinnamon Hickory`** (Pg. 118) | TV unit, Dining bookshelf, KBR & KBR 2 open units, hidden door accents | `Rehau-Decor: 299P Imperial Oak` |
 | **Century 1 mm `3163 SI Beige Wool`** (Pg. 46) | MBR, KBR, KBR 2, GBR, Walk-in wardrobes & hidden doors | `Rehau-Uni: 75705 Irish Cream` |
 | **Century 1 mm `3267 SI Vintage Indigo`** (Pg. 45) | KBR (Kabir) bottom tandem drawers | `Rehau-Uni: 112121 Laguna` |
-| **Century 1 mm `158 LU Taupe`** (Pg. 24, Glossy) | Kitchen overheads/lofts, Utility tall/wall units, Common vanity | `Rehau-Uni: 112008 Peanut SHGL` |
+| **Century 1 mm `158 LU Taupe`** (Pg. 24, Glossy) | Kitchen overheads/lofts, Utility tall & over-sink cabinet, Common vanity | `Rehau-Uni: 112008 Peanut SHGL` |
 | **Century 1 mm `3174 LU Brown Sugar`** (Pg. 24, Glossy) | Kitchen base & tall appliance units | `Rehau-Uni: 110135 HGL+ Cappuccino-I` |
 | **Essential 0.8 mm `5133 SD`** | Whole-house internal carcass liner | `Rehau-Uni / Astro Décor: 8355 White Toil` |
 

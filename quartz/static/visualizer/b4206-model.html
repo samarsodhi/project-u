@@ -1895,15 +1895,14 @@ addBox(decorGroup, 0.06, 0.065, 0.24, 14.35, 2.24, 8.64, MAT.steel, {
   meta: 'Tier 2 Recommended · ₹7,500–₹9,500 (Tier 1: Häfele DCL 110 ₹4.5k)'
 });
 
-// Utility + Service Balcony (Docket p. 15 + Side-by-Side Bosch Laundry)
+// Utility + Service Balcony (Docket p. 15 + Side-by-Side Bosch Laundry + Over-Sink Cabinet)
 addBox(furnGroup, 0.56, 1.64, 0.52, 15.05, 0.90, 9.65, MAT.taupeGloss, {
-  tag: 'UTILITY · DOCKET P. 15', title: 'Utility Tall Storage & Overhead (158 LU) + Side-by-Side Bosch Laundry',
-  desc: 'Tall storage cabinet with Gold PVC skirting + wall overhead cabinet beside Kitchen door + side-by-side Bosch Serie 6 10kg washer & Serie 4 10kg heat-pump dryer + black granite service sink.',
+  tag: 'UTILITY · DOCKET P. 15', title: 'Utility Janitor Tall Unit (158 LU) + Side-by-Side Bosch Laundry',
+  desc: 'Tall janitor storage cabinet with Gold PVC skirting beside Kitchen door + open West wall above side-by-side Bosch Serie 6 10kg washer & Serie 4 10kg heat-pump dryer + South service sink with over-sink wall cabinet.',
   meta: 'Utility Width: 1500 mm · White uPVC Enclosure'
 });
 addBox(furnGroup, 0.56, 0.08, 0.52, 15.05, 0.04, 9.65, MAT.goldProfile); // Utility Tall Cabinet Gold PVC skirting
 addBox(furnGroup, 0.02, 0.26, 0.02, 14.76, 1.02, 9.84, MAT.goldProfile); // Utility vertical gold pull
-addBox(furnGroup, 0.38, 0.46, 1.18, 15.14, 1.65, 10.53, MAT.taupeGloss); // Utility 2-door wall overhead cabinet above side-by-side laundry
 // Utility Side-by-Side Bosch Serie 6 Washer (WGA254ZSIN, 600×850×600) + Serie 4 Heat-Pump Dryer (WQG2520XIN, 600×850×600)
 const laundryMeta = {
   tag: 'UTILITY · SIDE-BY-SIDE BOSCH LAUNDRY (1200×850mm)', title: 'Bosch WGA254ZSIN (10kg Washer) + WQG2520XIN (10kg Heat-Pump Dryer) Side-by-Side',
@@ -1920,6 +1919,11 @@ addBox(furnGroup, 0.55, 0.05, 0.62, 15.05, 0.84, 11.50, MAT.graniteBlack, {
   tag: 'UTILITY · SERVICE SINK & PLUMBING', title: 'Utility Black Granite Service Counter & Deep Scrub Sink',
   desc: 'Heavy-duty utility scrub sink beside side-by-side Bosch laundry; P-SHAFT-74 metered feed tested for Zoloto Art. 1040B forged brass PRV if line pressure >4.5 bar.',
   meta: '3–5mm underside capillary drip groove · DZR brass stopcocks'
+});
+addBox(furnGroup, 0.35, 0.58, 0.62, 15.15, 1.89, 11.50, MAT.taupeGloss, {
+  tag: 'UTILITY · OVER-SINK CABINET (158 LU)', title: 'Utility Over-Sink Wall Cabinet (1,600–2,180 mm AFF)',
+  desc: '18mm Century Club Prime BWP + 158 LU Taupe glossy laminate + SS 304 soft-close hinges mounted directly above the South service scrub sink (top flush at 2,180 mm AFF; clears high-arch swivel tap).',
+  meta: 'Over-Sink Storage · Zero Wall Cabinets Above Washer/Dryer'
 });
 addBox(furnGroup, 0.50, 1.45, 0.92, 15.25, 0.72, 6.92, MAT.steel, {
   tag: 'SERVICE BALCONY · HVAC', title: 'Daikin 10 HP VRV Outdoor Unit (ODU)',

@@ -3,7 +3,7 @@ title: "Wardrobe & Utility Storage"
 aliases: [ janitor-unit-storage, u-wardrobe-internals]
 tags: [u-setup, joinery, wardrobes, utility, storage]
 created: 2026-11-21
-updated: 2026-11-22
+updated: 2026-12-08
 status: evergreen
 ---
 
@@ -69,12 +69,12 @@ Balances sacred purity with visiting parents/elder guest storage (`3163 SI`, bum
 
 ---
 
-## 5. Utility Janitor Tall Unit (`560 × 520 mm`) & Laundry Overhead (`1,180 × 380 mm`)
+## 5. Utility Janitor Tall Unit (`560 × 520 mm`) & Over-Sink Cabinet
 
-Facing the Utility West wall (left-to-right: **South side-by-side Bosch Dryer/Washer (`1,200 mm`) on the Left** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit on the Right** beside Kitchen door `D2`). Strikes Homz Docket `p. 15` horizontal shelves inside the `560 mm` tall unit in favor of a **`65:35` vertical split** (`158 LU Taupe` glossy + `18 mm` BWP + SS304 hinges):
+Facing the Utility West wall (left-to-right: **South Service Scrub Sink with Over-Sink Wall Cabinet** $\rightarrow$ **Side-by-side Bosch Dryer/Washer (`1,200 mm`, open wall above — zero overhead cabinets)** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit on the Right** beside Kitchen door `D2`). Strikes Homz Docket `p. 15` horizontal shelves inside the `560 mm` tall unit and removes the wall overhead cabinet above the washer/dryer in favor of a **`65:35` vertical split** (`158 LU Taupe` glossy + `18 mm` BWP + SS304 hinges) plus a dedicated cabinet over the South sink:
 
 * **Left Tall Bay (`330 mm` clear × `1,550 mm` H):** Zero horizontal shelves. Gives the `250 mm` **Dyson V15** cleaner head clean clearance past `110°` hinge arms, with an internal `6A` dock socket + SS304 gripper strip for mop, floor wiper, and *jhadu*.
 * **Right Supply Bay (`180 mm` clear × `1,550 mm` H):** Fixed open shelves (zero pull-out runner width loss) for `1L–5L` liquid detergent jugs at waist height, Roborock pads, and `10"` RO candles; top tier (`1,300+ mm` AFF, child-safe) holds harsh cleaners.
-* **Moisture, Raised Overhead Datum & Fire-Egress Guardrails:** Include a `50 mm` top/back louvered vent for damp mops and seal the `80 mm` Gold PVC skirting to tile with neutral silicone. Mount the `1,180 × 380 × 430 mm` laundry overhead on the Left (South) at **`1,750–2,180 mm` AFF** (top flush with the `2,180 mm` Janitor loft datum), pairing it with the **tuck-away SS304 wardrobe rail** at `1,685 mm` AFF (`2× 180°` fold-flat wall swing arms + `1,000 mm` crossbar in Tier 1, or flip-up magnetic U-rail in Tier 2; `795 mm` net hanging drop for `35` hangers with zero overhead door clash) and external South-wall mesh ironing board dock (see [[rooms/utility|Utility & Laundry Balcony]]). Mount the **8" SS316 wire cutter** by the bedroom corridor egress window (not inside the Utility cabinet).
+* **Over-Sink Wall Cabinet, Open Laundry Wall & Fire-Egress Guardrails:** Include a `50 mm` top/back louvered vent for damp mops and seal the `80 mm` Gold PVC skirting to tile with neutral silicone. Omit wall cabinets above the side-by-side washer/dryer so the open West wall carries the **tuck-away SS304 wardrobe rail** at `1,685 mm` AFF (`2× 180°` fold-flat wall swing arms + `1,000 mm` crossbar; `795 mm` net hanging drop for `35` hangers) alongside the external South-wall mesh ironing board dock (see [[rooms/utility|Utility & Laundry Balcony]]). Mount a single **Over-Sink Wall Cabinet** (`~900 × 350 × 580 mm`, `18 mm` BWP + `158 LU Taupe` glossy + `SS 304` soft-close hinges) directly above the South service scrub sink at **`1,600–2,180 mm` AFF** (top flush with the `2,180 mm` Janitor loft datum; clears the high-arch tap and bucket filling). Mount the **8" SS316 wire cutter** by the bedroom corridor egress window (not inside the Utility cabinet).
 
 ![Utility Janitor Tall Unit & Side-by-Side Laundry Scheme](assets/decor/utility-janitor-internal.png)
