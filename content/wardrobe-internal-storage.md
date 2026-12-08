@@ -29,19 +29,7 @@ Pairs symmetric shelf cubbies on the left with `2×` wide parallel hanging rods 
 
 ---
 
-## 2. BR-01 Study & Guest Room — South Wardrobe (`1,560 + 420 mm` × `580 × 2,450 mm`)
-
-Pairs `2×` parallel hanging in the West bay with a full-width guest/study hybrid in the East bay (`3163 SI` + `424 1D` East bookshelf):
-
-* **West Bay (`780 mm` W):** **2× Full-Width `750 mm` Stacked Hanging Rods** (`~750 mm` upper + `~690 mm` lower clear drop) for shirts and seasonal overflow.
-* **East Bay (`780 mm` W, Hybrid):** **1× high rod** (`~950 mm` drop for guest jackets/long shirts) + **`2×` adjustable `32 mm`-pin shelves** below for guest folded clothes, extra pillows, study reams, and tech cases (no vertical divider).
-* **Single `460 mm` External Drawer-in-a-Drawer (`2×` bays):** Clean single `460 mm` front outside; hidden `150 mm` inner trays hold guest towels (West) and optional keyed-lock deeds/passports/SSDs (East) above deep `~240 mm` boxes for queen sofa-bed sheets and router/UPS cords. See [[rooms/study-guest-room]].
-
-![BR-01 Study & Guest Wardrobe Internal Scheme](assets/decor/wardrobe-internal-br01.png)
-
----
-
-## 3. BR-03 Home Gurudwara (`GBR-2`) — West 5-Bay Run (`2,320 × 580 × 2,450 mm`)
+## 2. BR-03 Home Gurudwara (`GBR-2`) — West 5-Bay Run (`2,320 × 580 × 2,450 mm`)
 
 Balances sacred purity with visiting parents/elder guest storage (`3163 SI`, bumped to `580 mm` carcase depth + center `480 mm` warm-gold tinted-glass bay, Docket `p. 30`):
 
@@ -53,7 +41,7 @@ Balances sacred purity with visiting parents/elder guest storage (`3163 SI`, bum
 
 ---
 
-## 4. Utility Janitor Tall Unit (`560 × 520 mm`) & Over-Sink Cabinet
+## 3. Utility Janitor Tall Unit (`560 × 520 mm`) & Over-Sink Cabinet
 
 Facing the Utility West wall (left-to-right: **South Service Scrub Sink with Over-Sink Wall Cabinet** $\rightarrow$ **Side-by-side Bosch Dryer/Washer (`1,200 mm`, open wall above — zero overhead cabinets)** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit on the Right** beside Kitchen door `D2`). Strikes Homz Docket `p. 15` horizontal shelves inside the `560 mm` tall unit and removes the wall overhead cabinet above the washer/dryer in favor of a **`65:35` vertical split** (`158 LU Taupe` glossy + `18 mm` BWP + SS304 hinges) plus a dedicated cabinet over the South sink:
 
