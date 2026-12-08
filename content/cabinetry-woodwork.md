@@ -4,7 +4,7 @@ aliases: [u-setup-joinery, joinery-setup, joinery, u-joinery, millwork-hardware,
 tags: [u-setup, joinery, millwork, hardware, wardrobes]
 status: evergreen
 created: 2026-10-10
-updated: 2026-10-31
+updated: 2026-12-08
 ---
 
 [[index|← Back to Home Overview]]
@@ -48,6 +48,21 @@ Master hardware schedule for all bedroom wardrobes and built-in casegoods. Sourc
 | **BR-02 Kabir** | Mid Swing Shutters (Alternative) | **[Aesthetic Exception]** [Look Mumma Elephant Wooden Handles](https://www.google.com/search?q=Look+Mumma+Elephant+Wooden+Handles) (₹399 ea) | Carved Acacia Wood | 96mm CC dual-bolt (locks out adult 256mm CC without patching) | 2 |
 | **BR-02 Kabir** | Bottom Tandem Drawers | **[Recommended]** [Mantara W-0024 Elephant Knob](https://www.mantara.in/products/mantara-w-0024-elephant) (₹649 ea) | Solid Natural Beech Wood | 50mm Ø × 28mm P (Single Point) | 4 |
 | **BR-02 Kabir** | Top Lofts (550mm) | Touch Latch (Included) | Concealed / Internal | Push-to-Open Mechanical | 3 |
+
+---
+
+## Locked Laminate & Edge-Banding Schedule (8-Dec-2026 2D Docket, p. 30)
+
+Homz Contract `SEP2026-8287` baseline specifies **Century Maxima 18 mm** (`MR` dry / `BWP` wet) carcasses, **18 mm HDHMR** shutters, **20× `DSTF2-HD` door stiffeners**, **2× `EBCO DC 1002` (85 kg)** concealed hidden-door closers, and **2× `EBCO ASGS-15-AT`** wardrobe vents (MBR & KBR).
+
+| Laminate Code & Brand | Application Zones | Matched Edge Banding (2D p. 30) |
+| :--- | :--- | :--- |
+| **Airolam 1 mm `424 1D Cinnamon Hickory`** (Pg. 118) | TV unit, Dining bookshelf, KBR & KBR 2 open units, hidden door accents | `Rehau-Decor: 299P Imperial Oak` |
+| **Century 1 mm `3163 SI Beige Wool`** (Pg. 46) | MBR, KBR, KBR 2, GBR, Walk-in wardrobes & hidden doors | `Rehau-Uni: 75705 Irish Cream` |
+| **Century 1 mm `3267 SI Vintage Indigo`** (Pg. 45) | KBR (Kabir) bottom tandem drawers | `Rehau-Uni: 112121 Laguna` |
+| **Century 1 mm `158 LU Taupe`** (Pg. 24, Glossy) | Kitchen overheads/lofts, Utility tall/wall units, Common vanity | `Rehau-Uni: 112008 Peanut SHGL` |
+| **Century 1 mm `3174 LU Brown Sugar`** (Pg. 24, Glossy) | Kitchen base & tall appliance units | `Rehau-Uni: 110135 HGL+ Cappuccino-I` |
+| **Essential 0.8 mm `5133 SD`** | Whole-house internal carcass liner | `Rehau-Uni / Astro Décor: 8355 White Toil` |
 
 ---
 
