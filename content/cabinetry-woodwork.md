@@ -11,7 +11,7 @@ updated: 2026-12-08
 
 # Cabinetry & Woodwork
 
-Definitive material schedule for fixed millwork substrates and bedroom wardrobe hardware executed by Homz Interio. Scan every delivered sheet with the CenturyPromise app to eliminate commercial-grade substitution. See [[wardrobe-internal-storage|Wardrobe & Utility Storage]] for bay-by-bay shelf, hanging, and janitor layouts.
+Definitive material schedule for fixed millwork substrates and bedroom wardrobe hardware executed by Homz Interio. Scan every delivered sheet with the CenturyPromise app to eliminate commercial-grade substitution.
 
 ---
 
@@ -74,3 +74,4 @@ Homz Contract `SEP2026-8287` baseline specifies **Century Maxima 18 mm** (`MR` d
 * **Hidden Door Cladding & Acoustic Seals (BR-01 & BR-03):** Clad the 40 mm Puja and Linen Store hidden doors strictly with **6.0 mm calibrated BWP plywood + 1.0 mm laminate** (total 47 mm thickness; ban 18 mm ply cladding which creates a binding 59 mm slab) hung on 4× SS304 ball-bearing hinges. Mortise automatic drop-down acoustic bottom door seals (**Häfele / Planet**, -42 dB rating) into the bottom rail of BR-01 (Study) and BR-03 (Gurudwara) to block Living Room noise across the 15 mm floor undercut.
 * **Fire Sprinkler Clashes (Wardrobes Take Priority):** Never compromise wardrobe dimensions or notch loft shutters around clashing sprinkler heads. Keep lofts full-height and have FM relocate the sprinkler into the open ceiling/walkway (confirmed ₹5,000 FM fee); carpenters are strictly prohibited from touching fire lines.
 * **Loft Hardware Prohibition & Push Mechanism Standard (All Rooms):** Surface handles or knobs are strictly prohibited on loft cabinets in all rooms (Master Suite, BR-01 Study, BR-02 Kabir, BR-03 Gurudwara, and Kitchen overheads). All loft shutters must be fitted exclusively with concealed mechanical push-to-open touch latches (Blum TIP-ON mechanical or Häfele push latch) to preserve seamless monolithic elevations without visual clutter at the ceiling datum.
+* **Wardrobe Internal Carcass Redlines (All Rooms):** (1) Leave `550 mm` top lofts unobstructed inside (zero vertical dividers) so `28"–30"` suitcases slide in flat; (2) drill `32 mm` metal shelf-pin holes instead of nailing fixed shelves; (3) reject pull-out wire trouser/saree racks in favor of velvet hangers and deep undermount drawers; (4) split `900+ mm` bays vertically inside (`~460–480 mm` spans) so `18 mm` shelves never bow under denim.

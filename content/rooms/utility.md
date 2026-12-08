@@ -7,13 +7,11 @@ created: 2026-11-22
 updated: 2026-12-08
 ---
 
-[[index|← Back to Home Overview]] · [[kitchen-laundry|Kitchen Spec]] · [[wardrobe-internal-storage#2-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Janitor 65:35 Internals]]
+[[index|← Back to Home Overview]] · [[kitchen-laundry|Kitchen Spec]]
 
 # Utility & Laundry Balcony (4'11" × 13'1" / 1,500 × 3,980 mm)
 
 Semi-wet laundry, ironing, and service zone off the Kitchen East wall (`D2`). Runs left-to-right along the West partition wall: **South Service Scrub Sink with Over-Sink Wall Cabinet (`1,600–2,180 mm` AFF)** $\rightarrow$ **Side-by-Side Bosch Heat-Pump Dryer + Front-Load Washer (`1,200 mm`) under a `1,220 × 665 mm` Ivory Fantasy Granite Counter (`890 mm` AFF, open wall above — zero overhead cabinets)** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit** beside door `D2`.
-
-> **Internal Storage Reference:** For the `65:35` internal partition schedule of the `560 × 520 mm` Janitor Tall Unit (Dyson V15 bay + child-safe supply shelves) and Over-Sink Cabinet, see [[wardrobe-internal-storage#2-utility-janitor-tall-unit-560--520-mm--over-sink-cabinet|Wardrobe & Utility Storage §2]].
 
 Top reasons to reject common utility designs here: (1) cutting the fixed granite slab into a tapered ironing nose blocks garments from slipping underneath, traps steam condensation against cold stone, and creates a hip-strike hazard in the `835 mm` standing aisle; (2) hanging a fabric ironing wing on the Left (South) gable exposes it to haldi/grease splashes from the adjacent scrub sink (`~480 mm` away), while stowing the board *inside* the Janitor bay exposes it to damp mop odors; (3) under-counter pull-out swivel boards (`Häfele Ironfix`) add `+110 mm` height (`990 mm` AFF) and collide with the East parapet wall (`950 mm` throw vs `835 mm` aisle).
 
@@ -44,3 +42,15 @@ Top reasons to reject common utility designs here: (1) cutting the fixed granite
    * **Tuck-Away SS304 Rail (`1,685 mm` AFF on Open Wall):** Anchor `2× 280 mm` SS304 `180°` fold-flat wall swing arms directly to the open West masonry wall at `1,685 mm` AFF with the `1,000 mm` clip-in crossbar (`795 mm` net hanging drop above the `890 mm` granite counter). When deployed, the rail sits `255 mm` from the West wall so `440 mm` shirt shoulders stay `190 mm` inside the `665 mm` counter edge; when unused, it folds flat to `25 mm`.
 2. **Slab Depth (`665 mm` vs. Homz `600 mm`) & Area (`15.66 sq ft` Net):** The `Bosch WQG2520XIN` dryer (`613 mm` body + rear hose/plug) requires a `665 mm` deep granite top, leaving an `835 mm` clear standing aisle inside the `1,500 mm` wide Utility. Homz [utility-slab.pdf](../assets/homz-drawings/utility-slab.pdf) specifies `1,590 × 600 mm` (`10.27 sq ft`) + `550 × 910 mm` sink area (`5.39 sq ft`) = **`15.66 sq ft` net** (`~18.00 sq ft` w/ 15% wastage); confirm `665 mm` depth on the washer/dryer run before stone cutting. Core a `60 × 150 mm` rear right grommet slot so 16A plugs and the cold-water angle valve remain reachable from above.
 3. **South-Wall Utility Scrub Sink (`P-SHAFT-61`) & Washer Plumbing (`P-SHAFT-74`):** Retain the dedicated **South-wall Utility service sink** (separate from the Kitchen sink) for heavy cookware scrubbing, bucket filling, and hand-washing; upgrade to a `110 mm` SS304 deep basket strainer, rigid PVC P-trap, and DZR brass stopcock + `360°` high-arch swivel tap. Fit a 20-bar burst-rated SS304 braided inlet hose and inline polyphosphate scale cartridge strictly on the cold-water feed of the `Bosch WGA254ZSIN` washer. Test `P-SHAFT-74` metered feed pressure and install a `Zoloto Art. 1040B` forged brass PRV only if static pressure exceeds `4.5 bar` ([[gotchas-and-tips#1-plumbing-hydrostatic-pressure--wet-services]]).
+
+---
+
+## 3. Janitor Tall Unit (`560 × 520 mm`) `65:35` Internal Storage
+
+Strikes Homz Docket `p. 15` horizontal shelves inside the North `560 × 520 mm` tall unit beside door `D2` in favor of a **`65:35` vertical split** (`158 LU Taupe` glossy + `18 mm` BWP + `SS 304` soft-close hinges):
+
+* **Left Tall Bay (`330 mm` clear × `1,550 mm` H):** Zero horizontal shelves. Gives the `250 mm` **Dyson V15** cleaner head clean clearance past `110°` hinge arms, with an internal `6A` dock socket + SS304 gripper strip for mop, floor wiper, and *jhadu*.
+* **Right Supply Bay (`180 mm` clear × `1,550 mm` H):** Fixed open shelves (zero pull-out runner width loss) for `1L–5L` liquid detergent jugs at waist height, Roborock pads, and `10"` RO candles; top tier (`1,300+ mm` AFF, child-safe) holds harsh cleaners.
+* **Moisture & Fire-Egress Guardrails:** Include a `50 mm` top/back louvered vent for damp mops and seal the `80 mm` Gold PVC skirting to tile with neutral silicone. Mount the **8" SS316 wire cutter** by the bedroom corridor egress window (not inside the Utility cabinet).
+
+![Utility Janitor Tall Unit & Side-by-Side Laundry Scheme](../assets/decor/utility-janitor-internal.png)

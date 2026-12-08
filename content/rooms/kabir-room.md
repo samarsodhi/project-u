@@ -4,7 +4,7 @@ aliases: [rooms-br02, br-02, kabirs-room, u-br02]
 tags: [u-setup, rooms, kids-room, study]
 status: evergreen
 created: 2026-10-10
-updated: 2026-11-21
+updated: 2026-12-08
 ---
 
 [[index|← Back to Home Overview]]
@@ -37,39 +37,14 @@ Dedicated study, reading, and creative play space for Kabir (age 6, Grade 1 at K
 
 ---
 
-## [Suggestions] Vastu-Compliant Room Layout
+## East Wardrobe Internal Storage (`2,450 + 750 mm` Niche × `580 × 2,450 mm`)
 
-Configured layout: SE entrance door, NW washroom door, NE wardrobe, North wall desk (right of window), and NW reading nook:
+Pairs symmetric shelf cubbies on the left with `2×` wide parallel hanging rods on the right (`3163 SI` + `3267 SI` Indigo drawers + `424 1D` North book niche beside the desk):
 
-* **Sleep Alignment (South Wall, Head to East):** Daybed with pull-out guest trundle lined along South wall, buffered from the SE entrance door swing by a 30 cm privacy wing. Kabir sleeps with head strictly to the East (classical student bio-rhythm alignment) and feet pointing West.
-* **Study Alignment (North Wall, Right of Window):** Magari / Alankaram Solid Ash/Teak Step-Height Desk (or IKEA BERGLÄRKA) lined against the solid North wall to the right of the window. Kabir sits facing North. Glare-free North daylight enters over his left shoulder without hand shadows. School worksheets and printing are managed centrally from [[study-guest-room]] to keep Kabir's desk and wardrobe niche free of cords and ink.
-* **Reading Nook (North-West, Left of Window):** Low-profile IKEA KOMPISHÄNG tri-fold pouffe/mattress positioned in the NW zone by the glazing. Natural reading light; preserves clear 900 mm walk to NW washroom door.
-* **Wardrobe (North-East, Along East Wall):** Homz full-length East run (shutters open West) with leftmost North open book niche beside desk, 4 indigo base tandem drawers, and push-to-open top lofts per matrix above.
+* **Zero Internal Drawers Behind Doors:** `4×` external `3267 SI` Vintage Indigo drawers (`0–520 mm` AFF) on `40 kg` synchronized runners sit at kid height, avoiding door-clash damage.
+* **North Bay (Left, `1,225 mm` W):** **Symmetric `2×4` Shelf Grid** (`2` equal `580 mm` columns × `4` matching tiers at `~345 mm` pitch) for pressed clothes, toys, board games, and a lower-right school backpack cubby.
+* **South Bay (Right, `1,225 mm` W):** **2× Full-Width `1,200 mm` Stacked Hanging Rods** (one below the other, `~690 mm` clear each) with a center ceiling-hook rod bracket so heavy loads never bow.
 
 ![Kabir Wardrobe Locked North Niche](../assets/decor/kabir-wardrobe-final-north-niche.png)
-* **Activity Zone & World Map (South Wall Above Daybed):** Clear floor area in South-West for play and movement; Woodsify 3D Birch World Map (150×90 cm) mounted directly on cured **South wall** Royale paint above the daybed (20 cm clear of East Henka sconce) via factory double-sided foam tape + pea-sized neutral silicone dabs (no 6mm BWP ply backer).
-* **Circadian & Task Lighting:** 2× 3000K deep-recessed CRI 95+ COB spots in circulation paths (never over pillows) + 1× 3000K CRI 90+ gimbal spot grazing the South wall 3D World Map ([[lighting-ambience]]). Task lamp on rear-left of North desk ($\ge 650\text{ mm}$ niche clearance if tilting); floor or wall reading lamp in NW nook + 1× 2700K headboard sconce at East end of South daybed; 2700K indirect bedtime strip (`Aqara LED Strip T1` via M3) with 20-min fade-to-off.
-* **Clear North & Brahmasthan:** Central room floor remains 100% open and unweighted for free circulation.
 
-```
-                                      [ NORTH ]
-[WASH-         [ North Glazing / Window ]             [ North Wall (Right of Window) ]
- ROOM] +-------------------------------------------------------------------------+
- (Door)| [ NW Reading Nook ]                          [ Study Station ]          |
-| IKEA KOMPISHÄNG Pouffe                       Solid Ash / BERGLÄRKA |
-       | Natural reading light                        KABIR SITS FACING NORTH    | [NE Wardrobe]
-       | (Clear NW door walk)                         (Window to his left)       | Homz 70/20/10
-       |                                                                         | Length on East
-[WEST] |                                                                         | (Shutters West)
-       |                                                                         | [EAST]
-|  |
-| [ BRAHMASTHAN / OPEN CENTER ] |
-| Generous open central floor |
-|  |
-| [ SW Activity Zone ]           [ Daybed / Sleeper ] |
-| Open play & movement floor     Daybed with Trundle  [ SE Entrance Door] |
-|                                3D World Map (South) (Clear entry swing) |
-| Feet point West |
-       +-------------------------------------------------------------------------+
-                                      [ SOUTH ]
-```
+![BR-02 Kabir East Wardrobe Internal Scheme](../assets/decor/wardrobe-internal-kbr.png)
