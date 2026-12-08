@@ -29,19 +29,7 @@ Pairs symmetric shelf cubbies on the left with `2×` wide parallel hanging rods 
 
 ---
 
-## 2. BR-03 Home Gurudwara (`GBR-2`) — West 5-Bay Run (`2,320 × 580 × 2,450 mm`)
-
-Balances sacred purity with visiting parents/elder guest storage (`3163 SI`, bumped to `580 mm` carcase depth + center `480 mm` warm-gold tinted-glass bay, Docket `p. 30`):
-
-* **Center Glass Bay (`480 mm` W):** Silicone-gasketed `5 mm` toughened glass with `2700K` LED wash for Gutka Sahibs, silk Rumala Sahib, Chaur Sahib, and ceremonial vessels.
-* **Left 2-Door Bay (`920 mm` W, Split `2× 450 mm` Sacred Textiles):** Center vertical divider (`~450 mm` spans per Redline #4) + `100%` deep shelving (no rod) for Rumala Sahib, Chandoa, Khes, dhurries, and bottom Sangat *gaddis*/trays, plus dedicated shelves for clean visitor *patkas/ramals* and brass/jot supplies.
-* **Right 2-Door Bay (`920 mm` W, Spare Clothes & Misc):** Top open shelf (`300 mm` H) for spare pillows/blankets, `1×` hanging rod (`950 mm` drop) for coats/guest clothes, `2×` flush internal side-by-side drawers (`250 mm` H) with **`25 mm` outer hinge-clearance fillers** (clean exterior aesthetic, zero door-hinge clash), and a `400 mm` open bottom bay for boxes or cabin bags. See [[rooms/home-gurudwara]].
-
-![BR-03 Home Gurudwara West Wardrobe Internal Scheme](assets/decor/wardrobe-internal-br03.png)
-
----
-
-## 3. Utility Janitor Tall Unit (`560 × 520 mm`) & Over-Sink Cabinet
+## 2. Utility Janitor Tall Unit (`560 × 520 mm`) & Over-Sink Cabinet
 
 Facing the Utility West wall (left-to-right: **South Service Scrub Sink with Over-Sink Wall Cabinet** $\rightarrow$ **Side-by-side Bosch Dryer/Washer (`1,200 mm`, open wall above — zero overhead cabinets)** $\rightarrow$ **North `560 × 520 mm` Janitor Tall Unit on the Right** beside Kitchen door `D2`). Strikes Homz Docket `p. 15` horizontal shelves inside the `560 mm` tall unit and removes the wall overhead cabinet above the washer/dryer in favor of a **`65:35` vertical split** (`158 LU Taupe` glossy + `18 mm` BWP + SS304 hinges) plus a dedicated cabinet over the South sink:
 
