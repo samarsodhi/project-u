@@ -45,6 +45,4 @@ Aligned to Homz 8-Dec 2D (`pp. 17–18`: `50` filler + `440` LED Cinnamon Hickor
 * **Left Bay (`880 mm` W × `1,790 mm` H):** **5-Tier Adjustable Shelf Grid** (`2` equal `~415 mm` columns on `32 mm` shelf pins): 3 tighter upper tiers (`~315 mm` pitch) for folded tees/shorts above 2 taller lower tiers (`~380` & `450 mm`) at Kabir's reach for board games, Lego bins, and school bag.
 * **Right Bay (`880 mm` W × `1,790 mm` H):** **Full-Height Double-Hang (`1,760 mm` Linear Rod, No Top Shelf)** — deleting the top shelf (`650 mm` loft sits directly above) unlocks two adult-grade drops: **Upper rod at `2,020 mm` AFF** (`810 mm` drop; jackets, ethnic wear, hoodies, spare uniforms) + **removable lower rod at `1,210 mm` AFF** (`800 mm` drop; Kabir's daily uniform reach + `~300 mm` floor clearance underneath for 2 slide-in Lego/sports bins age 6–10). Spec **`30 × 15 mm` heavy-duty oval aluminum/SS rods + metal end flanges** and full `32 mm` pin holes in both bays.
 
-![Kabir Wardrobe Locked North Niche](../assets/decor/kabir-wardrobe-final-north-niche.png)
-
 ![BR-02 Kabir East Wardrobe Internal Scheme](../assets/decor/wardrobe-internal-kbr.png)
