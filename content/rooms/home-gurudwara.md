@@ -4,7 +4,7 @@ aliases: [rooms-br03, br-03, gurudwara-room, baba-ji-room, u-br03]
 tags: [u-setup, rooms, sacred, gurudwara]
 status: evergreen
 created: 2026-10-10
-updated: 2026-11-21
+updated: 2026-12-11
 ---
 
 [[index|← Back to Home Overview]]
@@ -33,3 +33,7 @@ Dedicated sacred space for the Prakash of Sri Guru Granth Sahib Ji. Designed wit
 * **Mid Swing Shutters (×4):** [Spruce & Pop Claro Solid Brass Pull](https://spruceandpop.com/products/claro-antique-brass-knurled-cabinet-drawer-knob-and-handle) in **Brushed Warm Gold PVD** (256mm CC / 295mm Total Length, ₹2,275 ea). Through-bolted with M4 machine screws into 18mm BWP ply.
 * **Center Glass Display Shutter (×1):** Integrated slim warm gold anodized aluminum profile edge pull (integrated extrusion, zero surface bolt).
 * **Top Lofts (×5):** Tip-On mechanical touch-latches (strictly zero surface handles across all rooms).
+
+### Chandoya Canopy Ceiling Hooks (Owner-Supplied, Installed by Homz)
+* **Hardware Spec:** Buy **4× `150 mm` long SS304 or solid brass threaded eye-bolts (M8/M10) with concrete anchor fasteners** (e.g., Fischer). Reject standard `50 mm` short ceiling screw hooks — `GBR` has a **`100 mm` gypsum false ceiling drop** (2D p. 29), so short hooks cannot reach from the concrete RCC slab down through the gypsum board.
+* **Anchoring & Placement:** Anchor all 4 hooks directly into the **concrete RCC slab** (never into gypsum board) in a `~4 ft × 3 ft` rectangle centered over the Palki Sahib zone (`~1/5` from East wall). Mark the exact 4 coordinates on site with Anjana before gypsum framing starts.
