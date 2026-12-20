@@ -4,7 +4,7 @@ aliases: [u-drawings, builder-drawings, mep-drawings, floor-plans, drawings, b42
 tags: [u-setup, architecture, mep, hvac, electrical, plumbing, drawings]
 status: evergreen
 created: 2026-10-18
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 [[index|← Back to Home Overview]] · [[gotchas-and-tips|Gotchas & Field Protips]]
@@ -30,9 +30,9 @@ Definitive Good-For-Construction (GFC) engineering records for Unit B-6 (B4206, 
 | **Homz Utility Slab** | Utility Counter & Sink Area | [utility-slab.pdf](assets/homz-drawings/utility-slab.pdf) | — | PDF | 2026-11-29 | `1,590×600` + `550×910 mm` (`15.66 sq ft` net) |
 | **Homz Kitchen Gas Pipe** | BGL Gas Pipe Elevation | [gas-pipe.pdf](assets/homz-drawings/gas-pipe.pdf) | — | PDF | 2026-11-29 | Existing `1,080/1,530 mm` → Proposed `580/1,050 mm` |
 | **Homz Common Vanity** | Common Vanity Slab & Wall Tiles | [common-vanity-countertop-and-tiles.pdf](assets/homz-drawings/common-vanity-countertop-and-tiles.pdf) | — | PDF | 2026-11-29 | Counter `980×545 mm` (`5.75 sq ft`), tiles `980×1,970 mm` (`20.78 sq ft`) |
-| **Homz 2D Sign-Off Docket** | Mr. Samar Sodhi (2D Drawings) | Google Drive (`Homzinterio/Dockets/`) · Extracted Ref | — | PDF (30 pp) | 2026-12-08 | Elevations, internals, cutouts, FC (`300mm` social / `100mm` beds, `200mm` curtain cutouts), Rehau EB list |
-| **Homz Renders & Materials** | Mr. Samar Sodhi (Renders & Materials) | Google Drive (`Homzinterio/Dockets/`) | — | PDF (41 pp) | 2026-12-08 | Room 3D renders, swatch sheets, FC renders, `Essential 5133 SD` internal liner |
-| **Homz Contract Quote** | Quote (`SEP2026-8287`, Contract) | Google Drive (`Homzinterio/Quotes/`) | — | PDF (34 pp) | 2026-12-08 | `₹21,13,607.14` payable, BoQ, hardware, services, payment plan, T&Cs |
+| **Homz 2D Sign-Off Docket** | Mr. Samar Sodhi (2D Drawings) `(2)` | Google Drive (`Homzinterio/Dockets/`) · Extracted Ref | — | PDF (30 pp) | 2026-12-20 | Elevations, TV Black Gola/flap, Utility `450+20` janitor, Kitchen `600+20` tall, Kabir 10-cubby bay, MBR `250 mm` `SD2` pelmet, Rehau EB |
+| **Homz Renders & Materials** | Mr. Samar Sodhi (3D Renders & Materials) `(2)` | Google Drive (`Homzinterio/Dockets/`) · Extracted Ref | — | PDF (41 pp) | 2026-12-20 | Room 3D renders, swatch sheets, Roborock & 10-appliance spec sheet, FC renders, `Essential 5133 SD` liner |
+| **Homz Contract Quote** | Quote (`SEP2026-8287`, Contract `- 2`) | Google Drive (`Homzinterio/Quotes/`) · Extracted Ref | — | PDF (34 pp) | 2026-12-20 | **`₹20,88,990.58`** payable (GST waived), BoQ, hardware, services, payment plan, T&Cs |
 
 ---
 

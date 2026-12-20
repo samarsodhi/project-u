@@ -4,7 +4,7 @@ aliases: [u-setup-joinery, joinery-setup, joinery, u-joinery, millwork-hardware,
 tags: [u-setup, joinery, millwork, hardware, wardrobes]
 status: evergreen
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-20
 ---
 
 [[index|← Back to Home Overview]]
@@ -51,9 +51,9 @@ Master hardware schedule for all bedroom wardrobes and built-in casegoods. Sourc
 
 ---
 
-## Locked Laminate & Edge-Banding Schedule (8-Dec-2026 2D Docket, p. 30)
+## Locked Laminate & Edge-Banding Schedule (20-Dec-2026 2D Docket, p. 30)
 
-Homz Contract `SEP2026-8287` baseline specifies **Century Maxima 18 mm** (`MR` dry / `BWP` wet) carcasses, **18 mm HDHMR** shutters, **20× `DSTF2-HD` door stiffeners**, **2× `EBCO DC 1002` (85 kg)** concealed hidden-door closers, and **2× `EBCO ASGS-15-AT`** wardrobe vents (MBR & KBR).
+Homz Contract `SEP2026-8287` (20-Dec-2026 `- 2`; see reference/homz-2d-drawings-reference & reference/homz-3d-renders-reference) specifies **Century Maxima 18 mm** (`MR` dry / `BWP` wet) carcasses, **18 mm HDHMR** shutters, **20× `DSTF2-HD` door stiffeners**, **2× `EBCO DC 1002` (85 kg)** concealed hidden-door closers, **1× Matte Black Gola (`BL/SF`)** on TV unit, and **4× `EBCO ASGS-15-AT`** vents (`2` wardrobe + `2` utility).
 
 | Laminate Code & Brand | Application Zones | Matched Edge Banding (2D p. 30) |
 | :--- | :--- | :--- |

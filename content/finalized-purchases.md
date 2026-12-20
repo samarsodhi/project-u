@@ -4,14 +4,14 @@ aliases: [ u- u-purchases, finalized-appliances-av]
 tags: [u-setup, procurement, appliances, av]
 status: evergreen
 created: 2026-10-19
-updated: 2026-11-07
+updated: 2026-12-20
 ---
 
 [[index|← Back to Home Overview]] · [[kitchen-laundry]] · [[audio-entertainment]]
 
 # Finalized Purchases
 
-Locked high-ticket hardware commitments for Unit B4206. Total procurement envelope across these 9 units is **₹4,58,924** (GST-inclusive, including ₹85,004 owned Sonos Arc Ultra delivered Oct 21; net new cash procurement is **₹3,73,920** across 8 appliances including LG PuriCare WW184ETB at ₹28,990, Häfele Domino pair at ₹53,000, and Bosch Serie 6 XXL KDN86AID0I fridge at ₹1,08,000 retail benchmark).
+Locked high-ticket hardware commitments for Unit B4206. Total procurement envelope across these 9 units is **₹4,59,934** (GST-inclusive, including ₹85,004 owned Sonos Arc Ultra delivered Oct 21; net new cash procurement is **₹3,74,930** across 8 appliances including LG PuriCare WW184ETB at ₹28,990, Häfele Domino pair at ₹53,000, and Bosch Serie 6 XXL KDN86AID0I fridge at ₹1,08,000 retail benchmark).
 
 Top reasons to reject or alter any of these selections:
 1. Site dimension mismatches (e.g. lift opening narrower than crate, or countertop cutout lacking radiused stress relief).
@@ -25,7 +25,7 @@ Top reasons to reject or alter any of these selections:
 | Domain & Item | Model & Key Specifications | Locked Price (INR) | Primary Source | Top Failure Mode & Site Reality |
 | :--- | :--- | :--- | :--- | :--- |
 | **TV Soundbar (Drawing)** | **Sonos Arc Ultra**<br>Sound Motion 9.1.4 Atmos, eARC *(Owned & Delivered Oct 21, 2026)* | ₹85,004 (Owned) | Amazon India (Delivered) | Unit is 1,178 mm wide. Requires $\ge 1.2\text{ m}$ console deck span and $\ge 150\text{ mm}$ clearance below TV for upward drivers. Run HDMI via 50mm in-wall conduit. |
-| **Study & Home Office Printer** | **Brother HL-L2440DW**<br>Dual-Band Wi-Fi (2.4/5 GHz), AirPrint, Auto-Duplex Monochrome Laser, 30 ppm, 3,000-page inbox toner | ₹14,990 | [Amazon.in](https://www.amazon.in/dp/B0D86RH9K2) | Connects wirelessly over 5 GHz Wi-Fi / AirPrint (model has Wi-Fi + USB 2.0 only, zero RJ45 port). Plug directly into a dedicated 6A wall socket in Study BR-01; **never plug into a UPS battery backup** (920W halogen fuser spike trips UPS overloads). |
+| **Study & Home Office Printer** | **Brother HL-B2180DWB** *(Locked per `dekho`; target ≤ ₹16,990, fallback `HL-L2440DW` if > ₹17,500)*<br>Compact `356 × 360 × 183 mm`, Ethernet (RJ45) + Dual-Band Wi-Fi (2.4/5 GHz) + AirPrint, Auto-Duplex Monochrome Laser, 34 ppm, 128 MB RAM, 2,600-page `TN-B021` Toner Box (₹1,050 OEM / ₹0.40 per page) | ₹16,000 | [Brother India](https://www.brother.in/) / [Amazon.in](https://www.amazon.in/s?k=Brother+HL-B2180DWB) / Authorized Dealers | Fits `400 × 400 mm` Study BR-01 side stand clear of NE door; keep out of Kabir's sleeping room (BR-02). Plug directly into a dedicated 6A wall socket (**never a UPS battery outlet**: 920 W fuser spike trips UPS). Prefer wired `LAN 3` Ethernet or static DHCP lease on Flint 2 to stop AirPrint sleep drops; enable `Continue Mode` and disable auto-firmware updates on Day 1. Defer purchase to move-in week. |
 | **Hob (Hybrid)** | **Häfele Domino Pair**<br>Altius FS 230 30cm Gas (Sabaf brass burners) + Bella / Nero 30 30cm Induction (Schott Ceran)<br>*(Locked Owner Exception / Sticky; 63.4 composite efficiency, saves ₹42,000 over Bosch Domino)* | ₹53,000 | Häfele Brand Store / Authorized Dealer | Manageable quirk: Häfele FFD thermocouple requires a 5-second ignition hold until probe heats, otherwise flame shuts off. Cutout requires 2× (270 × 490 mm) cutouts separated by a 50–70mm continuous granite bridge with ≥5mm radiused corners, dedicated 16A radial drop for induction, 6A for gas, and genuine 18–21 mbar PNG brass jets. |
 | **Washer (Front-load)** | **Bosch WGA254ZSIN Serie 6**<br>10kg, EcoSilence Drive, AntiStain, 1,400 RPM | ₹44,000 | Elitehaus (Quote #20102026) | 1,400 RPM extracts ~9% more moisture than 1,200 RPM, cutting heat-pump dryer cycles by ~25 min. Anchor directly to structural tile on rubber pads; dial down to 1,000 RPM for delicate shirts. |
 | **Dryer (Heat Pump)** | **Bosch WQG2520XIN Serie 4**<br>10kg Heat Pump, AutoDry sensors, 600W | ₹64,000 | Elitehaus (Quote #20102026) | Micro-lint bypasses primary filter if secondary foam seal is unwashed. Ambient room temps $>35^\circ\text{C}$ extend cycles. Place side-by-side with washer. |
@@ -43,7 +43,7 @@ Top reasons to reject or alter any of these selections:
 - **Induction & Built-In Oven:** Pull two independent, unshared 16A radial circuits from the distribution board with individual 16A MCBs.
 - **Microwave Point:** Provide a dedicated 16A/6A modular socket in the tall-unit appliance shelf for the solo microwave (~1,100 W input).
 - **Utility Room:** Provide dedicated 16A socket for washer (2,300 W peak) and separate 10A/16A socket for heat pump dryer (600 W).
-- **Study & Home Office Printer:** Provide a dedicated 6A point near Samar's WFH desk; onboard Brother HL-L2440DW to the Flint 2 wireless network.
+- **Study & Home Office Printer:** Provide a dedicated non-UPS 6A point near Samar's WFH desk (`400 × 400 mm` clear side-stand spot); connect Brother `HL-B2180DWB` via `LAN 3` Ethernet (or 5 GHz Wi-Fi with static DHCP reservation on Flint 2).
 
 ### Joinery & Clearances
 - **Kitchen Hob Cutout:** Ensure internal cutout corners have a 5–10 mm radius. Avoid sharp 90° right angles in granite.
