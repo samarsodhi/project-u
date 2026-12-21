@@ -56,6 +56,19 @@ From-scratch architectural ceiling specification for Unit B4206 anchored to buil
 
 ---
 
+## 3b. Visual Ceiling Plans & Room-by-Room Look Sketches
+
+### Whole-Flat Reflected Ceiling Plan (RCP)
+![Unit B4206 Whole-Flat Reflected Ceiling Plan (Zero Tracks, Zero Profiles, Zero Hatches)](assets/decor/b4206-false-ceiling-master-rcp.png)
+
+### Social Spine & Kitchen Ceiling Look (`+300 mm` Drop)
+![Drawing, Living, Dining & Kitchen False Ceiling Perspective Sketches](assets/decor/b4206-ceiling-sketches-social.png)
+
+### Bedrooms, Home Gurudwara & Pull-Through Detail (`+100 mm` Drop)
+![Master Bedroom, BR-01 Study, BR-02 Kabir & BR-03 Gurudwara Ceiling Sketches](assets/decor/b4206-ceiling-sketches-bedrooms.png)
+
+---
+
 ## 4. Site Execution, Wiring & Anjana Day-1 Kickoff Protocols
 
 * **Homz `₹37,000` Labour Swap (Lock in Writing on WhatsApp `Mr_Samar_Olympus` BEFORE Framing):** Per Contract Clause 32, get written sign-off from Pavani/Anjana deleting all `3×` magnetic tracks and `5` rooms of exposed ceiling profiles from 2D pp. 23–29 in exchange for zero-cost execution of: (1) BR-03 Gurudwara perimeter cove/wash, (2) Living North gallery wash lip, (3) missing BR-02 `W1` curtain pelmet + Drawing `250 mm` pelmet fix, (4) `2` RCC pendant drops (Foyer + Dining), (5) `4× 150 mm` RCC Chandoya hooks in BR-03, and (6) `2× 25 mm` ceiling-to-loft conduit stubs (BR-03 West loft + NW Linen Store loft).
