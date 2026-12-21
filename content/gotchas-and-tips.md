@@ -4,7 +4,7 @@ aliases: [ high-rise-engineering-gotchas, engineering-gotchas, u-setup-gotchas, 
 tags: [u-setup, engineering, gotchas, failure-modes, protips]
 status: evergreen
 created: 2026-10-15
-updated: 2026-11-20
+updated: 2026-12-21
 ---
 
 [[index|← Back to Home Overview]]
@@ -103,7 +103,7 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
 ## 6. Civil & Structural Boundaries
 
 * **RCC Shear Wall Chipping & Core Cutting Penalties [Score: 9.8/10]:**
-  * *Failure Mode:* Chipping RCC shear walls cuts structural steel rebars. FM halts work immediately and forfeits the ₹9k–13k caution bond.
+  * *Failure Mode:* Chipping RCC shear walls cuts structural steel rebars. BREPL Facility Management (FM) halts work, cancels the No Objection Certificate (NOC), and levies heavy penalties (reference/olympus-interior-noc-reference).
   * *Mitigation:* Ban cutting structural RCC members. Chase conduits only in non-structural AAC (Autoclaved Aerated Concrete) block walls; route ceiling runs inside conduits behind gypsum boards.
 * **Reversed Socket Polarity (Switch on Neutral Hazard) [Score: 9.4/10]:**
   * *Failure Mode:* Inverted phase-neutral wiring cuts neutral at the switch. Sockets remain hot at 230V when switched off, causing shock hazards.
@@ -114,7 +114,13 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
 
 ---
 
-## 7. Local Sourcing, Logistics & FM Rules
+## 7. Local Sourcing, Logistics & BREPL FM Rules (`Sumadhura-CRM T-F-17`)
 
-* **East Gate Wet Cutting Yard [Score: 8.7/10]:**
-  * *Rule:* Zero wet granite, quartz, or tile cutting inside the flat or balconies. FM strictly mandates wet cutting at the designated East Gate contractor yard. Violations incur immediate work stoppage and forfeiture of the ₹9k–13k interior deposit.
+* **Zero In-Flat Stone Cutting & Power Tapping [Score: 9.5/10]:**
+  * *Rule:* Zero granite, marble, or tile cutting inside the flat or corridors; use only the SIPL-allocated cutting yard (East Gate). Cutting inside the unit or tapping flat/tower power for cutting triggers immediate worker removal and full NOC cancellation (reference/olympus-interior-noc-reference).
+* **Pre-NOC Debris Fee (`₹15,000`), WC Policy & 60-Day Hard Clock [Score: 9.4/10]:**
+  * *Rule:* Unit B4206 (Tower B, Series 6) carries a mandatory **`₹15,000` non-refundable pre-NOC debris removal fee** payable to BREPL before NOC issuance (separate from Homz's `₹11,000` bagging/yard-shifting charge). Vendor must produce an active **Workmen Compensation (WC) Policy** upfront (owner holds sole liability for worker injuries). NOC validity is strictly **60 days with zero extensions**; time issuance to physical site mobilization rather than factory fabrication.
+* **Work Hours, Site Conduct & Cupboard PVC Sheet [Score: 9.1/10]:**
+  * *Rule:* Strictly **09:00 AM–06:00 PM, Monday–Saturday** (zero work on Sundays/public holidays; post-06:00 PM presence causes permanent removal and gate pass cancellation). Mandatory floor protection sheet, **PVC sheet between wall and cupboard** (Vendor Clause 10), helmets gate-to-flat, stilt-level service lift only, zero flat toilet usage, outside vendor parking, and one authorized representative present during material deliveries.
+* **Corridor, Entrance & Balcony Fire Bans [Score: 9.0/10]:**
+  * *Rule:* Wooden corridor shoe racks, external Mild Steel (MS) security doors, corridor wall panelling, balcony/utility MS grills, and corridor pots are strictly banned. Any corridor metal shoe rack must sit **`45 cm` above finished floor (AFF)** within **`70 × 135 × 18 cm`** (removable on fire audit; deferred by default in favor of interior foyer credenza). Secure written BREPL clearance before Utility White uPVC glazing or balcony SS316 invisible grilles (NOC Owner Clause 9).

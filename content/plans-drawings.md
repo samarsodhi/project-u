@@ -4,7 +4,7 @@ aliases: [u-drawings, builder-drawings, mep-drawings, floor-plans, drawings, b42
 tags: [u-setup, architecture, mep, hvac, electrical, plumbing, drawings]
 status: evergreen
 created: 2026-10-18
-updated: 2026-12-20
+updated: 2026-12-21
 ---
 
 [[index|← Back to Home Overview]] · [[gotchas-and-tips|Gotchas & Field Protips]]
@@ -74,9 +74,9 @@ System driven by a single **10 HP Daikin VRV Outdoor Unit (ODU)** on the Service
 
 | Zone | IDU Model Number | Capacity | Unit Type | Copper Line (Gas/Liq) | Drain Header |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Drawing Room** | `FSFXQ63ARV16` | 2.08 TR | Slim Duct Concealed Ceiling | 15.9 mm / 9.5 mm (4.5 RMT) | 40 mm Ø PVC |
-| **Living Room** | `FSFXQ40ARV16` | 1.32 TR | Slim Duct Concealed Ceiling | 12.7 mm / 6.4 mm (3.2 RMT) | 40 mm Ø PVC |
-| **Dining Room** | `FSFXQ63ARV16` | 2.08 TR | Slim Duct Concealed Ceiling | 15.9 mm / 9.5 mm (5.0 RMT) | 40 mm Ø PVC |
+| **Drawing Room** | `FSFXQ63ARV16` | 2.08 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 15.9 mm / 9.5 mm (4.5 RMT) | 40 mm Ø PVC |
+| **Living Room** | `FSFXQ40ARV16` | 1.32 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 12.7 mm / 6.4 mm (3.2 RMT) | 40 mm Ø PVC |
+| **Dining Room** | `FSFXQ63ARV16` | 2.08 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 15.9 mm / 9.5 mm (5.0 RMT) | 40 mm Ø PVC |
 | **Master Bedroom** | `FXAQ40ARVE6` | 1.32 TR | Wall Mounted / Concealed | 12.7 mm / 6.4 mm (3.9 RMT) | 32 mm Ø PVC |
 | **Bedroom-01 (Study)** | `FSAQ40ARVE6` | 1.32 TR | Wall Mounted Unit | 12.7 mm / 6.4 mm (3.4 RMT) | 25 mm Ø PVC |
 | **Bedroom-02 (Kabir)** | `FSAQ40ARVE6` | 1.32 TR | Wall Mounted Unit | 12.7 mm / 6.4 mm (2.2 RMT) | 25 mm Ø PVC |
