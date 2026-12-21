@@ -1457,13 +1457,13 @@ const hookMeta = {
   bird.userData.meta = hookMeta;
   inspectables.push(bird); decorGroup.add(bird);
 });
-// 4. Pierced Brass Pendant Lantern above South-East Foyer Credenza (RCC ceiling drop, Shelly Dimmer Gen3)
+// 4. Pierced Brass Pendant Lantern above South-East Foyer Credenza (RCC ceiling drop, Aqara T1 ON/OFF)
 const lantern = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 0.34, 12), MAT.brass);
 lantern.position.set(3.11, 2.02, 5.02);
 lantern.userData.meta = {
   tag: 'SOUTH FOYER · AMBIENT LANTERN (RCC DROP)', title: 'Fos / Moradabad Hand-Pierced Solid Brass Pendant (16")',
-  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop above South-East foyer credenza, clear of Living archway; wired with L+SW to Shelly Dimmer Gen3 + Panasonic bell-push.',
-  meta: 'Budget: ₹12.5k–₹18.5k · 1 of 4 Shelly Dimmer Gen3 Points'
+  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop above South-East foyer credenza, clear of Living archway; 4W–5W warm 2700K filament bulb wired to plain Aqara T1 ON/OFF (Shelly dimmer cut in dekho review).',
+  meta: 'Budget: ₹12.5k–₹18.5k · Aqara T1 ON/OFF (3× Shelly Flat-Wide)'
 };
 inspectables.push(lantern); decorGroup.add(lantern);
 addBox(decorGroup, 0.012, 0.62, 0.012, 3.11, 2.49, 5.02, MAT.brass);
@@ -2213,11 +2213,11 @@ const rumalaMeta = {
 addBox(decorGroup, 0.56, 0.05, 0.72, pkX - 0.02, 0.725, pkZ, MAT.goldProfile, rumalaMeta); // Silk Rumala Sahib drape
 addBox(decorGroup, 0.025, 0.025, 0.34, pkX - 0.18, 0.76, pkZ + 0.32, MAT.brass, rumalaMeta); // Turned brass Chaur Sahib handle
 addBox(decorGroup, 0.04, 0.035, 0.22, pkX - 0.18, 0.76, pkZ + 0.04, MAT.bedLinen, rumalaMeta); // White Chaur Sahib plume
-// 24V CRI 90+ 2700K Philips LS170S LED8 927 ~14m Sacred Perimeter Cove (Mean Well ELG-150-24A-3Y in West Wardrobe Loft, zero hatches)
+// 24V CRI 90+ 2700K ~7m Concealed East Palki Sheer + North Wall Wash (Mean Well ELG-75-24A in West Loft, zero hatches)
 addBox(decorGroup, 3.32, 0.028, 0.045, 13.94, 2.66, 0.16, MAT.goldProfile, {
-  tag: 'BR-03 · ~14m SACRED PERIMETER COVE (2700K CRI 90+)', title: '14m 24V 2700K Philips LS170S LED8 927 Cove + Mean Well ELG-150-24A-3Y (West Loft)',
-  desc: '4-sided hidden indirect perimeter wash (Philips Pro FlexCove LS170S LED8 927, 6 W/m, ~750 lm/m for crisp Gurmukhi reading, in 16×16mm 6063-T5 anodized aluminum channel; fallback 8.5–10 W/m COB + ELG-200-24A-3Y) wired as 3 parallel <5m 2.5 sq mm DC feeds to earth-bonded ELG-150-24A-3Y (56% load) inside vented West wardrobe loft (2× Ø35mm vents, 100mm keep-clear). Zero loose/floor lamps, zero ceiling hatches.',
-  meta: 'Primary Sacred Lighting · Zero Tracks / Zero Profiles / Zero Hatches'
+  tag: 'BR-03 · ~7m CONCEALED EAST + NORTH WASH (2700K CRI 90+)', title: '~7m 24V 2700K East Palki Sheer + North Wall Wash + Mean Well ELG-75-24A (West Loft)',
+  desc: 'Concealed 2-wall wash on East full-wall sheer behind Palki (3.6m) + clean North wall (3.4m) ONLY (skips South-wall Daikin AC shadow & West wardrobe lofts; Philips LS170S LED8 927 or shelf-stocked Hybec 24V 2700K CRI 90+ COB in 16×16mm anodized channel). Single <5m 2.5 sq mm DC feed to earth-bonded ELG-75-24A (56% load, matches Living driver SKU) inside vented West loft. Paired with 4× 9W 2700K COBs (~210 lux Paath reading) + 24° Palki gimbal; zero loose/floor lamps.',
+  meta: 'Primary Sacred Lighting · Unified ELG-75-24A · Zero Hatches'
 });
 // 18" (457mm Ø) Circular Handcrafted Solid Brass Ik Onkar Medallion on North sacred wall (Upright CircleGeometry UV fix!)
 const ikMeta = {
@@ -2378,43 +2378,41 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
 });
 
 // Practical 2700K Evening + Dual-Mode 3000K Task/Study (Kitchen, Study BR-01, Kabir BR-02 Ceiling, Walk-In, Vanity, Baths, Utility)
-// Locked False Ceiling Spec: 46× 9W (50°–60°) Dual-Mode Ambient COBs (2× 7W Puja) · Zero tracks · Zero profiles · Zero hatches · Zero pelmet LEDs
+// Locked False Ceiling Spec: 48× Unified 9W (50°–60°) Dual-Mode Ambient COBs · 5 Gimbals · 10× 9W Washroom IP54 · 2× Surface Utility + 2× Surface Balcony · ~10m 2700K Wash (2× ELG-75-24A) · 3× Shelly Dimmer Gen3
 const eveningPoints = [
   [2.05, 2.45, 2.50, 0xFFC074, 2.55, 7.6],    // Drawing Room 6× 9W 2700K COBs (2 Legs) + Velar Arc
   [1.80, 2.05, 4.76, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 3–5W 2700K CRI 95+ Gimbals on Persian Carpet
   [0.65, 2.05, 4.38, 0xFFC074, 1.35, 3.2],    // Drawing West 1× 7W 2700K CRI 95+ Gimbal on Nataraja
-  [3.11, 2.02, 5.02, 0xFFB460, 1.85, 4.8],    // SE Foyer Pierced Brass Pendant (Shelly Dimmer Gen3)
-  [7.38, 2.42, 4.18, 0xFFBC68, 2.35, 6.2],    // Living North 3.1m 2700K Feature Wall Wash (180–200mm off wall, stops before hidden door)
-  [7.10, 2.48, 5.85, 0xFFC074, 2.50, 7.8],    // Living Spine 6× 9W Perimeter 2700K COBs (2 Legs)
-  [12.15, 1.55, 5.65, 0xFFB864, 3.00, 7.2],   // Dining Centered Linear Chandelier (>=2,000 lm, Shelly Dimmer Gen3) + 4× 9W COBs
-  [12.20, 2.48, 9.75, 0xFFE3BC, 3.20, 7.8],   // Kitchen 7× 9–10W 3000K (60°) COBs + >=12 W/m Under-Cabinet LEDs
-  [2.15, 2.42, 10.15, 0xFFBE70, 2.45, 6.8],   // MBR 5× 9W 2700K Main COBs (0 over pillows, 2 Legs) + L/R EGLO SERAS Sconces
+  [3.11, 2.02, 5.02, 0xFFB460, 1.85, 4.8],    // SE Foyer Pierced Brass Pendant (Aqara T1 ON/OFF, 4–5W warm filament)
+  [7.38, 2.42, 4.18, 0xFFBC68, 2.35, 6.2],    // Living North 3.1m 2700K Feature Wall Wash (180–200mm off wall, ELG-75-24A)
+  [7.10, 2.48, 5.85, 0xFFC074, 2.50, 7.8],    // Living Spine 6× 9W Perimeter 2700K COBs (Symmetric N/S X-straddle around fan)
+  [12.15, 1.55, 5.65, 0xFFB864, 3.00, 7.2],   // Dining Centered Linear Chandelier (>=2,000 lm, 750–850mm above table, Shelly Dimmer Gen3) + 4× 9W COBs
+  [12.20, 2.48, 9.75, 0xFFE3BC, 3.20, 7.8],   // Kitchen 7× 9–10W 3000K (60°) COBs (West 900–950mm setback) + >=12 W/m Under-Cabinet LEDs
+  [2.15, 2.42, 10.15, 0xFFBE70, 2.45, 6.8],   // MBR 5× 9W 2700K Main COBs (0 over pillows, 2 Legs) + L/R EGLO SERAS Sconces (2× Shelly)
   [4.92, 2.38, 8.24, 0xFFD9A6, 1.55, 4.2],    // MBR NE Dressing Alcove 1× 9W COB + 3000K Mirror Halo
   [8.15, 2.44, 9.85, 0xFFE2BA, 2.85, 7.0],    // BR-01 Study 6× 9W 3000K COBs (2 Legs, 0 over sofa-bed)
   [7.80, 2.42, 1.90, 0xFFE2BA, 2.80, 7.0],    // BR-02 Kabir 6× 9W 3000K Dual-Mode Study/Play COBs (2700K Bedtime Lamps & Map Gimbal)
-  [13.94, 2.45, 1.88, 0xFFB054, 2.90, 7.0],   // BR-03 Gurudwara ~14m 4-Sided 2700K Cove (7.5–8 W/m) + 2× 9W + 24° Palki Gimbal
+  [13.94, 2.45, 1.88, 0xFFB054, 2.95, 7.2],   // BR-03 Gurudwara ~7m East+North 2700K Wash (ELG-75-24A) + 4× 9W 2700K COBs + 24° Palki Gimbal
   [10.82, 2.38, 3.15, 0xFFE2BA, 1.45, 4.2],   // Common Vanity Lobby 1× 9W 3000K COB + Arch Mirror Halo
-  [3.46, 2.38, 6.50, 0xFFE2BA, 1.35, 3.8],    // Puja Walk-In 2× 7W 3000K COBs + Arch Mirror Halo
-  [15.10, 2.38, 9.60, 0xFFE4BE, 1.95, 5.2],   // Utility 2× 9–12W IP54 3000K Wide-Beam COBs
-  [1.42, 2.35, 6.50, 0xFFE2BA, 1.45, 4.4],    // Master Bath 4× IP54 3000K COBs
-  [4.92, 2.35, 10.30, 0xFFE2BA, 1.30, 4.2],   // BR-01 Bath 2× IP54 3000K COBs
-  [4.92, 2.35, 1.30, 0xFFE2BA, 1.30, 4.2],    // BR-02 Bath 2× IP54 3000K COBs
-  [10.77, 2.35, 1.30, 0xFFE2BA, 1.30, 4.2],   // BR-03 Bath 2× IP54 3000K COBs
-  [15.05, 2.20, 5.05, 0xFFB25C, 1.30, 4.6],   // East Sit-Out Warm Sconce
-  [2.10, 2.20, 12.25, 0xFFB25C, 1.30, 4.6],   // South Balcony Warm Sconce
+  [3.46, 2.38, 6.50, 0xFFE2BA, 1.50, 4.0],    // Puja Walk-In 2× 9W 3000K Unified COBs + Arch Mirror Halo
+  [15.10, 2.38, 9.60, 0xFFE4BE, 2.10, 5.4],   // Utility 2× 12–15W IP54/IP65 3000K Surface-Mounted Fixtures (Bare RCC Slab)
+  [1.42, 2.35, 6.50, 0xFFE2BA, 1.55, 4.4],    // Master Bath 4× 9W IP54 3000K COBs
+  [4.92, 2.35, 10.30, 0xFFE2BA, 1.45, 4.2],   // BR-01 Bath 2× 9W IP54 3000K COBs
+  [4.92, 2.35, 1.30, 0xFFE2BA, 1.45, 4.2],    // BR-02 Bath 2× 9W IP54 3000K COBs
+  [10.77, 2.35, 1.30, 0xFFE2BA, 1.45, 4.2],   // BR-03 Bath 2× 9W IP54 3000K COBs
+  [15.05, 2.20, 5.05, 0xFFB25C, 1.30, 4.6],   // East Sit-Out 6–9W 2700K IP65 Surface Fixture
+  [2.10, 2.20, 12.25, 0xFFB25C, 1.30, 4.6],   // MBR South Balcony 6–9W 2700K IP65 Surface Fixture
 ];
 eveningPoints.forEach(([x, y, z, col, intensity, dist]) => {
   const pl = new THREE.PointLight(col, intensity, dist, 1.8);
   pl.position.set(x, y, z);
   nightLightsGroup.add(pl);
 });
-// Locked Hidden 2700K Indirect Architectural Wash Glow Strips (~17m total: BR-03 14m 4-sided + Living 3.1m North feature wall)
-// Zero curtain pelmet LEDs; zero Drawing West / Living South / MBR L-cove strips; stops before 100mm proud Linen Store hidden door
+// Locked Hidden 2700K Indirect Architectural Wash Glow Strips (~10m total: BR-03 ~7m East+North + Living 3.1m North feature wall)
+// Zero curtain pelmet LEDs; BR-03 South AC & West wardrobe walls cut in dekho review; unified on 2× ELG-75-24A
 addBox(nightLightsGroup, 3.10, 0.025, 0.05, 7.38, 2.74, 3.97, MAT.coveGlow);  // Living 3.1m North Feature Wall Wash (180–200mm off wall)
-addBox(nightLightsGroup, 3.32, 0.025, 0.045, 13.94, 2.74, 0.16, MAT.coveGlow); // BR-03 North Cove
-addBox(nightLightsGroup, 3.32, 0.025, 0.045, 13.94, 2.74, 3.62, MAT.coveGlow); // BR-03 South Cove
-addBox(nightLightsGroup, 0.045, 0.025, 3.46, 15.60, 2.74, 1.89, MAT.coveGlow); // BR-03 East Cove
-addBox(nightLightsGroup, 0.045, 0.025, 3.46, 12.28, 2.74, 1.89, MAT.coveGlow); // BR-03 West Cove (above wardrobe line)
+addBox(nightLightsGroup, 3.32, 0.025, 0.045, 13.94, 2.74, 0.16, MAT.coveGlow); // BR-03 North Wall Wash (3.4m)
+addBox(nightLightsGroup, 0.045, 0.025, 3.46, 15.60, 2.74, 1.89, MAT.coveGlow); // BR-03 East Palki Sheer Wash (3.6m)
 nightLightsGroup.visible = false;
 
 // Architectural Gypsum False Ceiling (Locked Zero-Track / Zero-Profile / Zero-Hatch Specification)
@@ -2441,7 +2439,7 @@ floorRects.forEach(r => {
   ceilingSlabsGroup.add(slab);
 });
 
-// 1. Exact 46 Ambient COBs (24× 2700K + 22× 3000K incl. BR-02) + 10 Washroom IP54 + 2 Utility 9–12W IP54 (75mm Cutout, <=65mm H)
+// 1. Exact 48 Unified 9W Ambient COBs (26× 2700K + 22× 3000K incl. Puja 9W & BR-02) + 10× 9W Washroom IP54 + 4× Surface IP54/IP65 (2 Utility + 2 Balconies)
 const cobTrimGeo = new THREE.RingGeometry(0.036, 0.056, 16);
 const cobCoreGeo = new THREE.CircleGeometry(0.035, 16);
 function addCeilingCob(cx, cz, is3000K, isIP54 = false) {
@@ -2451,54 +2449,78 @@ function addCeilingCob(cx, cz, is3000K, isIP54 = false) {
   const core = new THREE.Mesh(cobCoreGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
   core.rotation.x = Math.PI / 2;
   core.position.set(cx, WALL_FULL_H - 0.004, cz);
-  const isUtil = isIP54 && cx > 14.4;
   core.userData.meta = {
-    tag: isUtil ? 'UTILITY IP54 COB · 9–12W 3000K' : (isIP54 ? 'WET-ZONE IP54 COB · 3000K' : `DUAL-MODE AMBIENT COB · 9W ${is3000K ? '3000K' : '2700K'}`),
-    title: isUtil
-      ? 'Wide-Beam 9W–12W IP54 Sealed Utility COB (3000K, CRI > 90)'
-      : (isIP54 ? 'Jaquar Glide 7W–9W IP54 Sealed COB (3000K, CRI > 90)' : `Philips DecoPlus / Hybec Elite 9W Deep COB (${is3000K ? '3000K' : '2700K'}, 50°–60° White Baffle, SDCM ≤ 3)`),
+    tag: isIP54 ? 'WASHROOM IP54 COB · 9W 3000K' : `DUAL-MODE AMBIENT COB · 9W ${is3000K ? '3000K' : '2700K'}`,
+    title: isIP54
+      ? 'Jaquar Glide / Hole-Matched 9W IP54 Sealed COB (3000K, CRI > 90)'
+      : `Philips DecoPlus / Hybec Elite 9W Deep COB (${is3000K ? '3000K' : '2700K'}, 50°–60° White Baffle, SDCM ≤ 3)`,
     desc: isIP54
-      ? 'Sealed silicone-gasket wet-zone downlight for builder washroom/utility ceiling cutouts (verify Day-1 cutout diameter before order; 9–12W wide-beam in Utility for stain checking & ironing).'
-      : 'Universal 75mm cutout, ≤65mm body height (clears +100mm bedrooms), 50°–60° matte-white deep recessed baffle (preserves full 9W bright-mode lumens, SDCM ≤ 3), 300mm whip slack for 30-sec pull-through driver swaps (zero ceiling hatches). Wired on split 2-leg Aqara T1/T2 ON/OFF circuits (60 lux calm Leg A + 180–220 lux bright Leg A+B).',
-    meta: '46 Ambient (24× 2700K + 22× 3000K) + 12 IP54 Flat-Wide · Zero Tracks / Zero Hatches'
+      ? 'Locked 9W sealed silicone-gasket wet-zone downlight (~195 lux in 2-hole secondary baths). Day-1 gate: verify builder cutout Ø, 1 hole inside each shower curtain, and existing mirror wall points (zero tile chasing; Master only if point exists).'
+      : 'Unified 9W single-SKU ambient COB flat-wide (including Puja Walk-In & BR-03 4-corner layout). 75mm cutout, ≤65mm body height, 50°–60° matte-white deep baffle (SDCM ≤ 3), 300mm whip slack for 30-sec pull-through swaps (zero hatches). Split Aqara T1/T2 ON/OFF legs.',
+    meta: '48 Unified 9W Ambient (26× 2700K + 22× 3000K) + 10× 9W IP54 + 4 Surface IP54/IP65'
   };
   inspectables.push(core);
   ceilingFixturesGroup.add(trim, core);
 }
-// 24× 2700K Ambient COBs (Drawing 6, Living 6, Dining 4, MBR+Alcove 6, BR-03 2)
+const surfHousingGeo = new THREE.CylinderGeometry(0.088, 0.088, 0.036, 18);
+const surfLensGeo = new THREE.CircleGeometry(0.072, 18);
+function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
+  const body = new THREE.Mesh(surfHousingGeo, cassetteMat);
+  body.position.set(cx, WALL_FULL_H - 0.018, cz);
+  const lens = new THREE.Mesh(surfLensGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
+  lens.rotation.x = Math.PI / 2;
+  lens.position.set(cx, WALL_FULL_H - 0.037, cz);
+  const meta = { tag, title, desc, meta: 'Bare RCC Slab Surface Mount · Zero False Ceiling Cut' };
+  body.userData.meta = meta;
+  lens.userData.meta = meta;
+  inspectables.push(body, lens);
+  ceilingFixturesGroup.add(body, lens);
+}
+// 26× 2700K Ambient COBs (Drawing 6, Living 6, Dining 4, MBR+Alcove 6, BR-03 4)
 [
   // Drawing + Foyer (6× 9W, >=1.33m from NW fan, 0 over TV or sofa headrests)
   [0.85, 0.80], [3.45, 0.80], [1.05, 2.65], [2.90, 2.75], [1.15, 4.10], [3.30, 4.15],
-  // Living Spine (6× 9W, 3 North + 3 South coffee-table lane, >=1.25m from center fan)
-  [4.65, 4.55], [7.35, 4.40], [9.45, 4.55], [4.65, 6.75], [6.25, 6.32], [9.25, 6.75],
-  // Dining (4× 9W perimeter + >=2,000 lm centered chandelier)
+  // Living Spine (6× 9W, symmetric 3×2 grid straddling center fan [7.35, 5.65] >=1.40m radially; South row at 1,070mm off South wall clear of headrests)
+  [4.65, 4.45], [6.20, 4.45], [9.15, 4.45], [4.65, 6.45], [6.20, 6.45], [9.15, 6.45],
+  // Dining (4× 9W perimeter + >=2,000 lm centered chandelier at 750–850mm above tabletop)
   [10.70, 4.45], [13.65, 4.45], [10.70, 6.85], [13.65, 6.85],
-  // MBR + Alcove (5× 9W main room clear of pillows + 1× 9W NE alcove)
-  [0.80, 10.80], [1.85, 10.80], [3.45, 8.35], [3.45, 10.75], [1.55, 8.02], [4.90, 8.24],
-  // BR-03 Home Gurudwara (2× 9W West wardrobe cleaning leg behind Sangat)
-  [12.60, 0.95], [12.60, 2.75],
+  // MBR + Alcove (5× 9W main room clear of pillows, South wardrobe 850–900mm setback + 1× 9W NE alcove)
+  [0.80, 10.75], [1.85, 10.75], [3.45, 8.35], [3.45, 10.75], [1.55, 8.02], [4.90, 8.24],
+  // BR-03 Home Gurudwara (4× 9W balanced 4-corner perimeter: 2 West wardrobe + 2 East-flank clearing fan >=1.37m, South AC ~350mm, Chandoya >=770mm)
+  [12.60, 0.95], [12.60, 2.75], [14.32, 0.65], [14.32, 3.13],
 ].forEach(([x, z]) => addCeilingCob(x, z, false, false));
-// 22× 3000K Task & Study COBs (Lobby 1, Puja 2× 7W, Kitchen 7, BR-01 Study 6, BR-02 Kabir 6)
+// 22× 3000K Task & Study COBs (Lobby 1, Puja 2× 9W unified, Kitchen 7, BR-01 Study 6, BR-02 Kabir 6)
 [
   // Lobby Vanity (1× 9W)
   [10.82, 3.15],
-  // Puja Walk-In (2× 7W)
+  // Puja Walk-In (2× 9W unified SKU)
   [3.46, 6.10], [3.46, 6.90],
-  // Kitchen (7× 9–10W 60°: 2 South sink, 2 East hob, 2 West tall/oven, 1 North entry, >=1.38m from fan)
-  [11.35, 10.90], [12.95, 10.90], [13.70, 10.35], [13.70, 8.95], [10.88, 8.55], [10.88, 9.85], [12.25, 8.05],
-  // BR-01 Study/Guest (6× 9W: 2 East desk flank, 2 South wardrobe/lib, 2 North lane, 0 over sofa-bed)
-  [9.25, 8.90], [9.25, 10.75], [6.55, 10.85], [7.85, 10.85], [7.30, 8.05], [8.60, 8.05],
-  // BR-02 Kabir (6× 9W 3000K dual-mode homework/Lego ceiling; 2700K bedtime lamps & 3D World Map gimbal)
+  // Kitchen (7× 9–10W 60°: 2 South sink & 2 East hob at 650–700mm; 2 West tall/fridge at 950mm setback; 1 North entry; >=1.31m from fan)
+  [11.35, 10.90], [12.95, 10.90], [13.70, 10.35], [13.70, 8.95], [10.95, 8.55], [10.95, 9.85], [12.25, 8.05],
+  // BR-01 Study/Guest (6× 9W: 2 East desk flank, 2 South wardrobe at 850–900mm setback, 2 North lane, 0 over sofa-bed)
+  [9.25, 8.90], [9.25, 10.75], [6.55, 10.75], [7.85, 10.75], [7.30, 8.05], [8.60, 8.05],
+  // BR-02 Kabir (6× 9W 3000K dual-mode homework/Lego ceiling; East wardrobe at 850–900mm setback; 2700K bedtime lamps & 3D Map gimbal)
   [9.05, 0.85], [9.05, 2.85], [7.65, 0.55], [6.35, 0.85], [6.35, 1.95], [6.35, 2.95],
 ].forEach(([x, z]) => addCeilingCob(x, z, true, false));
-// 10× Washroom IP54 + 2× Utility IP54 (3000K)
+// 10× Washroom 9W IP54 COBs (3000K)
 [
   [0.75, 6.00], [2.10, 6.00], [0.75, 7.02], [2.10, 7.02],
   [4.92, 0.72], [4.92, 1.88],
   [10.77, 0.72], [10.77, 1.88],
   [4.92, 9.65], [4.92, 10.95],
-  [15.10, 8.65], [15.10, 10.55],
 ].forEach(([x, z]) => addCeilingCob(x, z, true, true));
+// 2× Utility 12W–15W 3000K IP54/IP65 Surface Fixtures (Bare RCC Balcony Soffit — No False Ceiling)
+[
+  [15.10, 8.65], [15.10, 10.55],
+].forEach(([x, z]) => addSurfaceIPFixture(
+  x, z, true,
+  'UTILITY SURFACE IP54/IP65 · 12W–15W 3000K',
+  'Surface-Mounted 12W–15W IP54/IP65 LED Bulkhead / Slim Cylinder (3000K)',
+  'Utility has no gypsum false ceiling (bare RCC slab); recessed COBs cannot mount here. Two 12W–15W 3000K surface fixtures deliver ~175–210 lux for stain-checking, laundry folding, and ironing.'
+));
+// 2× Balcony 6W–9W 2700K IP65 Surface Fixtures (East Sit-Out & MBR South Balcony)
+addSurfaceIPFixture(15.05, 5.05, false, 'EAST SIT-OUT BALCONY · 2700K IP65', '6W–9W 2700K IP65 Surface Balcony Fixture (East Sit-Out)', 'Warm 2700K exterior surface light on existing builder point so evening Dining slider views match interior 2700K warmth.');
+addSurfaceIPFixture(2.10, 12.25, false, 'MBR SOUTH BALCONY · 2700K IP65', '6W–9W 2700K IP65 Surface Balcony Fixture (MBR South)', 'Warm 2700K exterior surface light on existing builder point so evening MBR slider views stay glare-free.');
 
 // 2. Exact 5× Museum-Grade CRI 95+ Recessed Aimed Art Gimbals (75mm cutout, <=65mm H, 2700K, Black Anti-Glare Baffle, Aqara T1 ON/OFF)
 function addRecessedGimbal(gx, gz, aimDir, specLabel, wattLabel) {
@@ -2532,16 +2554,16 @@ addRecessedGimbal(0.65, 4.38, 'W',   'Drawing West (650mm off wall, 30° aim) hi
 addRecessedGimbal(7.35, 3.08, 'S',   'BR-02 Kabir South (700mm off wall, 30° aim) grazing 3D World Map (own bedtime switch)','5–7W');
 addRecessedGimbal(14.12, 1.85, 'E24','BR-03 Gurudwara (24° narrow beam) illuminating East Palki Sahib clear of Chandoya hooks','7W 24°');
 
-// 3. Concealed Architectural Wash Lips (Living 3.1m North Feature Wall + BR-03 14m Perimeter Cove)
+// 3. Concealed Architectural Wash Lips (Living 3.1m North Feature Wall + BR-03 ~7m East Palki Sheer & North Wall ONLY)
 const livingWashLip = addBox(ceilingFixturesGroup, 3.10, 0.03, 0.10, 7.38, WALL_FULL_H - 0.016, 3.97, washLipMat, {
   tag: 'LIVING NORTH · 3.1m CONCEALED FEATURE WALL WASH (2700K)',
-  title: '3.1m Hidden 24V 2700K Philips LS170S LED8 927 Soft Wall Wash (180–200mm Off Wall) + Mean Well ELG-75-24A',
-  desc: 'Straight concealed wash lip strictly across the 3,125mm masonry North feature wall (Philips Pro FlexCove LS170S LED8 927, 6 W/m, ~750 lm/m in 16×16mm frosted anodized channel; stops before the 100mm proud Linen Store hidden door so door seams stay hidden; 180–200mm off wall forgives normal plaster flatness). Earth-bonded metal IP67 ELG-75-24A driver (25% load) sits inside NW Linen Store loft via 25mm conduit stub (zero ceiling hatch, 2× redundant gimbals cut).',
+  title: '3.1m Hidden 24V 2700K Soft Wall Wash (180–200mm Off Wall) + Mean Well ELG-75-24A',
+  desc: 'Straight concealed wash lip strictly across the 3,125mm masonry North feature wall (Philips LS170S LED8 927 or shelf-stocked Hybec 24V 2700K CRI 90+ COB in 16×16mm frosted anodized channel; stops before the 100mm proud Linen Store hidden door; 180–200mm off wall forgives normal plaster flatness). Earth-bonded metal IP67 ELG-75-24A driver (25% load, matches BR-03 SKU) sits inside NW Linen Store loft via 25mm conduit stub (zero hatch).',
   meta: '~25% Load · Aqara T1 ON/OFF · Carved Teak / Matte Canvas Post-Move-In'
 });
 [
-  [3.32, 0.06, 13.94, 0.16], [3.32, 0.06, 13.94, 3.62],
-  [0.06, 3.46, 15.60, 1.89], [0.06, 3.46, 12.28, 1.89],
+  [3.32, 0.06, 13.94, 0.16], // BR-03 North masonry wall wash (3.4m)
+  [0.06, 3.46, 15.60, 1.89], // BR-03 East full-wall Palki sheer wash (3.6m; skips South AC & West wardrobe lofts)
 ].forEach(([w, d, cx, cz]) => {
   addBox(ceilingFixturesGroup, w, 0.03, d, cx, WALL_FULL_H - 0.016, cz, washLipMat);
 });
