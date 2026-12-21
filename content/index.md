@@ -25,7 +25,7 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
-* **[[false-ceiling-lighting|False Ceiling Lighting]]** — Recessed 75 mm COB downlights, CRI 95+ art gimbals, 2700K BR-03/Living indirect wash, and zero tracks, profiles, or hatches.
+* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 46× 9W dual-mode 75 mm COB downlights (24× 2700K + 22× 3000K), CRI 95+ art gimbals, 2700K BR-03/Living indirect wash, and zero tracks, profiles, or hatches.
 * **[[smart-home-automation|Smart Home & Automation]]** — In-wall Zigbee 3.0 relays, 50mm deep backboxes, neutral line runs, and BLDC fan regulator bypass.
 * **[[wifi-internet|Wi-Fi & Internet]]** — Owned GL.iNet Flint 2 + Beryl AX wired AP over in-wall Cat6, OpenWrt gateway, and DC UPS backup.
 
@@ -60,4 +60,4 @@ Building envelope resilience, indoor environmental quality, and child safety:
 Permanent cultural heritage and final aesthetic curation:
 
 * **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, and museum-grade UV glazing.
-* **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=21)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.
+* **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=22)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.

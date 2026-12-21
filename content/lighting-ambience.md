@@ -13,7 +13,7 @@ updated: 2026-12-21
 
 Layered lighting strategy combining museum-grade CRI 95+ recessed ceiling spots for fine art, 24V dot-free COB mirror halos, solid timber bedside reading lamps, and smart E27 ambient bulbs.
 
-> **Lighting Principles:** Unified **2700K** across all social and bedroom layers (E27/E14/GU10 lamps, pendants, perimeter coves, ambient ceiling COBs, and recessed art gimbals in Drawing, Living, Dining, MBR, BR-02, and BR-03) so mixed fixtures never clash on `Morning Glory (0765)` planes. Reserve **3000K CRI 90+/95+** strictly for **Kitchen, Utility, Bathrooms, Study (`BR-01`) task ceiling, and vanity mirror halos**. Zero smart bulbs: all passive CRI 90+ lamps switch via in-wall Aqara T1 Zigbee 3.0 relays or dim via ceiling-canopy Shelly Dimmer Gen3 / Wozart (Matter) trailing-edge dimmers.
+> **Lighting Principles:** Unified **2700K** across all social rooms, MBR, BR-03, and all bedroom/study loose lamps (E27/E14/GU10 lamps, pendants, perimeter coves, art gimbals, and BR-02 Kabir bedtime lamps/3D-map gimbal) so mixed fixtures never clash on `Morning Glory (0765)` planes. Reserve **3000K CRI 90+/95+** for **Kitchen, Utility, Bathrooms, Study (`BR-01`) ceiling, Kabir (`BR-02`) dual-mode study/play ceiling COBs, and vanity mirror halos**. Zero smart bulbs: all passive CRI 90+ lamps switch via in-wall Aqara T1 Zigbee 3.0 relays or dim via ceiling-canopy Shelly Dimmer Gen3 / Wozart (Matter) trailing-edge dimmers.
 
 ---
 
