@@ -17,13 +17,13 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 
 ## 0. Four Order Mistakes, Car Bag & West-Hyd Loops
 
-1. **Lock [[kitchen-laundry|granite]], [[curtains-paint-finishes|0765 paint]] & [[false-ceiling-lighting|2700K lights]] before curtains/limewash:** Showroom `5000K` LEDs distort warm neutrals.
+1. **Lock [[kitchen-laundry|quartz]], [[curtains-paint-finishes|0765 paint]] & [[false-ceiling-lighting|2700K lights]] before curtains/limewash:** Showroom `5000K` LEDs distort warm neutrals.
 2. **Film [[curtains-paint-finishes|Kitchen glass]] before Kitchen 2 upper cabinets hang:** The `275 mm` reverse osmosis (RO) box blocks access permanently.
 3. **Zero unibody sofas/tables `> 2.1 m`:** [[plans-drawings|Tower B lift]] depth is `~2.1 m`; require knock-down (KD) bolted legs in writing.
 4. **Site tape gates first:** Verify washroom bays (`LHS` geysers), glass type (toughened vs. Low-E double-glazed unit (DGU)), and 3-track mesh.
 
 * **Car Bag:** `0765` chip, Homz chips (`3174 LU`, `158 LU`, `3163 SI`, `424 1D`), `3 m` tape, flashlight, magnet (brass, bronze & stainless steel 304 (SS304) are **non-magnetic**).
-* **3 West-Hyd Loops:** (A) **Kokapet–Gachibowli (10 min):** Laxmi → GL Stone → Prakash Neopolis → Elitehaus → Darpan Gachibowli; (B) **Jubilee Hills Rd 36–45 (20 min):** Kajaria → Kitchen Stories → Magari Rd 41 → Stanley & Jaipur Rugs Rd 45; (C) **Banjara Hills Rd 2–12 (25 min):** Ganesh Rd 2 → Alankaram Rd 3 → Kalakriti Rd 10 → Darpan / D'Décor / Freedom Tree / Häfele Rd 12.
+* **3 West-Hyd Loops:** (A) **Kokapet–Gachibowli (10 min):** Laxmi → GL Stone → Prakash Neopolis → White Teak Gachibowli → Elitehaus → Darpan Gachibowli; (B) **Jubilee Hills Rd 36–45 & Madhapur (20 min):** SBMG Rocks / Aakar → Kajaria → Kitchen Stories → Magari Rd 41 → Stanley, Purple Turtles & Jaipur Rugs Rd 45; (C) **Banjara Hills Rd 2–12 (25 min):** Ganesh Rd 2 → Alankaram Rd 3 → Kalakriti Rd 10 → Darpan / D'Décor / Freedom Tree / Häfele Rd 12.
 
 ---
 
@@ -35,15 +35,16 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 * **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` COBs + wires + optional Type 2 40kA SPD (`Schneider`/`Legrand`/`ABB`/`Havells`).
 * **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `2× Mean Well ELG-75-24A` online now (`element14`/`robu.in`). Scan **QR holograms**; pull `L+SW` to `3×` `Shelly` points; **chalk COB grid BEFORE GI framing**; lock WhatsApp `₹37k` swap first. **SPD optional:** check DB for 4 free slots first. Zero tape above gypsum; skip analog regulators.
 
-### 1B-i. [[kitchen-laundry|Kitchen]] & [[rooms/utility|Utility]] Granite (`20 mm` Ivory Fantasy, `~75 sq ft` + `Akemi Nano Sealer`)
-* **50%** [GL Stone Expo (Kokapet, 10 min)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad): Direct full slabs; closest yard.
-* **30%** [Om Marmo World (Kokapet)](https://maps.google.com/?q=Om+Marmo+World+Gachibowli+Hyderabad): Large curated light-granite stockyard backup.
-* **20%** [Stone Park Grani Marmo (Attapur)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad) / [Stonexxa (Attapur)](https://maps.google.com/?q=Stonexxa+Attapur+Hyderabad): Resident-verified Attapur price check.
-* **Checks:** (1) **10-min Water-Drop Test** on unsealed edge (darkening = turmeric stains). (2) Reject red/brown iron specks (rust). (3) Edge `>= 19–20 mm`. **Zero in-flat stone cutting** ([[gotchas-and-tips|BREPL NOC]]; East Gate SIPL yard only).
+### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Optional Lobby Vanity Tops (`20 mm` Engineered Quartz · **2 Jumbo Slabs**, `~65–75 sq ft` Gross)
+* **40%** [La-Italia / Aakar Granites — Quantra Quartz (Madhapur / Kavuri Hills)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Local Telangana-made **Quantra** (Italian Bretonstone compaction; gold-standard domestic quartz quality).
+* **30%** [GL Stone Expo (Kokapet, 10 min)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad): Closest yard; **stocks `AQ Advantis Quartz` only** (shortlisted: **`Maple White`**, `3210×1630 mm` jumbo, 20 mm, `~₹415–₹550/sq ft` material). Use as Quote 1 — cross-check `Quantra` / `KalingaStone` before locking.
+* **20%** [SBMG Rocks — KalingaStone Exclusive (100 Ft Rd, Madhapur / JH)](https://maps.google.com/?q=SBMG+Rocks+KalingaStone+Madhapur+Hyderabad): Wide warm-white & veined marble-look catalog to compare directly against `Advantis Maple White`.
+* **10%** [Stone Park Grani Marmo (Attapur Pillar 264)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad) / [Om Marmo World (Kokapet)](https://maps.google.com/?q=Om+Marmo+World+Gachibowli+Hyderabad): Resident-verified quartz price check (and `Ivory Fantasy` granite fallback if reverting from quartz).
+* **Checks:** (1) **4-Hr Home Haldi + Oil + Lemon + Tea Test** under an inverted bowl on a real cut offcut (genuine compacted quartz wipes clean; disqualify any yellow ghost). (2) **Hold `3174 LU` + `158 LU` chips under `3000K` light:** verify `Maple White` isn't too cool/stark against warm taupe. (3) **8:00–9:30 AM Utility UV Check:** inspect Floor-42 Utility West counter for direct morning East sun (indoor quartz yellows under direct UV; add UV film/blind or keep granite in Utility if hit). (4) **All-In Quote (`2` Slabs Same Batch):** include 18% GST, edge polish, `>= 5 mm` radiused hob/sink cutouts, pre-cutting to `<= 2.4–2.8 m` for the `2.1 m` lift, and **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]; SIPL East Gate yard only).
 
-### 1B-ii. [[kitchen-laundry|Kitchen]] & [[bathrooms|Vanity]] Backsplash Tiles (`~96 sq ft` · Separate from Stone Yards)
-* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad): Widest curated `600×300` / `600×1200` matte displays.
-* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock.
+### 1B-ii. [[kitchen-laundry|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash Tiles (`~96 sq ft` · `dekho` Replaced Quartz Splash)
+* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad): Pick **`600×1200 mm` warm-white satin-matte glazed vitrified tile (GVT)** (`9 mm` thick, `~9` tiles for Kitchen: zero horizontal grout lines across `600 mm` height, `2 mm` color-matched epoxy vertical joints, 100% heatproof behind Gas Domino, saves `₹55k–₹85k` vs 3rd quartz slab).
+* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo `600×1200 mm` stock.
 * **15%** [Hari Hara Enterprises (Gachibowli)](https://maps.google.com/?q=Hari+Hara+Enterprises+Gachibowli+Hyderabad) / [Space Logik (Kondapur)](https://maps.google.com/?q=Space+Logik+Studio+Kondapur+Hyderabad): 10-min West-Hyd backup.
 
 ### 1C. [[bathrooms|Horizontal LHS Geysers (1× 15L + 3× 10L), 150 mm Exhausts & Valves]] · [[kitchen-laundry|16G SS304 Sink]]
@@ -78,6 +79,12 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 * **Furniture (`45%` / `35%` / `20%`):** [Stanley Superlative Living (Rd 45)](https://maps.google.com/?q=Stanley+Superlative+Living+Rd+45+Jubilee+Hills+Hyderabad) (45%, [[rooms/living-dining|3+2 leather]]) · [Magari (Rd 41)](https://maps.google.com/?q=Magari+Rd+41+Jubilee+Hills+Hyderabad) (35%, `Porto` sofa, ash pieces, [[rooms/kabir-room|Kabir daybed/desk]]) · [Alankaram (Rd 3)](https://maps.google.com/?q=Alankaram+Rd+3+Banjara+Hills+Hyderabad) (20%, solid teak/ash, vertical cane) + **Local Central Provinces (CP) Teak Joiner** ([[rooms/living-dining|dining]], [[rooms/master-bedroom|king bed]], [[rooms/study-guest-room|study]], [[rooms/home-gurudwara|Palki Sahib]]).
 * **Rugs (`55%` / `30%` / `15%`):** [Jaipur Rugs (Rd 45, beside Stanley)](https://maps.google.com/?q=Jaipur+Rugs+Rd+45+Jubilee+Hills+Hyderabad) (55%) · [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) (30%, `STOCKHOLM` wool + `STOPP FILT`) · [Sarita Handa (Rd 36)](https://maps.google.com/?q=Sarita+Handa+Rd+36+Jubilee+Hills+Hyderabad) (15%, cushions/throws).
 * **Checks:** Pinch leather (micro-creases = top-grain; confirm back/sides are not vinyl), rock frames, verify golden-brown CP teak heartwood (no white sapwood), get **KD bolted legs (`<= 2.1 m` lift)** & **written delay penalty** before advance. Zero horizontal cane seats; no motorized recliners.
+
+### 2D. [[lighting-ambience|Decorative Statement Lighting]] (`dekho` 2-Stop Cap · Dining Chandelier & Foyer Lantern Only)
+* **60%** [The Purple Turtles (Rd 45, Jubilee Hills)](https://maps.google.com/?q=The+Purple+Turtles+Road+45+Jubilee+Hills+Hyderabad): Zero extra drive (right beside Stanley & Jaipur Rugs on Loop B). Best physical match for B4206's warm modern-Indian palette — solid-brass **Foyer lanterns** and wood/brass **Dining linear chandeliers**.
+* **40%** [The White Teak Company (Gachibowli G Square, 10 min)](https://maps.google.com/?q=The+White+Teak+Company+Gachibowli+Hyderabad) or [Brillica Lights (Kondapur, 12 min)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad): Quick West-Hyd scale check for modern **Dining linear bars** (buy locally only if replaceable bulbs and fair markup; otherwise order `Orange Tree` / `Fos` online for half the price).
+* **Skip by Default (`dekho`):** Skip Prakash Erram Manzil, Tisva, Starry Night, and Troop Bazaar decorative hunting unless the 2 stops above miss — B4206 only needs **2 hardwired decorative pieces** (Dining + Foyer; Lobby Vanity & MBR Mirror already use concealed `3000K` `CRI 95+` halos). **Defer actual purchase until Feb–Mar** after `0765` paint & Dining table size (`220` vs `244 cm`) lock; lock only the ceiling wire drops (`L+SW` Shelly) now.
+* **Checks:** (1) **Demand replaceable E27/E14/GU10 sockets** (reject sealed LED bars that fail in 3 yrs and break `Shelly Dimmer Gen3`). (2) **Magnet-test brass** (real brass never snaps). (3) **Sizing:** Dining linear `>= 2,000 lm` shaded `2700K` (`750–850 mm` above table); Foyer pendant `14"–18"` at `1,950–2,050 mm` AFF clear of `MD` swing.
 
 ---
 

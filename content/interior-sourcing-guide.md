@@ -33,6 +33,8 @@ Consolidated, extensible sourcing directory for Project U (Unit B4206) covering 
 | **FCML Surfaces** | Road No. 36, Jubilee Hills | Benchmark surface gallery: large-format sintered stone slabs, Italian porcelain, engineered hardwood. |
 | **Häfele Design Centre** | Road No. 12, Banjara Hills | Live mockups of kitchen base units, pocket doors, wardrobe fittings, and Loox LED profiles. |
 | **Casa Mia / Studio Obsidian** | Road No. 36, Jubilee Hills | Boutique library for natural wood veneers, anti-fingerprint acrylics, fluted timber, brass profiles. |
+| **GL Stone Expo** | Kokapet / Vattinagulapalle (10m from FD) | Large slab yard; primary distributor for **`AQ Advantis Quartz`** (incl. *Maple White*, `3210×1630 mm` jumbo slabs). Compare against Breton-made `Quantra` & `KalingaStone` before locking. |
+| **SBMG Rocks (KalingaStone) / Aakar Granites (Quantra)** | 100 Ft Rd, Madhapur / Kavuri Hills | Authorized engineered quartz yards for `KalingaStone` and Telangana-manufactured `Quantra` (Italian Bretonstone compaction); verify `Stone Park Grani Marmo` (Attapur Pillar 264) for price check. |
 
 ### B. Furniture, Textiles, Rugs, Lighting & Art Galleries
 | Studio / Gallery | Location | Focus & B4206 Sit-Test / Selection Target |
@@ -42,7 +44,9 @@ Consolidated, extensible sourcing directory for Project U (Unit B4206) covering 
 | **[Alankaram](https://www.alankaram.in/)** | Road No. 3, Banjara Hills | Bespoke solid teak/ash, vertical cane backs, fluted consoles, solid teak dining slabs. |
 | **[Sarita Handa](https://saritahanda.com/)** | Road No. 36, Jubilee Hills | Heritage textiles, heavy drape fabrics, textured cushions, and heirloom upholstery. |
 | **[Jaipur Rugs Flagship](https://www.jaipurrugs.com)** | Road No. 45, Jubilee Hills | 3-storey rug museum with sliding full-size racks; match wool rug pile against sofa swatches. |
-| **Prakash Lights** | Road No. 36, Jubilee Hills & Gachibowli | Largest architectural lighting center; live darkrooms for 2700K coves and anti-glare deep-baffle Chip-on-Board (COB) fixtures. |
+| **Prakash Lights** | Neopolis (Kokapet) & Rd 36 (Jubilee Hills) | Largest architectural lighting center; live darkrooms for `2700K`/`3000K` coves and anti-glare deep-baffle Chip-on-Board (COB) fixtures. |
+| **[The Purple Turtles](https://thepurpleturtles.com/)** | Plot 885, Road No. 45, Jubilee Hills | Primary physical decorative lighting stop (beside Stanley & Jaipur Rugs): solid-brass **Foyer lanterns**, warm wood/brass **Dining linear chandeliers**, and Beruru planters. |
+| **[The White Teak Company](https://www.whiteteak.com/) / Brillica Lights** | G Square (Gachibowli, 10m) · Kondapur Main Rd (12m) | Optional West-Hyd **Dining linear chandelier** scale check (`White Teak` luxury showroom; Olympus-vetted `Brillica` value option). Demand replaceable E27/GU10 sockets; benchmark against `Orange Tree` / `Fos` online (`dekho` 2-stop cap). |
 | **[Kalakriti Art Gallery](https://kalakriti.in/)** | Road No. 10, Banjara Hills | Contemporary Indian art, signed limited serigraphs, archival museum framing consultations. |
 | **Good Earth** | Road No. 12, Banjara Hills | Artisanal Indian brass statement pieces, tableware, and sculptural decor accents. |
 
