@@ -29,11 +29,11 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 
 ## Phase 1: Pre-Ceiling, Stone & Wet Services (Dec–Jan · Blocks Homz Framing)
 
-### 1A. Rough-In Electricals ([[false-ceiling-lighting|Polycab FR-LSH & 20 mm HMS]], [[smart-home-automation|Panasonic Plates]], [[gotchas-and-tips|Optional Type 2 SPD]])
-* **55%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Exact builder Panasonic two-tone bell-push (`3×`) & blanking plates.
-* **35%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): 12%–18% wholesale on 6+ coils, conduit & optional Type 2 40kA Surge Protection Device (SPD) (`Schneider`/`Legrand`/`ABB`/`Havells`).
-* **10%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): West-Hyd bulk backup.
-* **Checks:** Scan **QR holograms**; match bezel to `IMG_8386`. **SPD is optional, not framing-blocking:** check distribution board (DB) for 4 free slots first. Skip flex pipe & analog fan regulators (fry brushless DC (BLDC) fans).
+### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, 16×16 Channel, Downrods, Hooks]], [[smart-home-automation|Plates]], [[gotchas-and-tips|Optional SPD]])
+* **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `11 m` `16×16 mm` anodized channel.
+* **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar drive unless saving `>= ₹4k`).
+* **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` COBs + wires + optional Type 2 40kA SPD (`Schneider`/`Legrand`/`ABB`/`Havells`).
+* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `2× Mean Well ELG-75-24A` online now (`element14`/`robu.in`). Scan **QR holograms**; pull `L+SW` to `3×` `Shelly` points; **chalk COB grid BEFORE GI framing**; lock WhatsApp `₹37k` swap first. **SPD optional:** check DB for 4 free slots first. Zero tape above gypsum; skip analog regulators.
 
 ### 1B-i. [[kitchen-laundry|Kitchen]] & [[rooms/utility|Utility]] Granite (`20 mm` Ivory Fantasy, `~75 sq ft` + `Akemi Nano Sealer`)
 * **50%** [GL Stone Expo (Kokapet, 10 min)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad): Direct full slabs; closest yard.
@@ -52,11 +52,11 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 * **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink check (`Cata 150 mm` exhausts dealer/online).
 * **Checks:** Carton must say **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/`H`, vertical, or digital PCB). Magnet must not grip SS304 sink (no SS202/quartz). Confirm `148 mm` spigot + backdraft shutter.
 
-### 1D. [[false-ceiling-lighting|Ceiling Lighting (48× 9W COBs, 5× CRI 95+ Gimbals, 10 m 24V 2700K Strip)]] · [[lighting-ambience|Ambience]]
-* **50%** [Prakash Lights (Neopolis Kokapet, 10 min)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Live darkrooms, `Hybec` vs. `Philips`, consolidated ~70-fixture quote.
+### 1D. [[false-ceiling-lighting|Ceiling Lighting]] (2-Step: **2 Samples Now** · Bulk Drop Post-Putty) · [[lighting-ambience|Ambience]]
+* **50%** [Prakash Lights (Neopolis Kokapet, 10 min)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Live darkrooms, `Hybec` vs. `Philips`, consolidated ~70-fixture quote with **deferred delivery**.
 * **30%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Batch-matched `SDCM <= 3` `Philips` COBs & `LS170S` strip shelf-stock check.
 * **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): Pendants (Brillica) or 15%–20% wholesale `Philips` COB quote check.
-* **Checks:** Tape-check COB height (`<= 65 mm`) & `75 mm` cutout; view `0765` under `2700K`/`3000K` at `45°` (deep matte-white baffle). Confirm `10 m` strip in stock + `10%` spares. No 48V tracks, profiles, or black ambient baffles.
+* **Checks:** **Now:** Tape-test height (`<= 65 mm`), `75 mm` cutout & **driver pass-through in `75 mm` circle**; view `0765` at `45°` (matte-white baffle); buy **1 sample `9W` COB + 1 sample gimbal** for Anjana's hole-saw. **Later:** Tape-check washroom holes first; hold bulk ~70-fixture drop until putty + 1st paint coat; bench-test `10 m` strip on `ELG-75-24A` pre-install.
 
 ---
 
@@ -109,7 +109,7 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 
 ## Pocket Card: 8 Instant Walk-Away Rules
 1. `LHS` horizontal geysers + mechanical thermostat only (no `RHS`/vertical).
-2. `<= 65 mm` tall COBs & exact `75 mm` cutout (tape-test at Prakash Lights).
+2. `<= 65 mm` COBs, `75 mm` cutout + driver fits `75 mm` hole (2 samples now; bulk post-putty).
 3. 2-finger Euro pleat + wipe-clean cordless rollers (no ripple-fold/honeycomb).
 4. Written KD bolted legs (`<= 2.1 m` lift) & delay penalty on custom furniture.
 5. Film Kitchen `CW`/`KFG` (`3M Prestige 70`) before Kitchen 2 cabinets hang.
