@@ -30,10 +30,10 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 ## Phase 1: Pre-Ceiling, Stone & Wet Services (Dec–Jan · Blocks Homz Framing)
 
 ### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, 16×16 Channel, Downrods, Hooks]], [[smart-home-automation|Plates]], [[gotchas-and-tips|Optional SPD]])
-* **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `11 m` `16×16 mm` anodized channel.
+* **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `8 m` `16×16 mm` anodized channel (BR-03 only).
 * **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar drive unless saving `>= ₹4k`).
 * **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` COBs + wires + optional Type 2 40kA SPD (`Schneider`/`Legrand`/`ABB`/`Havells`).
-* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `2× Mean Well ELG-75-24A` online now (`element14`/`robu.in`). Scan **QR holograms**; pull `L+SW` to `3×` `Shelly` points; **chalk COB grid BEFORE GI framing**; lock WhatsApp `₹37k` swap first. **SPD optional:** check DB for 4 free slots first. Zero tape above gypsum; skip analog regulators.
+* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & **`1× Mean Well ELG-75-24A`** (BR-03 only) online now (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3×` `Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. **SPD optional:** check DB for 4 free slots first. Zero tape above gypsum; skip analog regulators.
 
 ### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Optional Lobby Vanity Tops (`20 mm` Engineered Quartz · **2 Jumbo Slabs**, `~65–75 sq ft` Gross)
 * **40%** [La-Italia / Aakar Granites — Quantra Quartz (Madhapur / Kavuri Hills)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Local Telangana-made **Quantra** (Italian Bretonstone compaction; gold-standard domestic quartz quality).
@@ -54,10 +54,10 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 * **Checks:** Carton must say **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/`H`, vertical, or digital PCB). Magnet must not grip SS304 sink (no SS202/quartz). Confirm `148 mm` spigot + backdraft shutter.
 
 ### 1D. [[false-ceiling-lighting|Ceiling Lighting]] (2-Step: **2 Samples Now** · Bulk Drop Post-Putty) · [[lighting-ambience|Ambience]]
-* **50%** [Prakash Lights (Neopolis Kokapet, 10 min)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Live darkrooms, `Hybec` vs. `Philips`, consolidated ~70-fixture quote with **deferred delivery**.
-* **30%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Batch-matched `SDCM <= 3` `Philips` COBs & `LS170S` strip shelf-stock check.
+* **50%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Inspect **`Philips 12W MODCOB 55D` (`3000K`, `CRI > 90`)** + **`7W MODCOB 24D/36D`** adjustable black-reflector frame, single-brand ~60-fixture bulk quote with **deferred delivery**, & `LS170S` strip stock check.
+* **30%** [Prakash Lights (Neopolis Kokapet, 10 min)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Competing single-brand `Hybec Pro` (`50°–60°`) quote & in-stock `24V 2700K` COB tape backup.
 * **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): Pendants (Brillica) or 15%–20% wholesale `Philips` COB quote check.
-* **Checks:** **Now:** Tape-test height (`<= 65 mm`), `75 mm` cutout & **driver pass-through in `75 mm` circle**; view `0765` at `45°` (matte-white baffle); buy **1 sample `9W` COB + 1 sample gimbal** for Anjana's hole-saw. **Later:** Tape-check washroom holes first; hold bulk ~70-fixture drop until putty + 1st paint coat; bench-test `10 m` strip on `ELG-75-24A` pre-install.
+* **Checks:** **Now:** Tape-test assembled `MODCOB` height (`~65–75 mm` → locks `+120 mm` bedroom drop), exact `Ø 75 mm` cutout & **driver pass-through**; buy **1 sample `12W MODCOB 55D (3000K)` + 1 sample `7W MODCOB` gimbal** and test at **7:30 PM inside Flat B4206** against `0765` & Century chips (reject `4000K` for Kitchen/Washrooms). **Later:** Tape-check washroom holes (ream `68 mm` to `Ø 75 mm` for `12W IP54`) first; hold bulk drop until putty + 1st paint coat; bench-test `7 m` BR-03 strip on `ELG-75-24A` pre-install.
 
 ---
 
@@ -110,13 +110,13 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 ## Phase 4–5: Move-In Week (Apr) & Post-Move-In Art (May+)
 
 * **4A. Bulk Basics (`80%` / `20%`):** [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) (`STOCKHOLM` rug + `STOPP FILT`, `2× STENTRAPPA 18L`, `Wide-Belly` planters, [[bathrooms|JÄMTSTARR drapes]], [[rooms/kabir-room|BERGLÄRKA desk]]; *skip `VIDGA`, `KROKFJORDEN`, `MORABO`, `PEVA`*) · [Kokapet Nurseries](https://maps.google.com/?q=Plant+Nursery+Kokapet+Hyderabad) (20%, *ZZ Raven* / *Sansevieria* + `5 kg` pebbles). *Online:* `in.modo.store` ([[smart-home-automation|Aqara]]), `robu.in`, `in.element14.com` ([[false-ceiling-lighting|WAGO]]), Amazon/D2C ([[air-water-cleaning|Coway, Roborock]], [[audio-entertainment|Sonos]], [[wifi-internet|GL.iNet]], [[interior-sourcing-guide|Gulmohar Lane / Spin / Sunday]]).
-* **5A. [[art-wall-decor|Art & Framing]] (May+, Live Light · `45%` / `35%` / `20%`):** [Kalakriti Gallery (Rd 10)](https://maps.google.com/?q=Kalakriti+Art+Gallery+Banjara+Hills+Hyderabad) (45%, archival serigraphs) · [Freedom Tree (Rd 12)](https://maps.google.com/?q=Freedom+Tree+Rd+12+Banjara+Hills+Hyderabad) (35%, wall textiles) · [Chitramayee Gallery (Kavuri Hills)](https://maps.google.com/?q=State+Gallery+of+Art+Kavuri+Hills+Hyderabad) + [Banjara Hills Framers](https://maps.google.com/?q=Custom+Picture+Framing+Banjara+Hills+Hyderabad) (20%, originals + `5 mm` archival spacer refit for Persian carpet). Reject frosted acrylic or glossy glass under the `3.1 m` wash; no heavy glass over beds.
+* **5A. [[art-wall-decor|Art & Framing]] (May+, Live Light · `45%` / `35%` / `20%`):** [Kalakriti Gallery (Rd 10)](https://maps.google.com/?q=Kalakriti+Art+Gallery+Banjara+Hills+Hyderabad) (45%, archival serigraphs) · [Freedom Tree (Rd 12)](https://maps.google.com/?q=Freedom+Tree+Rd+12+Banjara+Hills+Hyderabad) (35%, wall textiles) · [Chitramayee Gallery (Kavuri Hills)](https://maps.google.com/?q=State+Gallery+of+Art+Kavuri+Hills+Hyderabad) + [Banjara Hills Framers](https://maps.google.com/?q=Custom+Picture+Framing+Banjara+Hills+Hyderabad) (20%, originals + `5 mm` archival spacer refit for Persian carpet). Reject frosted acrylic or glossy float glass under ceiling gimbals; no heavy glass over beds.
 
 ---
 
 ## Pocket Card: 8 Instant Walk-Away Rules
 1. `LHS` horizontal geysers + mechanical thermostat only (no `RHS`/vertical).
-2. `<= 65 mm` COBs, `75 mm` cutout + driver fits `75 mm` hole (2 samples now; bulk post-putty).
+2. Single-brand `3000K` `55°` COBs (`Philips 12W MODCOB 55D`), `Ø 75 mm` cutout, `+120 mm` bedroom drop, zero `4000K` in Kitchen/Washrooms (2 samples now; bulk post-putty).
 3. 2-finger Euro pleat + wipe-clean cordless rollers (no ripple-fold/honeycomb).
 4. Written KD bolted legs (`<= 2.1 m` lift) & delay penalty on custom furniture.
 5. Film Kitchen `CW`/`KFG` (`3M Prestige 70`) before Kitchen 2 cabinets hang.
