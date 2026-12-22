@@ -1886,10 +1886,10 @@ const dominoMeta = {
 };
 addBox(furnGroup, 0.52, 0.03, 0.30, 13.96, 0.89, 9.87, MAT.darkMetal, dominoMeta);  // 30cm Gas Domino
 addBox(furnGroup, 0.52, 0.03, 0.30, 13.96, 0.89, 10.23, MAT.darkMetal, dominoMeta); // 30cm Induction Domino
-addBox(furnGroup, 0.40, 0.22, 0.90, 14.10, 1.56, 10.05, MAT.darkMetal, {
-  tag: 'KITCHEN EAST · 90CM BLDC CHIMNEY (TIER 1 RECOMMENDED)', title: 'Faber Coral HC SC FL BK BLDC 90 (900×400mm Flat T-Box)',
-  desc: '1,500 m³/h gross suction, 9-speed inverter BLDC motor, 400mm flat T-box canopy, filterless + heat auto-clean, vented via 150mm smooth-bore rigid UPVC duct + gravity louver.',
-  meta: 'Budget: ₹19,490–₹20,500 · 650–700mm above hob'
+addBox(furnGroup, 0.425, 0.22, 0.90, 14.088, 1.56, 10.05, MAT.darkMetal, {
+  tag: 'KITCHEN EAST · 90CM BLDC CHIMNEY (TIER 2 RECOMMENDED)', title: 'Bosch Serie 4 DWB91CJ60I (900×425mm Flat T-Box)',
+  desc: '1,600 m³/h IS 374 suction, BLDC SilentPowerDrive, 425mm flat T-box canopy, filterless + heat auto-clean, unified BSH Hyderabad service, vented via 150mm rigid PVC duct + gravity flap (crack utility slider 50mm for MUA).',
+  meta: 'Budget: ₹26k–₹30k street (<= ₹26.5k Elitehaus bundle; Faber Coral BLDC 90 fallback) · 650–700mm above hob'
 });
 addBox(furnGroup, 0.36, 0.44, 1.75, 14.12, 1.70, 10.05, MAT.taupeGloss); // East mid overheads
 addBox(furnGroup, 0.36, 0.46, 1.75, 14.12, 2.15, 10.05, MAT.taupeGloss); // East top loft
@@ -2486,7 +2486,7 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   [10.70, 4.45], [13.65, 4.45], [10.70, 6.85], [13.65, 6.85],
   // MBR + Alcove (5× 9W main room clear of pillows, South wardrobe 850–900mm setback + 1× 9W NE alcove)
   [0.80, 10.75], [1.85, 10.75], [3.45, 8.35], [3.45, 10.75], [1.55, 8.02], [4.90, 8.24],
-  // BR-03 Home Gurudwara (4× 9W balanced 4-corner perimeter: 2 West wardrobe + 2 East-flank clearing fan >=1.37m, South AC ~350mm, Chandoya >=770mm)
+  // BR-03 Home Gurudwara (4× 9W balanced 4-corner perimeter: 2 West wardrobe + 2 East-flank clearing 4x4ft Chandoya ~550mm & South AC ~350mm; no BR-03 fan)
   [12.60, 0.95], [12.60, 2.75], [14.32, 0.65], [14.32, 3.13],
 ].forEach(([x, z]) => addCeilingCob(x, z, false, false));
 // 22× 3000K Task & Study COBs (Lobby 1, Puja 2× 9W unified, Kitchen 7, BR-01 Study 6, BR-02 Kabir 6)
@@ -2552,7 +2552,7 @@ addRecessedGimbal(1.38, 4.76, 'S',   'Drawing South (720mm off wall, 30° aim) g
 addRecessedGimbal(2.22, 4.76, 'S',   'Drawing South (720mm off wall, 30° aim) grazing framed Persian Wall Carpet (≤150 lux)', '3–5W Honeycomb');
 addRecessedGimbal(0.65, 4.38, 'W',   'Drawing West (650mm off wall, 30° aim) highlighting Thanjavur Nataraja on limewash',   '7W');
 addRecessedGimbal(7.35, 3.08, 'S',   'BR-02 Kabir South (700mm off wall, 30° aim) grazing 3D World Map (own bedtime switch)','5–7W');
-addRecessedGimbal(14.12, 1.85, 'E24','BR-03 Gurudwara (24° narrow beam) illuminating East Palki Sahib clear of Chandoya hooks','7W 24°');
+addRecessedGimbal(13.96, 1.85, 'E24','BR-03 Gurudwara (24° narrow beam, West of 4×4 ft Chandoya edge) illuminating East Palki Sahib','7W 24°');
 
 // 3. Concealed Architectural Wash Lips (Living 3.1m North Feature Wall + BR-03 ~7m East Palki Sheer & North Wall ONLY)
 const livingWashLip = addBox(ceilingFixturesGroup, 3.10, 0.03, 0.10, 7.38, WALL_FULL_H - 0.016, 3.97, washLipMat, {
@@ -2586,7 +2586,7 @@ const livingWashLip = addBox(ceilingFixturesGroup, 3.10, 0.03, 0.10, 7.38, WALL_
   });
 });
 
-// 5. Exact 7× BLDC Ceiling Fans (Drawing NW, Living Center, Kitchen, MBR, BR-01, BR-02, BR-03; Dining Fan DROPPED per 1A)
+// 5. Exact 6× BLDC Ceiling Fans (Drawing NW, Living Center, Kitchen, MBR, BR-01, BR-02; Dining & BR-03 Fans DROPPED)
 [
   [2.04, 1.40, 'Drawing Room (NW)'],
   [7.35, 5.65, 'Living Spine (Center)'],
@@ -2594,15 +2594,14 @@ const livingWashLip = addBox(ceilingFixturesGroup, 3.10, 0.03, 0.10, 7.38, WALL_
   [2.12, 9.47, 'Master Bedroom'],
   [7.89, 9.55, 'BR-01 Study / Guest'],
   [7.65, 1.85, 'BR-02 Kabir'],
-  [13.65, 1.85, 'BR-03 Home Gurudwara'],
 ].forEach(([fx, fz, room]) => {
   const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.14, 14), MAT.beigeWool);
   hub.position.set(fx, WALL_FULL_H - 0.08, fz);
   hub.userData.meta = {
     tag: `BLDC CEILING FAN · ${room.toUpperCase()}`,
     title: '1200mm Sweep BLDC Ceiling Fan (Direct RCC J-Hook Mount)',
-    desc: 'Anchored directly to RCC slab J-hook with rubber isolation bushing (never GI framing). Every COB clears fan center by ≥1,200mm (≥600mm from blade tips) for zero strobe. Dining fan intentionally dropped per Locked Decision 1A.',
-    meta: '7 Fans Flat-Wide · Dining Fan Dropped (1A)'
+    desc: 'Anchored directly to RCC slab J-hook with rubber isolation bushing (never GI framing). Every COB clears fan center by ≥1,200mm (≥600mm from blade tips) for zero strobe. Dining and BR-03 Gurudwara fans intentionally omitted.',
+    meta: '6 Fans Flat-Wide · Dining & BR-03 Omitted'
   };
   inspectables.push(hub);
   ceilingFixturesGroup.add(hub);
@@ -2633,13 +2632,13 @@ const livingWashLip = addBox(ceilingFixturesGroup, 3.10, 0.03, 0.10, 7.38, WALL_
   });
 });
 
-// 7. 4× 150mm RCC Chandoya Hooks above BR-03 Palki Sahib
-[[14.38, 1.42], [15.10, 1.42], [14.38, 2.28], [15.10, 2.28]].forEach(([hx, hz]) => {
+// 7. 4× 150mm RCC Chandoya Hooks (4 ft × 4 ft / 1.22 × 1.22 m) above BR-03 Palki Sahib
+[[14.24, 1.24], [15.46, 1.24], [14.24, 2.46], [15.46, 2.46]].forEach(([hx, hz]) => {
   const hook = new THREE.Mesh(new THREE.TorusGeometry(0.026, 0.006, 8, 14), MAT.brass);
   hook.position.set(hx, WALL_FULL_H - 0.03, hz);
   hook.userData.meta = {
     tag: 'BR-03 · SACRED CHANDOYA ANCHORS',
-    title: '4× 150mm RCC Slab Chandoya Hooks (Above Palki Sahib)',
+    title: '4× 150mm RCC Slab Chandoya Hooks (4 ft × 4 ft Square)',
     desc: 'Anchored directly into RCC structural slab around Palki Sahib footprint, positioned clear of the 24° focal gimbal beam.',
     meta: 'Included in Homz ₹37k Ceiling Swap'
   };

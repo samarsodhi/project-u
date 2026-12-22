@@ -11,7 +11,8 @@ const explorerConfig = {
     return (
       node.slugSegment !== "plans-drawings" &&
       node.slugSegment !== "finalized-appliances-av" &&
-      node.slugSegment !== "finalized-purchases"
+      node.slugSegment !== "finalized-purchases" &&
+      node.slugSegment !== "shop-visit-playbook"
     )
   },
   mapFn: (node: any) => {
@@ -49,6 +50,7 @@ const explorerConfig = {
 
       // Phase 4: Art & Styling
       "art-wall-decor": 130,
+      "interior-sourcing-guide": 135,
 
       // Separate bottom section: Floor plans & technical drawings
       "plans-drawings": 999,

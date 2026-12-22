@@ -12,6 +12,8 @@ status: evergreen
 
 This site hosts the architectural specifications, verified product recommendations, and high-rise engineering protocols for the apartment fit-out.
 
+> **On-the-Road Field Guides:** **[[shop-visit-playbook|Shop Visit & Decision Playbook]]** (chronological 5-phase Hyderabad shop route, non-expert quality checks & walk-away traps) · **[[finalized-purchases|Finalized Purchases]]** (locked appliances & site clearances) · **[Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)**
+
 ---
 
 ## 1. ⚙️ High-Rise Engineering & Irreversible Services
@@ -25,7 +27,7 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
-* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 46× 9W dual-mode 75 mm COB downlights (matte-white deep baffles, SDCM ≤ 3), 5× CRI 95+ art gimbals, 2700K BR-03 (14 m) & Living (3.1 m) wash, and zero tracks, profiles, or hatches.
+* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 48× 9W dual-mode 75 mm COB downlights (matte-white deep baffles, SDCM ≤ 3), 5× CRI 95+ art gimbals, ~10 m 2700K BR-03 & Living wash, and zero tracks, profiles, pelmet LEDs, or hatches.
 * **[[smart-home-automation|Smart Home & Automation]]** — In-wall Zigbee 3.0 relays, 50mm deep backboxes, neutral line runs, and BLDC fan regulator bypass.
 * **[[wifi-internet|Wi-Fi & Internet]]** — Owned GL.iNet Flint 2 + Beryl AX wired AP over in-wall Cat6, OpenWrt gateway, and DC UPS backup.
 
@@ -59,5 +61,6 @@ Building envelope resilience, indoor environmental quality, and child safety:
 
 Permanent cultural heritage and final aesthetic curation:
 
-* **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, and museum-grade UV glazing.
+* **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, Floor-42 ballasted planters, and museum-grade UV glazing.
+* **[[interior-sourcing-guide|Interior Sourcing Guide]]** — Hyderabad physical showrooms, 1-day ORR design route, vetted BIFL online art/decor platforms, and estate/vintage channels.
 * **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.

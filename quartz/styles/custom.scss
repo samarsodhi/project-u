@@ -431,6 +431,9 @@ table td img:hover {
 // 7. Finalized Purchases Dedicated Button (Above Specifications)
 // ---------------------------------------------------------
 .sidebar-purchases-link {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 0.45rem !important;
   margin-top: 0.85rem !important;
   margin-bottom: 0.65rem !important;
 

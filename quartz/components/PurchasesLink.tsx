@@ -6,6 +6,9 @@ const PurchasesLink: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   const isPurchasesActive =
     fileData.slug === "finalized-purchases" || fileData.slug === "finalized-appliances-av"
 
+  const playbookHref = resolveRelative(fileData.slug!, "shop-visit-playbook" as FullSlug)
+  const isPlaybookActive = fileData.slug === "shop-visit-playbook"
+
   return (
     <div class="sidebar-purchases-link">
       <a
@@ -28,6 +31,26 @@ const PurchasesLink: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
           <path d="M16 10a4 4 0 0 1-8 0" />
         </svg>
         <span>Finalized Purchases</span>
+      </a>
+      <a
+        href={playbookHref}
+        class={`purchases-link-btn ${isPlaybookActive ? "active" : ""}`}
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="14"
+          height="14"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+          <circle cx="12" cy="10" r="3" />
+        </svg>
+        <span>Shop Visit Playbook</span>
       </a>
     </div>
   )
