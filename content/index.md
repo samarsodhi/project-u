@@ -23,7 +23,7 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[gotchas-and-tips|Gotchas & Field Protips]]** — Pressure Reducing Valves (PRV 3.0–3.5 bar), Type 2 Surge Protection (SPD), DG harmonics, local sourcing, and FM rules.
 * **[[cabinetry-woodwork|Cabinetry & Woodwork]]** — IS 710 BWP plywood, calibrated cores, wardrobe hardware schedule, and ceiling plasterboard.
 * **[[plans-drawings|Plans & Drawings]]** — Unit B4206 architectural floor plan, Daikin VRV 10 HP HVAC, plumbing shafts, and electrical DB.
-* **[[kitchen-laundry|Kitchen & Laundry]]** — Modular cabinetry, 20 mm engineered quartz worktops ([[kitchen-laundry/kitchen-quartz-color-guide|Quartz Color Guide]]), `600×1200 mm` GVT backsplash, undermount sinks, hybrid domino hob, 32A lines, and side-by-side laundry.
+* **[[kitchen-laundry|Kitchen & Laundry]]** — Modular cabinetry, 20 mm engineered quartz worktops ([[kitchen-laundry/kitchen-quartz-color-guide|Quartz & Backsplash Guide]]), `600×1200 mm` GVT backsplash, undermount sinks, hybrid domino hob, 32A lines, and side-by-side laundry.
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
@@ -42,7 +42,7 @@ Core spatial planning, room ergonomics, bespoke furniture, and functional daily 
 * **[[rooms/study-guest-room|Study & Guest Room]]** — Ergonomic standing desk, Steelcase seating, 5-zone pocket-sprung sofa-bed, and library.
 * **[[rooms/kabir-room|Kabir's Room (Study & Play)]]** — Magari/Alankaram solid ash growth desk (or IKEA BERGLÄRKA crank desk), non-rolling slotted timber chair, trundle daybed, and South wall 3D world map.
 * **[[rooms/home-gurudwara|Home Gurudwara]]** — Handcrafted teak Palki Sahib, washable cotton sangat durries, and sacred joinery.
-* **[[rooms/utility|Utility & Laundry Balcony]]** — Side-by-side Bosch washer & heat-pump dryer, Ivory Fantasy granite folding counter, external South-gable mesh ironing dock, valet rod, and White uPVC 3-track slider.
+* **[[rooms/utility|Utility & Laundry Balcony]]** — Side-by-side Bosch washer & heat-pump dryer, color-matched quartz folding counter, external South-gable mesh ironing dock, valet rod, and White uPVC 3-track slider.
 
 ---
 
