@@ -7,7 +7,7 @@ created: 2026-11-22
 updated: 2026-12-23
 ---
 
-[[index|← Back to Home Overview]] · [[kitchen-laundry|Kitchen Spec]]
+[[index|← Back to Home Overview]] · [[kitchen-laundry/|Kitchen Spec]]
 
 # Utility & Laundry Balcony (4'11" × 13'1" / 1,500 × 3,980 mm)
 

@@ -20,6 +20,11 @@ type FolderState = {
 }
 
 let currentExplorerState: Array<FolderState>
+function isMobileVisible(el: Element | null): boolean {
+  if (!el) return false
+  return window.getComputedStyle(el).display !== "none"
+}
+
 function toggleExplorer(this: HTMLElement) {
   const nearestExplorer = this.closest(".explorer") as HTMLElement
   if (!nearestExplorer) return
@@ -221,7 +226,19 @@ async function setupExplorer(currentSlug: FullSlug) {
 
       fragment.appendChild(node)
     }
-    explorerUl.insertBefore(fragment, explorerUl.firstChild)
+    explorerUl.replaceChildren(fragment)
+
+    // Immediately collapse mobile drawer when any navigation link is tapped
+    explorerUl.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        const mobileBtn = explorer.querySelector(".mobile-explorer")
+        if (isMobileVisible(mobileBtn)) {
+          explorer.classList.add("collapsed")
+          explorer.setAttribute("aria-expanded", "false")
+          document.documentElement.classList.remove("mobile-no-scroll")
+        }
+      })
+    })
 
     // Nest current page Table of Contents under active item in explorer
     const activeLink = explorerUl.querySelector("a.active") as HTMLAnchorElement | null
@@ -252,7 +269,7 @@ async function setupExplorer(currentSlug: FullSlug) {
                   }
                 }
                 const parentExplorer = nestedA.closest(".explorer") as HTMLElement | null
-                if (parentExplorer && parentExplorer.querySelector(".mobile-explorer")?.checkVisibility()) {
+                if (parentExplorer && isMobileVisible(parentExplorer.querySelector(".mobile-explorer"))) {
                   parentExplorer.classList.add("collapsed")
                   parentExplorer.setAttribute("aria-expanded", "false")
                   document.documentElement.classList.remove("mobile-no-scroll")
@@ -277,9 +294,9 @@ async function setupExplorer(currentSlug: FullSlug) {
     if (scrollTop) {
       explorerUl.scrollTop = parseInt(scrollTop)
     } else {
-      // try to scroll to the active element if it exists
+      // try to scroll to the active element only when explorer is open
       const activeElement = explorerUl.querySelector(".active")
-      if (activeElement) {
+      if (activeElement && !explorer.classList.contains("collapsed")) {
         activeElement.scrollIntoView({ behavior: "smooth" })
       }
     }
@@ -330,7 +347,7 @@ document.addEventListener("nav", async (e: CustomEventMap["nav"]) => {
     const mobileExplorer = explorer.querySelector(".mobile-explorer")
     if (!mobileExplorer) return
 
-    if (mobileExplorer.checkVisibility()) {
+    if (isMobileVisible(mobileExplorer)) {
       explorer.classList.add("collapsed")
       explorer.setAttribute("aria-expanded", "false")
 

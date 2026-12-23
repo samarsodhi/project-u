@@ -96,7 +96,7 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
   * *Mitigations & Layout Exceptions:*
     1. **Preinstalled Builder Magnetic Catches:** Retain on all standard bedroom and toilet doors opening against 90° masonry walls.
     2. **MBR Door (Zero 90° Backing Wall):** Cannot fit a magnetic wall catch and swings into high-draft cross-ventilation. See [[master-bedroom]] for the floor pillar stopper vs. Backcheck closer spec.
-    3. **Kitchen Aluminum Door (Opens to Utility Balcony):** Exposed to Floor 42 exterior drafts; thin hollow aluminum stiles strip bare self-tapping screws and snap closer hold-open detents. See [[kitchen-laundry]] for the Backcheck closer & rivnut mounting spec.
+    3. **Kitchen Aluminum Door (Opens to Utility Balcony):** Exposed to Floor 42 exterior drafts; thin hollow aluminum stiles strip bare self-tapping screws and snap closer hold-open detents. See [[kitchen-laundry/|Kitchen & Laundry]] for the Backcheck closer & rivnut mounting spec.
 
 ---
 

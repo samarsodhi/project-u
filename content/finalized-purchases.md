@@ -7,7 +7,7 @@ created: 2026-10-19
 updated: 2026-12-20
 ---
 
-[[index|← Back to Home Overview]] · [[kitchen-laundry]] · [[audio-entertainment]]
+[[index|← Back to Home Overview]] · [[kitchen-laundry/|Kitchen & Laundry]] · [[audio-entertainment]]
 
 # Finalized Purchases
 

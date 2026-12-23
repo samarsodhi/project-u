@@ -17,7 +17,7 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 
 ## 0. Four Order Mistakes, Car Bag & West-Hyd Loops
 
-1. **Lock [[kitchen-laundry|quartz]], [[curtains-paint-finishes|0765 paint]] & [[false-ceiling-lighting|2700K lights]] before curtains/limewash:** Showroom `5000K` LEDs distort warm neutrals.
+1. **Lock [[kitchen-laundry/|quartz]], [[curtains-paint-finishes|0765 paint]] & [[false-ceiling-lighting|2700K lights]] before curtains/limewash:** Showroom `5000K` LEDs distort warm neutrals.
 2. **Film [[curtains-paint-finishes|Kitchen glass]] before Kitchen 2 upper cabinets hang:** The `275 mm` reverse osmosis (RO) box blocks access permanently.
 3. **Zero unibody sofas/tables `> 2.1 m`:** [[plans-drawings|Tower B lift]] depth is `~2.1 m`; require knock-down (KD) bolted legs in writing.
 4. **Site tape gates first:** Verify washroom bays (`LHS` geysers), glass type (toughened vs. Low-E double-glazed unit (DGU)), and 3-track mesh.
@@ -36,7 +36,7 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` Chip-on-Board (COB) lights + wires + optional Type 2 40kA Surge Protection Device (SPD).
 * **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3× Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
 
-### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Same-Batch Jumbo Slabs · `~112–117 sq ft` Gross / `~59–65 sq ft` Net · **`₹76k–₹1.00L`** All-In)
+### 1B-i. [[kitchen-laundry/|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Same-Batch Jumbo Slabs · `~112–117 sq ft` Gross / `~59–65 sq ft` Net · **`₹76k–₹1.00L`** All-In)
 
 ![B4206 Kitchen & Utility Stone + Backsplash 2D Layout](assets/decor/b4206-kitchen-utility-stone-layout.png)
 
@@ -46,12 +46,12 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **10%** [Sri Shantinath Granites & Marbles (Gachibowli opp. Police Commissionerate & Madhapur 100 Ft Rd)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) ([+91 799 799 4321](tel:+917997994321)): High-inventory multi-brand quartz & granite benchmark. *(Skip Kondapur commodity yards like `Shri Gyankamal` / `Rina Granite` unless reverting to granite.)*
 * **Checks:** (1) **Trivet Gate:** Lock quartz if daily cooks use trivets; else pivot to `Ivory Fantasy` granite (`₹35k–₹42k`). (2) **4-Hr *Haldi* + Oil + Lemon + Tea Test** on a cut offcut under a bowl (zero yellow ghost) + check `3174 LU`/`158 LU`/`0765` under `3000K`. (3) **2-Slab Yield & Utility:** Slab 2 leaves `3,250×1,045 mm` (`₹0` extra stone for Utility folding + Vanity); **retain builder granite** on Utility South sink; add East uPVC UV film/blind (`₹4k–₹6k`) to shield quartz & Bosch housings. (4) **All-In Quote:** GST, polish, `>= 5 mm` radii, `<= 2.4–2.8 m` pre-cut (`2.1 m` lift), **zero upstand**, **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]).
 
-### 1B-ii. [[kitchen-laundry|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹32k`** Installed)
+### 1B-ii. [[kitchen-laundry/|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹32k`** Installed)
 * **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad) + [Nexion (Rd 36)](https://maps.google.com/?q=Nexion+Tiles+Road+36+Jubilee+Hills+Hyderabad) ([+91 40 4585 1113](tel:+914045851113)): **`9 mm` `600×1200 mm` satin-matte GVT** (`~9` Kitchen tiles, zero upstand, `MYK Laticrete SP-100` epoxy vertical joints + **`2 mm` neutral-cure silicone** at counter per TCNA EJ171; see [[kitchen-laundry/kitchen-countertop-backsplash-guide|Countertop & Backsplash Guide]]). Kajaria Tier 1 `₹12k–₹16k` vs. Nexion *Satinato* Tier 2 `₹22k–₹29k`.
 * **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock (`Travenstone Cream`, `Italus Ivory`).
 * **15%** [Hari Hara Enterprises (Gachibowli)](https://maps.google.com/?q=Hari+Hara+Enterprises+Gachibowli+Hyderabad) / [Home 360 Degree (Rd 40)](https://maps.google.com/?q=Home+360+Degree+Road+40+Jubilee+Hills+Hyderabad): West-Hyd & Nexion display backup.
 
-### 1C. [[bathrooms|Wet Services]] (`1× 15L + 3× 10L LHS` Geysers `₹52k–₹58k`, `150 mm` Exhausts, Valves) · [[kitchen-laundry|16G SS304 Sink]]
+### 1C. [[bathrooms|Wet Services]] (`1× 15L + 3× 10L LHS` Geysers `₹52k–₹58k`, `150 mm` Exhausts, Valves) · [[kitchen-laundry/|16G SS304 Sink]]
 * **50%** [Ganesh Plywood & Sanitary (Banjara Hills Rd 2)](https://maps.google.com/?q=Ganesh+Plywood+Sanitary+Rd+2+Banjara+Hills+Hyderabad): Resident-verified **Horizontal Left-Hand-Side (`LHS`)** Havells (`G/LHS`) & A. O. Smith (`HAS-X1-LHS`) stockist.
 * **30%** [Kohler Depod (Jubilee Hills Rd 9)](https://maps.google.com/?q=Kohler+Showroom+Park+View+Enclave+Jubilee+Hills+Hyderabad) / [Kohler Gachibowli](https://maps.google.com/?q=Kohler+Showroom+Gachibowli+Hyderabad): `Kohler July` mixer, `Cuff` faucets & forged dezincification-resistant (DZR) brass valves.
 * **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink (`Cata 150 mm` exhausts dealer/online).

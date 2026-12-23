@@ -162,9 +162,12 @@ th, td {
     position: sticky !important;
     top: 0 !important;
     z-index: 99 !important;
-    padding: 0.6rem 0.35rem !important;
+    padding: 0.5rem 0.25rem !important;
     display: flex !important;
     flex-direction: row !important;
+    flex-wrap: wrap !important;
+    row-gap: 0.4rem !important;
+    column-gap: 0.35rem !important;
     align-items: center !important;
     justify-content: space-between !important;
     background: var(--light) !important;
@@ -173,14 +176,16 @@ th, td {
     box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04);
 
     & > .spacer {
-      flex: 1 1 auto !important;
+      display: none !important;
     }
   }
 
   .page-title {
-    font-size: 1.05rem !important;
+    font-size: 0.98rem !important;
     font-weight: 700 !important;
-    max-width: 50vw !important;
+    flex: 1 1 auto !important;
+    min-width: 0 !important;
+    max-width: 48vw !important;
     white-space: nowrap !important;
     overflow: hidden !important;
     text-overflow: ellipsis !important;
@@ -189,8 +194,28 @@ th, td {
   }
 
   .sidebar.left .flex-component {
-    gap: 0.3rem !important;
+    gap: 0.25rem !important;
     align-items: center !important;
+    flex-shrink: 0 !important;
+  }
+
+  .sidebar.left .sidebar-purchases-link {
+    width: 100% !important;
+    flex-direction: row !important;
+    gap: 0.4rem !important;
+    margin: 0 !important;
+
+    .purchases-link-btn {
+      flex: 1 1 0 !important;
+      justify-content: center !important;
+      font-size: 0.76rem !important;
+      padding: 0.32rem 0.4rem !important;
+      white-space: nowrap !important;
+    }
+  }
+
+  .sidebar.left .sidebar-drawings-link {
+    display: none !important;
   }
 
   .sidebar.left button {
@@ -268,10 +293,19 @@ th, td {
     font-size: 0.85rem !important;
   }
 
-  table td img {
+  table td img[src*="swatches/"] {
     max-width: 65px !important;
     height: auto !important;
     margin: 1px 2px !important;
+  }
+
+  table td img:not([src*="swatches/"]) {
+    max-width: 100% !important;
+    width: 100% !important;
+    height: auto !important;
+    display: block !important;
+    margin: 0.35rem auto !important;
+    border-radius: 6px !important;
   }
 
   .toc-nested {
@@ -341,7 +375,7 @@ th, td {
 // ---------------------------------------------------------
 // 5. Inline Table Swatch Images (Default & Hover)
 // ---------------------------------------------------------
-table td img {
+table td img[src*="swatches/"] {
   max-width: 110px;
   height: auto;
   border-radius: 4px;
@@ -352,9 +386,19 @@ table td img {
   transition: transform 0.15s ease;
 }
 
-table td img:hover {
+table td img[src*="swatches/"]:hover {
   transform: scale(1.08);
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+table td img:not([src*="swatches/"]) {
+  max-width: 100%;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  display: block;
+  margin: 0.25rem auto;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.14);
 }
 
 // ---------------------------------------------------------
