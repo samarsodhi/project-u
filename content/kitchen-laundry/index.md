@@ -1,13 +1,13 @@
 ---
 title: "Kitchen & Laundry"
-aliases: [u-setup-kitchen, kitchen-setup, u-setup-worktop, kitchen-worktop-setup, kitchen-services, u-kitchen]
+aliases: [u-setup-kitchen, kitchen-setup, u-setup-worktop, kitchen-worktop-setup, kitchen-services, u-kitchen, kitchen-laundry]
 tags: [u-setup, kitchen, laundry, worktop]
 status: evergreen
 created: 2026-10-10
 updated: 2026-12-22
 ---
 
-[[index|← Back to Home Overview]] · Quartz Color Guide · [[rooms/utility|Utility & Laundry Room]]
+[[index|← Back to Home Overview]] · [[kitchen-laundry/kitchen-quartz-color-guide|Quartz Color Guide]] · [[rooms/utility|Utility & Laundry Room]]
 
 # Kitchen & Laundry
 
@@ -41,7 +41,7 @@ Top reasons to reject or alter this specification: (1) omitting $\ge 5\text{ mm}
 ## 2. Engineering & Site Protocols
 
 * **Undermount Sink Cradle & Quartz Fabrication Geometry:** Bolt a welded AISI 304 angle-iron cradle to cabinet sidewalls before placing quartz and seal the rim with neutral sanitary silicone + two-part epoxy. Project slabs `35–50 mm` past shutters with a `3–5 × 3–4 mm` underside drip groove `10–15 mm` inward. Cut two `270 × 490 mm` hob openings with a `50–70 mm` bridge and **`>= 5 mm` diamond-cored corner radii** (square inside cuts cause thermal stress cracks in engineered quartz). Pre-cut all long runs to `<= 2.4–2.8 m` strips at the East Gate SIPL yard to clear Tower B's `2.1 m` service lift; enforce trivets for hot cookware. On the `600 mm` backsplash walls, lay `9 mm` **`600×1200 mm` warm-white satin-matte GVT** with `2 mm` color-matched epoxy vertical joints (zero horizontal grout lines; preserves full `30 mm` rear hob gap and 100% heatproof behind the Gas Domino; optional `100 mm` quartz upstand if desired).
-* **Homz Quartz Slab & Backsplash Tile Schedule ([kitchen-slab.pdf](assets/homz-drawings/kitchen-slab.pdf), [kitchen-tiles.pdf](assets/homz-drawings/kitchen-tiles.pdf)):** Kitchen countertop (`605 mm` depth): **A** `2,690 × 605 mm` (`17.52 sq ft`) + **B** `3,615 × 605 mm` (`23.54 sq ft`; exceeds `3,210 mm` slab & `2.1 m` lift — plan 1 epoxy-matched seam at corner return) + **C** `1,315 × 605 mm` (`8.56 sq ft`) = **`49.62 sq ft` net**. Combined with Utility laundry top (`~9.3 sq ft` net) and optional Common Lobby Vanity top (`5.75 sq ft` net) = **`~59–65 sq ft` net** (`~68–75 sq ft` w/ 15% wastage) = **2 jumbo quartz slabs** (`3,210–3,300 × 1,630–1,650 mm` = `56.3–58.6 sq ft` gross ea; `~112–117 sq ft` total from the **same batch lot**). Kitchen backsplash tiles (`600×1200 mm` satin-matte GVT): **Zone 1** `2,690×600` + `1,000×720` (`25.12 sq ft`), **Zone 2** `4,220×600` minus `310×250` & `605×250` (`24.79 sq ft`), **Zone 3** `1,920×600` (`12.40 sq ft`) = **`62.31 sq ft` net** (`~71.66 sq ft` w/ 15% wastage = **`~9 pcs` of `600×1200 mm` GVT**). *Pending Homz confirmation:* sink cutout (`740 mm` vs `24"`/`610 mm`).
+* **Homz Quartz Slab & Backsplash Tile Schedule ([kitchen-slab.pdf](../assets/homz-drawings/kitchen-slab.pdf), [kitchen-tiles.pdf](../assets/homz-drawings/kitchen-tiles.pdf)):** Kitchen countertop (`605 mm` depth): **A** `2,690 × 605 mm` (`17.52 sq ft`) + **B** `3,615 × 605 mm` (`23.54 sq ft`; exceeds `3,210 mm` slab & `2.1 m` lift — plan 1 epoxy-matched seam at corner return) + **C** `1,315 × 605 mm` (`8.56 sq ft`) = **`49.62 sq ft` net**. Combined with Utility laundry top (`~9.3 sq ft` net) and optional Common Lobby Vanity top (`5.75 sq ft` net) = **`~59–65 sq ft` net** (`~68–75 sq ft` w/ 15% wastage) = **2 jumbo quartz slabs** (`3,210–3,300 × 1,630–1,650 mm` = `56.3–58.6 sq ft` gross ea; `~112–117 sq ft` total from the **same batch lot**). Kitchen backsplash tiles (`600×1200 mm` satin-matte GVT): **Zone 1** `2,690×600` + `1,000×720` (`25.12 sq ft`), **Zone 2** `4,220×600` minus `310×250` & `605×250` (`24.79 sq ft`), **Zone 3** `1,920×600` (`12.40 sq ft`) = **`62.31 sq ft` net** (`~71.66 sq ft` w/ 15% wastage = **`~9 pcs` of `600×1200 mm` GVT**). *Pending Homz confirmation:* sink cutout (`740 mm` vs `24"`/`610 mm`).
 * **RO Hygiene & Cabinet Clearances:** Connect `LG WW184ETB` behind an external 10" 5-micron pre-filter and 2.5–3.0 bar PRV; route reject water via an air-gap clamp $\ge 50\text{ mm}$ above the P-trap (decline ₹5k AMC; swap ₹100 candle quarterly and reset via 3s hold per [[finalized-purchases]]). Fit a 12 mm FR ply vertical baffle between gas and induction bays, a 12 mm heat shield 60 mm below the induction hob (5 mm front intake gap), 50 mm rear PNG grommets, and cabinet skirting bridged over the 75 mm concrete drain curb without chipping.
 * **Utility & Laundry Scope Hand-Off:** See [[rooms/utility|Utility & Laundry Balcony]] for the side-by-side Bosch washer/dryer, `1,220 × 665 mm` color-matched quartz folding counter, external Janitor South-wall ironing board dock, `Dormakaba TS 73 V` door closer, and Sumadhura FM White uPVC 3-track parapet enclosure.
 
@@ -66,5 +66,5 @@ FFL (mm)                                           Right Wall (0)
 ```
 
 * **[O] OLD (Builder):** `1,080 mm` R, `1,530 mm` FFL (above hob; relocate).
-* **[X] NEW / HOMZ ([gas-pipe.pdf](assets/homz-drawings/gas-pipe.pdf) — Reject):** `580 mm` R, `1,050 mm` FFL (`200 mm` above counter forces backsplash valve + stone hole; `25 mm` inside `605 mm` Countertop B corner).
+* **[X] NEW / HOMZ ([gas-pipe.pdf](../assets/homz-drawings/gas-pipe.pdf) — Reject):** `580 mm` R, `1,050 mm` FFL (`200 mm` above counter forces backsplash valve + stone hole; `25 mm` inside `605 mm` Countertop B corner).
 * **[*] NEW / RECOMMENDED (BGL Target):** `680–720 mm` R, `650–700 mm` FFL in ventilated `235 mm` bay beside Right-side Gas Domino (*fallback if BGL refuses under-counter:* `680–720 mm` R at `1,000–1,050 mm` FFL).

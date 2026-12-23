@@ -115,13 +115,16 @@ function createFolderNode(
     folderContainer.classList.add("active")
   }
 
-  if (opts.folderClickBehavior === "link") {
-    // Replace button with link for link behavior
+  if (opts.folderClickBehavior === "link" || Boolean(node.data)) {
+    // Replace button with link for link behavior or folders with an index.md page
     const button = titleContainer.querySelector(".folder-button") as HTMLElement
     const a = document.createElement("a")
     a.href = resolveRelative(currentSlug, folderPath)
     a.dataset.for = folderPath
     a.className = "folder-title"
+    if (currentSlug === folderPath) {
+      a.classList.add("active")
+    }
     a.textContent = node.displayName
     button.replaceWith(a)
   } else {
@@ -222,7 +225,7 @@ async function setupExplorer(currentSlug: FullSlug) {
 
     // Nest current page Table of Contents under active item in explorer
     const activeLink = explorerUl.querySelector("a.active") as HTMLAnchorElement | null
-    if (activeLink && activeLink.parentElement) {
+    if (activeLink && activeLink.parentElement && !activeLink.classList.contains("folder-title")) {
       const activeLi = activeLink.parentElement
       const tocSource = document.querySelector(".sidebar.left .toc, .toc") as HTMLElement | null
       if (tocSource) {
