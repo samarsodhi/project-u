@@ -57,12 +57,21 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink (`Cata 150 mm` exhausts dealer/online).
 * **Checks:** Carton must read **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/vertical/digital PCB). Magnet must not grip SS304 sink. Confirm `148 mm` spigot + backdraft shutter.
 
-### 1D. [[false-ceiling-lighting|Whole-Flat Ceiling Lighting]] (`~73` Fixtures + `10 m` Tape · **`₹1.25L–₹1.35L`** Tier 1 / **`₹1.80L–₹1.95L`** `Hybec Pro` · 2 Samples Now, Bulk Post-Putty)
-* **Qty Breakdown:** `51×` `Philips 12W MODCOB 55D` (`46 + 5` spares, `3000K`, `~₹81.6k`), `8×` `7W MODCOB` art gimbals (`~₹11.6k`), `10×` `Jaquar Glide 12W IP54` washroom COBs (`~₹19k`), `4×` Utility/Balcony surface (`~₹7k`), `2× 5 m` `24V 2700K` color rendering index (CRI) 90+ wash tape + `8 m` channel + `1× ELG-75-24A` (`~₹9.5k`).
-* **50%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Single-brand quote with **deferred delivery** & `LS170S` tape check.
-* **30%** [Prakash Lights (Neopolis Kokapet, 10m)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Competing `Hybec Pro` (`50°–60°`) quote & `24V 2700K` tape backup.
-* **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): 15%–20% wholesale `Philips` COB check.
-* **Checks:** **Now:** Tape-test height (`~65–75 mm` → `+120 mm` drop), `Ø 75 mm` cutout & driver pass-through; test **1× `12W` + 1× `7W` at 7:30 PM in B4206** against `0765` & Century chips (zero `4000K`). **Later:** Hold bulk drop until putty + 1st paint coat; bench-test `7 m` BR-03 tape on `ELG-75-24A`.
+### 1D. [[false-ceiling-lighting|Whole-Flat Ceiling Lighting]] (`~71` Fixtures + `10 m` Tape · **`₹1.15L–₹1.45L`** 1-Piece `Hybec Pro` / **`₹1.60L–₹1.70L`** `Philips MODCOB` Trade · 2 Samples Now, Bulk Post-Putty)
+* **Qty Breakdown:** `49×` `12W` `3000K` `50°–60°` wide-beam `CRI 90+` matte-white deep COBs (`46 + 3` spares; `Ø 75 mm` cutout; 1-piece `Hybec Pro/Elite` `~₹1.6k–₹2.0k` vs. 3-piece `Philips MODCOB` `₹3,595` MRP / `₹2,200–₹2,350` trade / `₹2,773` `23-Dec` walk-in quote), `8×` `7W` `CRI 90+` black-baffle art gimbals (`3× 24°` + `5× 36°`), `10×` `12W 3000K CRI 90+ IP54` washroom COBs (`Hybec` / `Jaquar Glide`, `~₹19k`), `4×` Utility/Balcony surface (`~₹7k`), `2× 5 m` `24V 2700K CRI 90+` COB strip + `8 m` `16×16 mm` profile (`>= 10 mm` inner width) + `1× ELG-75-24A` (`~₹9.5k`).
+* **50%** [Prakash Lights (Neopolis Kokapet, 10m)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Single-counter 1-piece **`Hybec Pro/Elite`** (`Ø 75 mm`, `50°–60°`, `CRI 90+`) + `7W` black-baffle gimbals + `12W IP54` wet check + shelf-stocked `24V 2700K CRI 90+` COB strip.
+* **30%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Only if 3-piece `MODCOB` (`23-Dec` quote `₹2,773` = `22.9%` off MRP) negotiates to **`<= ₹2,200–₹2,300` incl. GST** (within `10%` of 1-piece `Hybec`) with `7W MODCOB` included; skip `12V ProGlow` / `LS170S` chasing.
+* **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): `35%–38%` bulk trade price check on `Philips MODCOB` or `Hybec`.
+* **Copy-Paste Dealer / WhatsApp Quote Spec (All `Ø 75 mm` Cutout, Prices Inclusive of `18%` GST):**
+```text
+Need project quote (prices inclusive of 18% GST, with drivers & frames, exact cutout mm & assembled height mm, deferred delivery after putty):
+1. 49 units: 12W Recessed Deep-Baffle COB, 3000K Warm White, CRI >= 90, 50-60 deg wide beam, Matte White trim & inner baffle, Ø 75 mm cutout, <= 75 mm height, non-dimmable (1-piece Hybec Pro/Elite preferred, or Philips 12W MODCOB 55D + white reflector + 1M round white frame).
+2. 8 units: 7W Recessed Adjustable Art Gimbal, CRI >= 90, 2700K preferred (or 3000K), 3x 24-deg + 5x 36-deg, White outer trim + Black anti-glare inner baffle, matching Ø 75 mm cutout, non-dimmable (no CRI 80 COB Pro / Astra).
+3. 10 units: 12W IP54 Washroom Recessed COB, 3000K, CRI >= 90, Ø 75 mm cutout (Hybec IP54 or Jaquar Glide).
+4. 2x 5 m reels: 24V DC, 2700K, CRI >= 90 dot-free COB LED strip (6-8 W/m, in-stock, NO 12V) + 8 m anodized 16x16 mm aluminum profile (>= 10 mm inner PCB width, milky polycarbonate diffuser, clips & end caps).
+Note: Will buy 1x 12W + 1x 7W physical sample first to verify cutout, height & 3000K tone on site before locking bulk order.
+```
+* **Checks:** **Now:** Tape-test height (`<= 75 mm` → `+120 mm` bedroom drop), exact `Ø 75 mm` cutout & driver pass-through; test **1× `12W` + 1× `7W` at 7:30 PM in B4206** against `0765` & Century chips (zero `4000K`). **Later:** Pay `₹0` bulk advance until putty + 1st paint coat; bench-test `7 m` BR-03 tape on `ELG-75-24A`.
 
 ---
 
@@ -170,7 +179,7 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 
 ### Pocket Card: 8 Instant Walk-Away Rules
 1. `LHS` horizontal geysers + mechanical thermostat only (no `RHS`/vertical).
-2. Single-brand `3000K` `55°` COBs (`Philips 12W MODCOB 55D`), `Ø 75 mm` cutout, `+120 mm` bedroom drop, zero `4000K` in Kitchen/Washrooms (2 samples now; bulk post-putty).
+2. Single-brand `3000K` `50°–60°` `CRI 90+` deep COBs (1-piece `Hybec Pro` or negotiated `Philips MODCOB`), `Ø 75 mm` cutout, `+120 mm` bedroom drop, zero `4000K` in Kitchen/Washrooms, zero `12V` cove strips (2 samples now; bulk post-putty).
 3. 2-finger Euro pleat + wipe-clean cordless rollers (no ripple-fold/honeycomb).
 4. Written KD bolted legs (`<= 2.1 m` lift) & delay penalty on custom furniture.
 5. Film Kitchen `CW`/`KFG` (`3M Prestige 70`) before Kitchen 2 cabinets hang.
