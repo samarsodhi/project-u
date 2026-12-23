@@ -12,7 +12,7 @@ status: evergreen
 
 This site hosts the architectural specifications, verified product recommendations, and high-rise engineering protocols for the apartment fit-out.
 
-> **On-the-Road Field Guides:** **[[shop-visit-playbook|Shop Visit & Decision Playbook]]** (chronological 5-phase Hyderabad shop route, non-expert quality checks & walk-away traps) · **[[finalized-purchases|Finalized Purchases]]** (locked appliances & site clearances) · **[Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)**
+> **On-the-Road Field Guides:** **[[shop-visit-playbook|Shop Visit & Sourcing Playbook]]** (unified Wave 1 + Wave 2 Hyderabad shop routes, quantities, GST-inclusive budgets, online BIFL+ art & walk-away rules) · **[[finalized-purchases|Finalized Purchases]]** (locked appliances & site clearances) · **[Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)**
 
 ---
 
@@ -62,5 +62,4 @@ Building envelope resilience, indoor environmental quality, and child safety:
 Permanent cultural heritage and final aesthetic curation:
 
 * **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, Floor-42 ballasted planters, and museum-grade UV glazing.
-* **[[interior-sourcing-guide|Interior Sourcing Guide]]** — Hyderabad physical showrooms, 1-day ORR design route, vetted BIFL online art/decor platforms, and estate/vintage channels.
 * **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.

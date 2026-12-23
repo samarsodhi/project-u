@@ -50,7 +50,6 @@ const explorerConfig = {
 
       // Phase 4: Art & Styling
       "art-wall-decor": 130,
-      "interior-sourcing-guide": 135,
 
       // Separate bottom section: Floor plans & technical drawings
       "plans-drawings": 999,

@@ -1,17 +1,21 @@
 ---
-title: "Shop Visit Playbook"
-aliases: [ showroom-playbook]
-tags: [u-setup, sourcing, procurement, hyderabad]
-created: 2026-12-22
-updated: 2026-12-23
+title: "Shop Visit & Sourcing Playbook"
+aliases: [sourcing-playbook, interior-sourcing-guide]
+tags: [u-setup, sourcing, procurement, decor, art, hyderabad, bifl]
 status: evergreen
 ---
 
-[[index|← Back to Home Overview]] · [[finalized-purchases|Finalized Purchases]] · [[interior-sourcing-guide|Interior Sourcing Guide]]
+[[index|← Back to Home Overview]] · [[finalized-purchases|Finalized Purchases]]
 
-# On-the-Road Shop Visit & Decision Playbook
+# Shop Visit & Sourcing Playbook (Unified Wave 1 + Wave 2)
 
-Chronological field guide for Unit B4206 (The Olympus, Financial District). Run **Phases 1–5 in order**, pull **2 quotes** on big tickets, and tap any shop for Maps. `%` shows primary-buy conviction (quality, selection, price, drive time).
+All Project U procurement, Hyderabad showrooms, Maps links, quantities, GST-inclusive budgets, online BIFL+ art platforms, vintage markets, and walk-away checks compiled into one page.
+
+> **Quick Jump:** **Wave 1 (Dec–Feb):** Shell, Stone, Tiles, Wet Services, Appliances, Hardware & Long-Lead Furniture · **Wave 2 (Feb–May+):** Paint, Curtains, Grilles, Decorative Lamps, IKEA, Art, Spend Rollup & Walk-Away Card.
+
+---
+
+Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Financial District). Covers every irreversible site rough-in, surface slab, wet service, appliance, wardrobe hardware pack, and `8–12 wk` long-lead furniture booking. Prices include 18% goods and services tax (GST). `%` shows primary-buy conviction.
 
 ---
 
@@ -24,97 +28,152 @@ Chronological field guide for Unit B4206 (The Olympus, Financial District). Run 
 
 * **Car Bag:** `0765` chip, Homz chips (`3174 LU`, `158 LU`, `3163 SI`, `424 1D`), `3 m` tape, flashlight, magnet (brass, bronze & stainless steel 304 (SS304) are **non-magnetic**).
 * **3 West-Hyd Loops:** (A) **Kokapet–Gachibowli (10 min):** Laxmi → GL Stone / Om Marmo / Quartile → Prakash Neopolis → Sri Shantinath & White Teak Gachibowli → Elitehaus → Darpan Gachibowli; (B) **Jubilee Hills Rd 36–45 & Madhapur (20 min):** SBMG Rocks / Aakar / Sri Shantinath (Madhapur) → Kajaria → Kitchen Stories → Magari Rd 41 → Stanley, Purple Turtles & Jaipur Rugs Rd 45; (C) **Banjara Hills Rd 2–12 (25 min):** Ganesh Rd 2 → Alankaram Rd 3 → Kalakriti Rd 10 → Darpan / D'Décor / Freedom Tree / Häfele Rd 12.
+* **Reference-Only Galleries (`₹0` locked · browse only):** `FCML Surfaces` (Rd 36, benchmark if upgrading 2 slabs to `Cosentino Dekton` at `₹1.85L–₹2.15L`), `Espacio` (Kondapur), `Casa Mia / Studio Obsidian` (Rd 36 — Homz locks joinery finishes).
 
 ---
 
 ## Phase 1: Pre-Ceiling, Stone & Wet Services (Dec–Jan · Blocks Homz Framing)
 
-### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, 16×16 Channel, Downrods, Hooks]], [[smart-home-automation|Plates]], [[gotchas-and-tips|Optional SPD]])
+### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, Channel, Downrods]], [[smart-home-automation|Plates]], [[gotchas-and-tips|SPD]])
 * **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `8 m` `16×16 mm` anodized channel (BR-03 only).
-* **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar drive unless saving `>= ₹4k`).
-* **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` COBs + wires + optional Type 2 40kA SPD (`Schneider`/`Legrand`/`ABB`/`Havells`).
-* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & **`1× Mean Well ELG-75-24A`** (BR-03 only) online now (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3×` `Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. **SPD optional:** check DB for 4 free slots first. Zero tape above gypsum; skip analog regulators.
+* **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar unless saving `>= ₹4k`).
+* **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` Chip-on-Board (COB) lights + wires + optional Type 2 40kA Surge Protection Device (SPD).
+* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (BR-03) online (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3× Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
 
-### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Optional Lobby Vanity Tops (`20 mm` Engineered Quartz · **2 Jumbo Slabs**, `~65–75 sq ft` Gross)
-* **35%** [SBMG Rocks — KalingaStone Exclusive (100 Ft Rd, Madhapur)](https://maps.google.com/?q=SBMG+Rocks+KalingaStone+Madhapur+Hyderabad) (`+91 99499 01234`) + [Aakar Granites (Plot #P90, Kavuri Hills, Madhapur)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Top local stop for full-slab **`KalingaStone`** (`3250×1650 mm`; inspect ***Crema Gold***, ***Miraggio Gold***, ***Calacatta Rio***). Aakar (2 min away) stocks `KalingaStone`, `AGL` (Asian Granito), `Corian Quartz`, and Indian granites for a same-street price check.
-* **30%** [GL Stone Expo (Vattinagulapalle, Kokapet, 10 min)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad) + [Om Marmo World (Kokapet Yard, off ORR)](https://maps.google.com/?q=Om+Marmo+World+Kokapet+Hyderabad) + [Quartile (Kokapet Village Rd)](https://maps.google.com/?q=Quartile+Kokapet+Hyderabad) (`+91 99852 03010`): Closest full-slab belt. GL Stone carries **`AQ Advantis Quartz`** (`3210×1630 mm`; inspect ***Taj Mahal*** over **`Maple White`**) as Quote 1; Om Marmo covers multi-brand quartz & `Ivory Fantasy` granite; Quartile is an optional curated gallery on the same road.
-* **25%** **Quantra Quartz (Call Pokarna HQ First: `+91 40 2784 2182` / `2789 6361`)** → Active West-Hyd Stockist or [La Italia Marbles (NH 44 Shamshabad / Attapur, 25–30 min via ORR)](https://maps.google.com/?q=La+Italia+Marbles+Shamshabad+Hyderabad): Local Telangana-made **Quantra** (Bretonstone, `3300×1650 mm`; `#1` picks: ***Calacatta Tuscany*** & ***Classic Ivory*** — see Quartz Color Guide). No company retail showroom in West Hyd; confirm stock by phone first, and pair any south ORR run with resident-verified [Stone Park Grani Marmo (Attapur Pillar 264)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad).
-* **10%** [Sri Shantinath Granites & Marbles (Gachibowli opp. Police Commissionerate & Madhapur 100 Ft Rd)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) (`+91 799 799 4321`): High-inventory multi-brand quartz and natural granite benchmark right on the Gachibowli–Madhapur route. *(Skip Kondapur commodity yards like `Shri Gyankamal` / `Rina Granite` unless reverting to natural granite.)*
-* **Checks:** (1) **4-Hr Home Haldi + Oil + Lemon + Tea Test** under an inverted bowl on a real cut offcut (genuine compacted quartz wipes clean; disqualify any yellow ghost). (2) **Hold `3174 LU` + `158 LU` chips & `0765` card under `3000K` light:** verify warm undertone vs. cool white (`Maple White` / `Calacatta Gold`) and discreet Countertop B seam. (3) **8:00–9:30 AM Utility UV Check:** inspect Floor-42 Utility West counter for direct morning East sun (indoor quartz yellows under direct UV; add UV film/blind or keep granite in Utility if hit). (4) **All-In Quote (`2` Slabs Same Batch):** include 18% GST, edge polish, `>= 5 mm` radiused hob/sink cutouts, pre-cutting to `<= 2.4–2.8 m` for the `2.1 m` lift, and **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]; SIPL East Gate yard only).
+### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Same-Batch Jumbo Slabs · `~112–117 sq ft` Gross / `~59–65 sq ft` Net · **`₹76k–₹1.00L`** All-In)
+* **35%** [SBMG Rocks — KalingaStone Exclusive (100 Ft Rd, Madhapur)](https://maps.google.com/?q=SBMG+Rocks+KalingaStone+Madhapur+Hyderabad) (`+91 99499 01234`) + [Aakar Granites (Plot #P90, Kavuri Hills, Madhapur)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Top local stop for full-slab **`KalingaStone`** (`3250×1650 mm`; ***Crema Gold***, ***Miraggio Gold***, ***Calacatta Rio***; **`₹76k–₹92k`**). Aakar (2 min away) stocks `KalingaStone`, `AGL`, `Corian Quartz`, and Indian granites for a same-street price check.
+* **30%** [GL Stone Expo (Vattinagulapalle, Kokapet, 10m)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad) + [Om Marmo World (Kokapet Yard, off Outer Ring Road (ORR))](https://maps.google.com/?q=Om+Marmo+World+Kokapet+Hyderabad) + [Quartile (Kokapet Village Rd)](https://maps.google.com/?q=Quartile+Kokapet+Hyderabad) (`+91 99852 03010`): Closest full-slab belt. GL Stone carries **`AQ Advantis Quartz`** (`3210×1630 mm`; ***Taj Mahal*** `₹78k–₹95k` over ***Maple White*** `₹68k–₹80k`) as Quote 1; Om Marmo covers multi-brand quartz & `Ivory Fantasy` granite (`₹35k–₹42k`); Quartile is an optional curated gallery on the same road.
+* **25%** **Quantra Quartz (Call Pokarna HQ First: `+91 40 2784 2182` / `2789 6361`)** → Active West-Hyd Stockist or [La Italia Marbles (NH 44 Shamshabad / Attapur, 25–30m via ORR)](https://maps.google.com/?q=La+Italia+Marbles+Shamshabad+Hyderabad): Local Bretonstone **Quantra** (`3300×1650 mm`; `#1` picks: ***Calacatta Tuscany*** & ***Classic Ivory***; **`₹82k–₹1.00L`**; see Quartz Color Guide). No company showroom in West Hyd; confirm stock by phone first, and pair any south ORR trip with resident-verified [Stone Park Grani Marmo (Attapur Pillar 264)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad).
+* **10%** [Sri Shantinath Granites & Marbles (Gachibowli opp. Police Commissionerate & Madhapur 100 Ft Rd)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) (`+91 799 799 4321`): High-inventory multi-brand quartz & granite benchmark. *(Skip Kondapur commodity yards like `Shri Gyankamal` / `Rina Granite` unless reverting to granite.)*
+* **Checks:** (1) **4-Hr Home Haldi + Oil + Lemon + Tea Test** on a cut offcut under an inverted bowl (reject any yellow ghost). (2) **Hold `3174 LU` + `158 LU` + `0765` under `3000K` light** on full slabs. (3) **8:00–9:30 AM Utility UV Check:** check Floor-42 Utility West counter for direct morning sun (keep granite or add UV film if hit). (4) **All-In Written Quote:** GST, edge polish, `>= 5 mm` radiused cutouts, pre-cut `<= 2.4–2.8 m` (`2.1 m` lift), **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]; SIPL East Gate yard only).
 
-### 1B-ii. [[kitchen-laundry|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash Tiles (`~96 sq ft` · `dekho` Replaced Quartz Splash)
-* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad): Pick **`600×1200 mm` warm-white satin-matte glazed vitrified tile (GVT)** (`9 mm` thick, `~9` tiles for Kitchen: zero horizontal grout lines across `600 mm` height, `2 mm` color-matched epoxy vertical joints, 100% heatproof behind Gas Domino, saves `₹55k–₹85k` vs 3rd quartz slab).
-* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo `600×1200 mm` stock.
+### 1B-ii. [[kitchen-laundry|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹22k`** Installed)
+* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad): **`600×1200 mm` warm-white satin-matte glazed vitrified tile (GVT)** (`9 mm`, `~9` tiles Kitchen, zero horizontal grout lines, `2 mm` epoxy joints, heatproof behind Gas Domino, saves `₹55k–₹85k` vs. 3rd quartz slab).
+* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock (`₹12k–₹16k` Kitchen alone).
 * **15%** [Hari Hara Enterprises (Gachibowli)](https://maps.google.com/?q=Hari+Hara+Enterprises+Gachibowli+Hyderabad) / [Space Logik (Kondapur)](https://maps.google.com/?q=Space+Logik+Studio+Kondapur+Hyderabad): 10-min West-Hyd backup.
 
-### 1C. [[bathrooms|Horizontal LHS Geysers (1× 15L + 3× 10L), 150 mm Exhausts & Valves]] · [[kitchen-laundry|16G SS304 Sink]]
-* **50%** [Ganesh Plywood & Sanitary (Banjara Hills Rd 2)](https://maps.google.com/?q=Ganesh+Plywood+Sanitary+Rd+2+Banjara+Hills+Hyderabad): Resident-verified stockist of **Horizontal Left-Hand-Side (`LHS`)** Havells (`G/LHS`) & A. O. Smith (`HAS-X1-LHS`) geysers.
+### 1C. [[bathrooms|Wet Services]] (`1× 15L + 3× 10L LHS` Geysers `₹52k–₹58k`, `150 mm` Exhausts, Valves) · [[kitchen-laundry|16G SS304 Sink]]
+* **50%** [Ganesh Plywood & Sanitary (Banjara Hills Rd 2)](https://maps.google.com/?q=Ganesh+Plywood+Sanitary+Rd+2+Banjara+Hills+Hyderabad): Resident-verified **Horizontal Left-Hand-Side (`LHS`)** Havells (`G/LHS`) & A. O. Smith (`HAS-X1-LHS`) stockist.
 * **30%** [Kohler Depod (Jubilee Hills Rd 9)](https://maps.google.com/?q=Kohler+Showroom+Park+View+Enclave+Jubilee+Hills+Hyderabad) / [Kohler Gachibowli](https://maps.google.com/?q=Kohler+Showroom+Gachibowli+Hyderabad): `Kohler July` mixer, `Cuff` faucets & forged dezincification-resistant (DZR) brass valves.
-* **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink check (`Cata 150 mm` exhausts dealer/online).
-* **Checks:** Carton must say **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/`H`, vertical, or digital PCB). Magnet must not grip SS304 sink (no SS202/quartz). Confirm `148 mm` spigot + backdraft shutter.
+* **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink (`Cata 150 mm` exhausts dealer/online).
+* **Checks:** Carton must read **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/vertical/digital PCB). Magnet must not grip SS304 sink. Confirm `148 mm` spigot + backdraft shutter.
 
-### 1D. [[false-ceiling-lighting|Ceiling Lighting]] (2-Step: **2 Samples Now** · Bulk Drop Post-Putty) · [[lighting-ambience|Ambience]]
-* **50%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Inspect **`Philips 12W MODCOB 55D` (`3000K`, `CRI > 90`)** + **`7W MODCOB 24D/36D`** adjustable black-reflector frame, single-brand ~60-fixture bulk quote with **deferred delivery**, & `LS170S` strip stock check.
-* **30%** [Prakash Lights (Neopolis Kokapet, 10 min)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Competing single-brand `Hybec Pro` (`50°–60°`) quote & in-stock `24V 2700K` COB tape backup.
-* **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): Pendants (Brillica) or 15%–20% wholesale `Philips` COB quote check.
-* **Checks:** **Now:** Tape-test assembled `MODCOB` height (`~65–75 mm` → locks `+120 mm` bedroom drop), exact `Ø 75 mm` cutout & **driver pass-through**; buy **1 sample `12W MODCOB 55D (3000K)` + 1 sample `7W MODCOB` gimbal** and test at **7:30 PM inside Flat B4206** against `0765` & Century chips (reject `4000K` for Kitchen/Washrooms). **Later:** Tape-check washroom holes (ream `68 mm` to `Ø 75 mm` for `12W IP54`) first; hold bulk drop until putty + 1st paint coat; bench-test `7 m` BR-03 strip on `ELG-75-24A` pre-install.
+### 1D. [[false-ceiling-lighting|Whole-Flat Ceiling Lighting]] (`~73` Fixtures + `10 m` Tape · **`₹1.25L–₹1.35L`** Tier 1 / **`₹1.80L–₹1.95L`** `Hybec Pro` · 2 Samples Now, Bulk Post-Putty)
+* **Qty Breakdown:** `51×` `Philips 12W MODCOB 55D` (`46 + 5` spares, `3000K`, `~₹81.6k`), `8×` `7W MODCOB` art gimbals (`~₹11.6k`), `10×` `Jaquar Glide 12W IP54` washroom COBs (`~₹19k`), `4×` Utility/Balcony surface (`~₹7k`), `2× 5 m` `24V 2700K` color rendering index (CRI) 90+ wash tape + `8 m` channel + `1× ELG-75-24A` (`~₹9.5k`).
+* **50%** [Philips Light Studio (Gachibowli)](https://maps.google.com/?q=Philips+Light+Lounge+Gachibowli+Hyderabad): Single-brand quote with **deferred delivery** & `LS170S` tape check.
+* **30%** [Prakash Lights (Neopolis Kokapet, 10m)](https://maps.google.com/?q=Prakash+Lights+Neopolis+Kokapet+Hyderabad) / [Rd 36](https://maps.google.com/?q=Prakash+Lights+Rd+36+Jubilee+Hills+Hyderabad): Competing `Hybec Pro` (`50°–60°`) quote & `24V 2700K` tape backup.
+* **20%** [Brillica Lights (Kondapur)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad) / [Troop Bazaar Lighting](https://maps.google.com/?q=Troop+Bazar+Lighting+Market+Hyderabad): 15%–20% wholesale `Philips` COB check.
+* **Checks:** **Now:** Tape-test assembled height (`~65–75 mm` → locks `+120 mm` drop), `Ø 75 mm` cutout & driver pass-through; test **1 sample `12W` + 1 sample `7W` at 7:30 PM inside B4206** against `0765` & Century chips (zero `4000K`). **Later:** Hold bulk drop until putty + 1st paint coat; bench-test `7 m` BR-03 tape on `ELG-75-24A`.
 
 ---
 
-## Phase 2: Long-Lead Bookings & Pre-Cabinet Trades (Jan–Feb)
+## Phase 2: Pre-Cabinet Trades, Appliances & Long-Lead Bookings (Jan–Feb)
 
-### 2A. [[curtains-paint-finishes|Solar Film (3M Prestige 70 on 4 Unshaded Windows · ~₹42k–₹52k)]]
-* **70%** [3M India Architectural Film Dispatch](https://www.3mindia.in/3M/en_IN/building-window-solutions-in/) *(Site Visit)*: Genuine `Prestige 70` roll + written thermal-stress breakage warranty + e-warranty.
-* **20%** [Auto-R-Tist (Kollur)](https://maps.google.com/?q=Auto-R-Tist+Kollur+Hyderabad): Closest West-Hyd studio; demand written **architectural** (not car-tint) 3M warranty.
-* **10%** [3M Architectural Dealers (Jubilee Hills / Madhapur)](https://maps.google.com/?q=3M+Architectural+Window+Film+Jubilee+Hills+Hyderabad): Competing `₹550–₹580/sq ft` quote check.
+### 2A. [[curtains-paint-finishes|Solar Film]] (`3M Prestige 70` on `4` Unshaded Windows · `~75–90 sq ft` · **`₹42k–₹52k`**)
+* **70%** [3M India Architectural Film Dispatch](https://www.3mindia.in/3M/en_IN/building-window-solutions-in/) *(Site Visit)*: Genuine roll + written thermal-stress breakage warranty + e-warranty.
+* **20%** [Auto-R-Tist (Kollur)](https://maps.google.com/?q=Auto-R-Tist+Kollur+Hyderabad): Closest West-Hyd studio; demand written **architectural** 3M warranty.
+* **10%** [3M Architectural Dealers (JH / Madhapur)](https://maps.google.com/?q=3M+Architectural+Window+Film+Jubilee+Hills+Hyderabad): Competing `₹550–₹580/sq ft` quote.
 * **Checks:** **Never use 3M Car Care shops.** Defer shaded `Dining SD` & `MBR SD2` 1 summer (`₹60k–₹75k` saved). **Film Kitchen `CW`/`KFG` BEFORE Kitchen 2 cabinets / RO box hang.** Reject mirrored films.
 
-### 2B. Major Appliances ([[finalized-purchases|5× Bosch Bundle]] + [[kitchen-laundry|Häfele Domino & Chimney]] + [[air-water-cleaning|LG WW184ETB RO]])
-* **55%** [Elitehaus (Vinayak Nagar, Gachibowli)](https://maps.google.com/?q=Elitehaus+Gachibowli+Hyderabad): Sharpest 33%–37% trade-bundle discounts (`WGA254ZSIN`, `WQG2520XIN`, `HBF113BR0I`, `KDN86AID0I`, **`DWB91CJ60I` chimney** target `<= ₹26.5k`, else `Faber Coral BLDC 90`).
-* **30%** [Kitchen Stories – Bosch Partner (Jubilee Hills)](https://maps.google.com/?q=Kitchen+Stories+Bosch+Jubilee+Hills+Hyderabad) + [Häfele Design Centre (Rd 12)](https://maps.google.com/?q=Hafele+Design+Centre+Rd+12+Banjara+Hills+Hyderabad): Live `DWB91CJ60I`, `HBF113BR0I`, Domino display + 2nd bundle quote.
-* **15%** [Bajaj Electronics](https://maps.google.com/?q=Bajaj+Electronics+Gachibowli+Hyderabad) / [Croma](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) / [Reliance Digital (Gachibowli)](https://maps.google.com/?q=Reliance+Digital+Gachibowli+Hyderabad): Best `LG WW184ETB` RO price (`₹28,990`) & Bosch match.
-* **Checks:** Verify oven **mechanical rotary dials**, written **free Floor-42 delivery** + B3 fridge uncrating (`720 mm` doors-off clears `800 mm` lift), and `18–21 mbar` Piped Natural Gas (PNG) jets. Skip store warranties (Bosch Care only) & LG RO AMC.
+### 2B. [[finalized-purchases|Major Appliances]] (`5× Bosch` + `Häfele Domino` `₹52k–₹54k` + `LG RO` `₹28,990` + `Planet FT` Door Seal `₹7.1k` · `₹3.75L` Net New)
+* **55%** [Elitehaus (Vinayak Nagar, Gachibowli)](https://maps.google.com/?q=Elitehaus+Gachibowli+Hyderabad): 33%–37% trade-bundle discounts (`WGA254ZSIN`, `WQG2520XIN`, `HBF113BR0I`, `KDN86AID0I`, `DWB91CJ60I` target `<= ₹26.5k`, else `Faber Coral BLDC 90`).
+* **30%** [Kitchen Stories – Bosch Partner (JH)](https://maps.google.com/?q=Kitchen+Stories+Bosch+Jubilee+Hills+Hyderabad) + [Häfele Design Centre (Rd 12, BH)](https://maps.google.com/?q=Hafele+Design+Centre+Rd+12+Banjara+Hills+Hyderabad): Live `Domino Pair` (`Altius FS 230` Gas + `Bella/Nero 30` Induction) + Master Bedroom (MBR) `Planet FT` acoustic seal (`+ Raven RP120`) + 2nd Bosch quote.
+* **15%** [Bajaj Electronics](https://maps.google.com/?q=Bajaj+Electronics+Gachibowli+Hyderabad) / [Croma](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) / [Reliance Digital (Gachibowli)](https://maps.google.com/?q=Reliance+Digital+Gachibowli+Hyderabad): Best `LG WW184ETB` RO price & Bosch match.
+* **Checks:** Mechanical rotary oven dials, written **free Floor-42 delivery** + B3 fridge uncrating (`720 mm` doors-off clears `800 mm` lift), `18–21 mbar` Piped Natural Gas (PNG) jets. Skip store warranties (Bosch Care only) & LG RO AMC.
 
-### 2C. Leather Sofa, Solid-Wood Furniture & Rugs (`8–12 wk` Lead · [[interior-sourcing-guide|Sourcing Guide]])
-* **Furniture (`45%` / `35%` / `20%`):** [Stanley Superlative Living (Rd 45)](https://maps.google.com/?q=Stanley+Superlative+Living+Rd+45+Jubilee+Hills+Hyderabad) (45%, [[rooms/living-dining|3+2 leather]]) · [Magari (Rd 41)](https://maps.google.com/?q=Magari+Rd+41+Jubilee+Hills+Hyderabad) (35%, `Porto` sofa, ash pieces, [[rooms/kabir-room|Kabir daybed/desk]]) · [Alankaram (Rd 3)](https://maps.google.com/?q=Alankaram+Rd+3+Banjara+Hills+Hyderabad) (20%, solid teak/ash, vertical cane) + **Local Central Provinces (CP) Teak Joiner** ([[rooms/living-dining|dining]], [[rooms/master-bedroom|king bed]], [[rooms/study-guest-room|study]], [[rooms/home-gurudwara|Palki Sahib]]).
-* **Rugs (`55%` / `30%` / `15%`):** [Jaipur Rugs (Rd 45, beside Stanley)](https://maps.google.com/?q=Jaipur+Rugs+Rd+45+Jubilee+Hills+Hyderabad) (55%) · [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) (30%, `STOCKHOLM` wool + `STOPP FILT`) · [Sarita Handa (Rd 36)](https://maps.google.com/?q=Sarita+Handa+Rd+36+Jubilee+Hills+Hyderabad) (15%, cushions/throws).
-* **Checks:** Pinch leather (micro-creases = top-grain; confirm back/sides are not vinyl), rock frames, verify golden-brown CP teak heartwood (no white sapwood), get **KD bolted legs (`<= 2.1 m` lift)** & **written delay penalty** before advance. Zero horizontal cane seats; no motorized recliners.
+### 2C. [[cabinetry-woodwork|Wardrobe & Foyer Solid Hardware]] (`Online Direct` · **`~₹39k`** · Order Before Homz Fit-Out)
+* **Spruce & Pop (`~₹35k`):** `Claro` solid brass in Satin Brass / Smoked Bronze / Warm Gold physical vapor deposition (PVD) (`11×` 256 mm door pulls, `4×` 128 mm drawer pulls, `5×` 28 mm MBR/vanity knobs across MBR, BR-01, BR-03 & Lobby Vanity) + `4× Skye Sparrow` foyer hooks.
+* **Mantara (`~₹3.9k`):** `6×` `W-0024` solid beech elephant knobs for Kabir's room (`BR-02`).
 
-### 2D. [[lighting-ambience|Decorative Statement Lighting]] (`dekho` 2-Stop Cap · Dining Chandelier & Foyer Lantern Only)
-* **60%** [The Purple Turtles (Rd 45, Jubilee Hills)](https://maps.google.com/?q=The+Purple+Turtles+Road+45+Jubilee+Hills+Hyderabad): Zero extra drive (right beside Stanley & Jaipur Rugs on Loop B). Best physical match for B4206's warm modern-Indian palette — solid-brass **Foyer lanterns** and wood/brass **Dining linear chandeliers**.
-* **40%** [The White Teak Company (Gachibowli G Square, 10 min)](https://maps.google.com/?q=The+White+Teak+Company+Gachibowli+Hyderabad) or [Brillica Lights (Kondapur, 12 min)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad): Quick West-Hyd scale check for modern **Dining linear bars** (buy locally only if replaceable bulbs and fair markup; otherwise order `Orange Tree` / `Fos` online for half the price).
-* **Skip by Default (`dekho`):** Skip Prakash Erram Manzil, Tisva, Starry Night, and Troop Bazaar decorative hunting unless the 2 stops above miss — B4206 only needs **2 hardwired decorative pieces** (Dining + Foyer; Lobby Vanity & MBR Mirror already use concealed `3000K` `CRI 95+` halos). **Defer actual purchase until Feb–Mar** after `0765` paint & Dining table size (`220` vs `244 cm`) lock; lock only the ceiling wire drops (`L+SW` Shelly) now.
-* **Checks:** (1) **Demand replaceable E27/E14/GU10 sockets** (reject sealed LED bars that fail in 3 yrs and break `Shelly Dimmer Gen3`). (2) **Magnet-test brass** (real brass never snaps). (3) **Sizing:** Dining linear `>= 2,000 lm` shaded `2700K` (`750–850 mm` above table); Foyer pendant `14"–18"` at `1,950–2,050 mm` AFF clear of `MD` swing.
+### 2D. Long-Lead Loose Furniture, Rugs & Direct-to-Consumer (D2C) Orders (`8–12 wk` Lead · Jan–Feb Booking)
+* **Physical Showrooms:**
+  * **45%** [Stanley Superlative Living (Rd 45, JH)](https://maps.google.com/?q=Stanley+Superlative+Living+Rd+45+Jubilee+Hills+Hyderabad): `1×` Drawing `Classic Leather 3+2` (`₹3.80L–₹4.50L`; top-grain hide, KD legs; vs. `Gulmohar Lane` Tier 1 `₹1.95L–₹2.45L`).
+  * **35%** [Magari (Rd 41, JH)](https://maps.google.com/?q=Magari+Rd+41+Jubilee+Hills+Hyderabad): `3`-pc Kabir ash/teak suite (`1×` daybed+trundle `~₹95k`, `1×` growth desk `~₹45k`, `1×` slotted chair `~₹24k`; **`~₹1.64L`**; optional alts: `Porto` sofa, `Michigan` dining).
+  * **20%** [Alankaram (Rd 3, BH)](https://maps.google.com/?q=Alankaram+Rd+3+Banjara+Hills+Hyderabad): Kabir suite alt (`~₹1.64L`) or selective solid-teak accents (`₹45k–₹87k` ea: foyer credenza+bench, coffee table, Living mural).
+  * **Main Wool Rug (`1× 8×10 ft`):** [Jaipur Rugs (Rd 45, beside Stanley)](https://maps.google.com/?q=Jaipur+Rugs+Rd+45+Jubilee+Hills+Hyderabad) (`55%`, **`₹28k–₹42k`**; `₹78k` collector; optional Gurudwara cotton dhurrie `₹24k`) vs. IKEA `STOCKHOLM` + `2× STOPP FILT` (`₹36.6k`).
+* **Custom Central Provinces (CP) Teak Master Joiner (`5–6` Bolted KD Pieces · **`₹2.72L–₹3.20L`**):** `1×` 8-seat Dining table (`220×100 cm`, 40 mm slab, `₹68k`), `1×` MBR King bed (`72×78 in`, `₹68k`), `1×` BR-01 sofa-bed (`₹68k`), `1×` Foyer shoe credenza + `1×` slatted bench (`₹40k–₹50k`), `1×` Gurudwara Palki Sahib (`₹28k–₹32k`; Amritsar carved `₹52k`), opt. Living relief (`₹20k`).
+* **Online D2C Furniture & Mattress (`4–8 wk` Lead · **`₹2.05L–₹3.05L`**):** `1×` `Gulmohar Lane` Family slipcovered 3-seater (`₹85k–₹95k`); `1×` `Sunday` Latex Plus 8" King mattress (`₹58k`); `Orange Tree`: `1×` `Toshi` coffee table (`₹21.7k`), `1×` `Jupiter`/`Sagano` ottoman (`₹15k–₹21k`), `6×` `Emiko` dining chairs (`₹60k–₹86k`, or `Spin`/`IKEA`); `Spin`: `1×` Patio `Library`/`Troy` chair (`₹24k`) + `2×` MBR `Float` bedsides (`₹14k`).
+* **Checks:** Pinch leather (micro-creases = top-grain; no vinyl back/sides), rock frames, verify golden-brown CP teak heartwood (zero white sapwood), get **KD bolted legs (`<= 2.1 m` lift)** & **written delay penalty** before paying advance. Zero horizontal cane seats; no motorized recliners.
 
 ---
 
-## Phase 3: Empty Flat Finishing & Envelope (Late Feb–Mar · Post-Homz)
+Comprehensive Wave 2 execution and sourcing guide for Unit B4206 after Homz framing completes. Covers empty-flat paint/limewash, curtains/rollers, invisible grilles, decorative lighting, move-in bulk/craft orders, vetted Buy-It-For-Life (BIFL+) online art platforms, Hyderabad vintage markets, and the reconciled interior spend rollup.
 
-### 3A. [[curtains-paint-finishes|Paint & Optional Mineral Limewash (0765 + West TV / Living North)]]
-* **50%** [Asian Paints Beautiful Homes (Gachibowli / JH)](https://maps.google.com/?q=Asian+Paints+Beautiful+Homes+Jubilee+Hills+Hyderabad): Single-account `Royale Luxury Soft Matte` + `Glitz Ultra Matt` + certified `Marmofresco` applicator.
-* **35%** **Limocoat Authorized Applicator** (`limocoat.com`): True slaked-lime matte (`₹150–₹190/sq ft`, no showroom markup).
-* **15%** [San Marco / Novacolor (Banjara Hills)](https://maps.google.com/?q=Novacolor+San+Marco+Banjara+Hills+Hyderabad): Unconstrained Italian `CalceCruda` tier.
-* **Checks:** Run a `2 m` straightedge under torchlight across Living North before opting into limewash; approve a **`2 ft × 2 ft` cured (`12–24 hr`), dead-flat sealed sample board** first. Never say "texture paint"; require quartz-grip mineral primer (not `Decoprime`).
+---
 
-### 3B. [[curtains-paint-finishes|Curtains, Cordless Rollers & Continuous Tracks (D'Décor, Forest KS, MAC/Marvel)]]
-* **45%** [Darpan Furnishings (Gachibowli ORR, 10 min)](https://maps.google.com/?q=Darpan+Furnishings+Gachibowli+Hyderabad) / [Rd 12](https://maps.google.com/?q=Darpan+Furnishings+Rd+12+Banjara+Hills+Hyderabad): Closest flagship, curated swatch wall, doorstep measure & install.
+## Phase 3: Empty-Flat Finishing, Envelope & Decorative Lighting (Late Feb–Mar)
+
+### 3A. [[curtains-paint-finishes|Paint & Optional Mineral Limewash]] (`~5,000–5,500 sq ft` Walls · **`₹85k–₹1.25L`** Base · Optional Limewash **`+₹35k–₹78k`**)
+* **50%** [Asian Paints Beautiful Homes (Gachibowli / JH)](https://maps.google.com/?q=Asian+Paints+Beautiful+Homes+Jubilee+Hills+Hyderabad): Single-account `Royale Luxury Soft Matte 0765` + West TV `Glitz Ultra Matt` + certified `Marmofresco` applicator.
+* **35%** **Limocoat Authorized Applicator** (`limocoat.com`): True slaked-lime matte on `~221 sq ft` West TV + Living North (`₹150–₹190/sq ft`, **`₹35k–₹42k`** Tier 1 bundled; no showroom markup).
+* **15%** [San Marco / Novacolor (Banjara Hills)](https://maps.google.com/?q=Novacolor+San+Marco+Banjara+Hills+Hyderabad): Unconstrained Italian `CalceCruda` tier (`₹62k–₹78k` Tier 2).
+* **Checks:** Run a `2 m` straightedge under torchlight across Living North before opting into limewash; approve a **`2 ft × 2 ft` cured (`12–24 hr`), dead-flat sealed sample board** first. Never say "texture paint"; mandate quartz-grip mineral primer (not `Decoprime`).
+
+### 3B. [[curtains-paint-finishes|Curtains, Cordless Rollers & Continuous Tracks]] (`7` Habitable Openings · **`₹1.00L–₹1.30L`** Tier 1 / **`₹2.3L–₹2.8L`** Tier 2)
+* **Scope:** `5×` double-layer `2.0×–2.2×` 2-finger Euro-pleat drapery sets (`D'Décor`/`Sarom` Blue Wool 6+ dim-out/blackout + weighted voile sheers) + `2×` cordless blackout cassette rollers (`MBR W3`, `BR-02 W1`) + continuous `MAC`/`Marvel` or `Forest KS` tracks (`+₹6k` on `SD`/`SD2`).
+* **45%** [Darpan Furnishings (Gachibowli ORR, 10m)](https://maps.google.com/?q=Darpan+Furnishings+Gachibowli+Hyderabad) / [Rd 12](https://maps.google.com/?q=Darpan+Furnishings+Rd+12+Banjara+Hills+Hyderabad): Closest flagship, curated swatch wall, doorstep measure & install.
 * **40%** [Bhavani Furnishings (Domalguda)](https://maps.google.com/?q=Bhavani+Furnishings+Domalguda+Hyderabad): Designer-trade wholesale (15%–25% sharper on `D'Décor`/`Sarom` + tracks); pit against Darpan.
-* **15%** [D'Décor Exclusive (Rd 12)](https://maps.google.com/?q=D+Decor+Store+Rd+12+Banjara+Hills+Hyderabad): Full flagship `Blue Wool 6+` & blackout catalog beside Darpan Rd 12.
-* **Checks:** **Flashlight-test** `300–350 GSM` triple-weave vs. detachable 3-pass blackout (pick 3-pass if light bleeds on MBR `SD2` & BR-01 `W2`). Order must specify: `2.0×–2.2×` **2-finger Euro pinch pleat**, uncut single-piece tracks (`Forest KS` on Dining `SD` & MBR `SD2`), baton wands, `10–15 mm` floor hover (Roborock), `50–100 g/m` sheer lead weights, and bare reinforced cement concrete (RCC) mounting in `+100 mm` bedrooms. Reject **ripple-fold**, **honeycomb blinds**, and 100% pure flax.
+* **15%** [D'Décor Exclusive (Rd 12, BH)](https://maps.google.com/?q=D+Decor+Store+Rd+12+Banjara+Hills+Hyderabad): Full flagship `Blue Wool 6+` & blackout catalog beside Darpan Rd 12.
+* **Checks:** **Flashlight-test** `300–350` grams per square meter (GSM) triple-weave vs. detachable 3-pass blackout (pick 3-pass if light bleeds on MBR `SD2` & BR-01 `W2`). Order must specify: uncut single-piece tracks, baton wands, `10–15 mm` floor hover (Roborock), `50–100 g/m` sheer lead weights, and bare reinforced cement concrete (RCC) mounting in `+100 mm` bedrooms. Reject **ripple-fold**, **honeycomb blinds**, and 100% pure flax.
 
 ### 3C. [[safety-security|Balcony SS316 Invisible Grilles]] & [[rooms/utility|Utility uPVC]] (`Post-BREPL Approval`)
-* **55%** Community-vetted **SS316 Invisible Grille** & [UPVC Works (Kukatpally)](https://maps.google.com/?q=UPVC+Windows+Kukatpally+Hyderabad) (know Tower B rules) · **30%** [Fenesta uPVC (Jubilee Hills)](https://maps.google.com/?q=Fenesta+Showroom+Jubilee+Hills+Hyderabad) (3-track White uPVC benchmark) · **15%** [Phifer Mesh Dealer](https://maps.google.com/?q=Phifer+Mosquito+Mesh+Hyderabad) (`SeeVue` black SS304 mesh, not vinyl `TuffScreen`). Magnet-test `2.5 mm` SS316 grille cable (`50 mm` pitch).
+* **55%** Community-vetted **SS316 Invisible Grille** & [UPVC Works (Kukatpally)](https://maps.google.com/?q=UPVC+Windows+Kukatpally+Hyderabad) (know Tower B rules) · **30%** [Fenesta uPVC (JH)](https://maps.google.com/?q=Fenesta+Showroom+Jubilee+Hills+Hyderabad) (3-track White uPVC benchmark) · **15%** [Phifer Mesh Dealer](https://maps.google.com/?q=Phifer+Mosquito+Mesh+Hyderabad) (`SeeVue` black SS304 mesh, not vinyl `TuffScreen`). Magnet-test `2.5 mm` SS316 grille cable (`50 mm` pitch).
+
+### 3D. [[lighting-ambience|Decorative Lighting]] (`dekho` 2-Stop Cap · Order Feb–Mar After `0765` Paint & Dining Table Lock)
+* **Hardwired Statement Pair (`2` Pieces Only · **`₹62.5k–₹78k`** Local Tier 2 vs. **`₹25k–₹37k`** Online Tier 1):**
+  * **60%** [The Purple Turtles (Plot 885, Rd 45, JH)](https://maps.google.com/?q=The+Purple+Turtles+Road+45+Jubilee+Hills+Hyderabad): Beside Stanley & Jaipur Rugs. `1×` solid-brass Foyer lantern (`14"–18"`, `~₹28.5k`) + `1×` wood/brass Dining linear chandelier (`~₹34k`), plus optional `Beruru` planters (`₹7.5k–₹11.5k` ea).
+  * **40%** [The White Teak Company (G Square, Gachibowli, 10m)](https://maps.google.com/?q=The+White+Teak+Company+Gachibowli+Hyderabad) or [Brillica Lights (Kondapur, 12m)](https://maps.google.com/?q=Brillica+Lights+Kondapur+Hyderabad): Quick West-Hyd scale check (`₹35k–₹45k` ea locally; else buy online: `Orange Tree` Dining linear `₹13k–₹18.4k` + `Fos` Foyer brass lantern `₹12.5k–₹18.5k`). *Skip Prakash Erram Manzil, Tisva, Starry Night & Troop Bazaar decorative hunting.*
+* **Loose Direct-to-Consumer (D2C) Lamps & Sconces (`~₹64k–₹68k`):** `Orange Tree` (`1× Velar` arc + `3× Ayra/Kaze` floor lamps + `1× Semer` desk + `1× Henka` sconce: `₹56k–₹60k`) + `2× EGLO SERAS` + `1× Whispering Homes` sconces (`₹7.5k`).
+* **Checks:** Demand **replaceable E27/E14/GU10 sockets** (reject sealed LED bars that break `Shelly Dimmer Gen3`), **magnet-test brass**, verify Dining linear `>= 2,000 lm` shaded `2700K` (`750–850 mm` above table) & Foyer pendant at `1,950–2,050 mm` above finished floor (AFF) clear of `MD` swing.
 
 ---
 
-## Phase 4–5: Move-In Week (Apr) & Post-Move-In Art (May+)
+## Phase 4: Move-In Week Basics, Direct Craft & Smart/Tech (April)
 
-* **4A. Bulk Basics (`80%` / `20%`):** [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) (`STOCKHOLM` rug + `STOPP FILT`, `2× STENTRAPPA 18L`, `Wide-Belly` planters, [[bathrooms|JÄMTSTARR drapes]], [[rooms/kabir-room|BERGLÄRKA desk]]; *skip `VIDGA`, `KROKFJORDEN`, `MORABO`, `PEVA`*) · [Kokapet Nurseries](https://maps.google.com/?q=Plant+Nursery+Kokapet+Hyderabad) (20%, *ZZ Raven* / *Sansevieria* + `5 kg` pebbles). *Online:* `in.modo.store` ([[smart-home-automation|Aqara]]), `robu.in`, `in.element14.com` ([[false-ceiling-lighting|WAGO]]), Amazon/D2C ([[air-water-cleaning|Coway, Roborock]], [[audio-entertainment|Sonos]], [[wifi-internet|GL.iNet]], [[interior-sourcing-guide|Gulmohar Lane / Spin / Sunday]]).
-* **5A. [[art-wall-decor|Art & Framing]] (May+, Live Light · `45%` / `35%` / `20%`):** [Kalakriti Gallery (Rd 10)](https://maps.google.com/?q=Kalakriti+Art+Gallery+Banjara+Hills+Hyderabad) (45%, archival serigraphs) · [Freedom Tree (Rd 12)](https://maps.google.com/?q=Freedom+Tree+Rd+12+Banjara+Hills+Hyderabad) (35%, wall textiles) · [Chitramayee Gallery (Kavuri Hills)](https://maps.google.com/?q=State+Gallery+of+Art+Kavuri+Hills+Hyderabad) + [Banjara Hills Framers](https://maps.google.com/?q=Custom+Picture+Framing+Banjara+Hills+Hyderabad) (20%, originals + `5 mm` archival spacer refit for Persian carpet). Reject frosted acrylic or glossy float glass under ceiling gimbals; no heavy glass over beds.
+* **IKEA Hyderabad (HITEC City · `80%` · **`₹55k–₹1.10L`**):** [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) — `1× POÄNG` + footstool (`₹14.5k–₹18.9k`), `1× KOMPISHÄNG` pouffe (`₹13k`), `1× RÖDFLIK` KBR lamp (`₹9k`), `2× STENTRAPPA 18L` bins (`₹5k`), `10× SOLHETTA` `2700K CRI 90+` bulbs (`₹3k–₹4k`), `4× JÄMTSTARR` shower drapes (`₹4k–₹5k`), `1–2×` wide-belly planters (`₹5k`), opt. `STOCKHOLM` wool rug + `2× STOPP FILT` (`₹36.6k`) or `BERGLÄRKA` desk (`₹15k`). *Skip `VIDGA`, `KROKFJORDEN`, `MORABO`, `PEVA`.*
+* **Plants (`20%`):** [Kokapet Nurseries](https://maps.google.com/?q=Plant+Nursery+Kokapet+Hyderabad) (*ZZ Raven* / *Sansevieria* + `5 kg` ballast pebbles).
+* **Direct Craft & Sacred Decor (`₹57k–₹72k`):** `1× GiTAGGED` 16"–20" Thanjavur Nataraja plate (`₹10k–₹16.5k`; `Devsabha` 27" fallback `₹44k`), `1×` SW terracotta floor urn + preserved stems (`₹7.5k–₹11k`), `1× Woodsify` Size L 3D World Map (`₹5.7k–₹9.5k`), `1× Rustle` wooden menu board (`₹7.5k–₹8.5k`), BR-03 `Ik Onkar` brass plaque + heritage print + Chaur/Rumala + `6×9 ft` Panja cotton dhurrie & khes (`~₹26k`).
+* **Online Tech & Appliances:** `in.modo.store` ([[smart-home-automation|Aqara]]), `robu.in` / `in.element14.com` (`WAGO`), Amazon/D2C ([[air-water-cleaning|Coway, Roborock]], [[audio-entertainment|Sonos]], [[wifi-internet|GL.iNet]]).
 
 ---
 
-## Pocket Card: 8 Instant Walk-Away Rules
+## Phase 5: Post-Move-In Art, Soft Accents & Vintage Channels (May+, Live Light)
+
+* **Hyderabad Galleries & Accents (Live-Light Selection):** [Kalakriti Art Gallery (Rd 10, BH)](https://maps.google.com/?q=Kalakriti+Art+Gallery+Banjara+Hills+Hyderabad) (`45%`, `1–2` framed works `₹35k–₹77k` Tier 2) · [Freedom Tree (Rd 12, BH)](https://maps.google.com/?q=Freedom+Tree+Rd+12+Banjara+Hills+Hyderabad) (`35%`, `1–2×` woven textiles `₹10k–₹24k`) · [Sarita Handa (Rd 36, JH)](https://maps.google.com/?q=Sarita+Handa+Rd+36+Jubilee+Hills+Hyderabad) (opt. `4–8` cushions + `1–2` throws `₹15k–₹35k`) · [Good Earth (Rd 12, BH)](https://maps.google.com/?q=Good+Earth+Rd+12+Banjara+Hills+Hyderabad) (opt. SW vessel `₹18k–₹24k`).
+
+### Online BIFL+ Art & Decor Platforms (India)
+| Platform / Route | B4206 Qty & Spend | Range | Value for Money (VFM) | Func | Dur | Style | Overall | Top Failure Mode | Link |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **[Used]** Signed Serigraphs + Teak Framer | `0–1×` hero (`₹15k–₹60k`) | ₹15k–₹60k | 9.5 | 9.0 | **9.8** | 9.6 | **9.5** | Unverified certificates of authenticity (COAs); buy gallery provenance, acid-free mat. | [Saffronart](https://www.saffronart.com) |
+| **[Tier 1]** Dessine Art (315 GSM + Oak) | `1` pair (`₹9.5k–₹14k`) + opt. triptych (`₹16.5k`) | ₹3.5k–₹14k | 9.0 | 8.8 | **8.6** | 8.8 | **8.8** | Reject 210 GSM pulp; acrylic scratches dry (damp microfiber only). | [Dessine Art](https://dessineart.com) |
+| **[Tier 1]** MeMeraki (Mineral Folk Art) | `0–1×` shaded (`₹4.5k–₹28k`) | ₹4.5k–₹28k | 8.8 | 8.5 | **8.7** | 9.2 | **8.8** | Natural pigments fade in sun; hang shaded or behind ultraviolet (UV) glass. | [MeMeraki](https://www.memeraki.com) |
+| **[Tier 1]** Freedom Tree (Woven Hangings) | `1–2×` textiles (`₹10k–₹24k`) | ₹8.5k–₹14k | 8.7 | 9.0 | **8.5** | 8.9 | **8.8** | Open weave traps dust; vacuum quarterly on low suction. | [Freedom Tree](https://freedomtree.in) |
+| **[Tier 2]** Artisera (Serigraphs / Pichwai) | `0–1×` focal (`₹25k–₹60k+`) | ₹25k–₹3.5L | 7.8 | 9.2 | **9.6** | 9.8 | **9.3** | Heavy >12 kg shears drywall plugs; anchor via Fischer masonry plugs. | [Artisera](https://www.artisera.com) |
+| **[Tier 2]** Baaya Design (Dhokra / Teak) | `0–1×` relief (`₹18k–₹45k`) | ₹18k–₹1.8L | 8.0 | 9.4 | **9.7** | 9.5 | **9.3** | Unlacquered brass oxidizes; specify factory matte polyurethane (PU) sealer. | [Baaya Design](https://baayadesign.com) |
+| **[Tier 2]** House of Things (Brass/Marble) | `0–1×` accent (`₹12k–₹35k`) | ₹12k–₹2.5L | 7.5 | 9.0 | **9.5** | 9.7 | **9.1** | Chemical sprays strip patinas; dust strictly with dry soft brush. | [House of Things](https://www.thehouseofthings.com) |
+| **[Tier 2]** Mojarto (Originals / 310 GSM) | `0–1×` original (`₹10k–₹45k`) | ₹10k–₹2.0L | 8.2 | 9.0 | **9.2** | 9.3 | **9.0** | Rolled canvases crack on green pine; mandate kiln-dried teak bars. | [Mojarto](https://www.mojarto.com) |
+| **[Tier 2]** Oorjaa (Stone-Dust / Fiber) | `0–1×` relief (`₹28k–₹32k`) | ₹9.5k–₹45k | 8.4 | 8.8 | **8.8** | 9.4 | **8.9** | Absorbs moisture; keep out of wet baths & utility balcony. | [Oorjaa](https://oorjaa.in) |
+| **[Reject]** Best of Bharat / Pepperfry D2C | **`0` (`Reject`)** | ₹1.5k–₹12k | 5.5 | 6.0 | **5.0** | 6.5 | **5.6** | 120–180 GSM polyester sags, vinyl peels, 3 mm MDF swells; 3–8 wk delays. | Reject |
+
+### Hyderabad Secondary, Vintage & Estate Channels (`r/hyderabad`)
+| Channel / Venue | B4206 Qty & Spend | Range | VFM | Func | Dur | Style | Overall | Top Failure Mode | Access |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
+| **[Used]** MyGate (FD/Kokapet) & ISB / Sainikpuri | `0–2` frames (`₹2k–₹15k`) | ₹2k–₹25k | 9.5 | 8.5 | **8.8** | 8.5 | **8.9** | Fast sell-out on Good Earth / Artisera pieces; self-pickup. | MyGate / Expat |
+| **[Tier 1]** Chitramayee State Gallery (Kavuri Hills) & JNAFAU | `0–1×` original (`₹5k–₹25k`) | ₹3k–₹30k | 9.2 | 9.0 | **8.8** | 9.0 | **9.0** | Sold unframed; commission local seasoned teak framing. | [State Gallery](https://stategalleryofart.in/) |
+| **[Tier 1]** Vintage Art (Shaikpet / Whisper Valley Rd) | `0–1×` teak/brass (`₹5k–₹25k`) | ₹3.5k–₹35k | 8.5 | 8.5 | **9.0** | 8.6 | **8.7** | 30%–40% opening markup; inspect Burma teak for splits. | Shaikpet (20m) |
+| **[Tier 2]** Kalakriti Art Gallery (Rd 10, BH) | `0–2×` framed (`₹35k–₹77k`) | ₹15k–₹5.0L+ | 8.4 | 9.5 | **9.6** | 9.8 | **9.4** | Gallery markup; signed serigraphs sell out fast. | [Kalakriti](https://kalakriti.in/) |
+| **[Tier 2]** Moughal Art Decoration House (Masab Tank) | `0–1×` brass (`₹8k–₹25k`) | ₹8k–₹1.5L+ | 8.0 | 8.5 | **9.2** | 9.2 | **8.8** | Mixes *devdi* pieces with reproductions; negotiate 35%–50% off. | Masab Tank |
+| **[Reject]** Jummerat Bazaar & Erragadda Flea Market | **`0` (`Reject`)** | ₹500–₹8k | 3.5 | 4.0 | **4.5** | 4.0 | **4.0** | Acid-aged iron sold as brass; active woodworm (*ghun*); zero provenance. | Reject |
+
+* **Direct-Framer & Vintage Inspection Protocol:** Locked Persian wall carpet refit = **`₹3.7k`** (`5 mm` archival breathing spacer + acid-free backing `₹2.5k` + aluminum Z-bar cleat `₹1.2k` via [Banjara Hills Framers](https://maps.google.com/?q=Custom+Picture+Framing+Banjara+Hills+Hyderabad)). Frame future 310 GSM prints (`₹4k–₹8k` ea) in seasoned CP teak; anchor heavy pieces with `8×50 mm` Fischer DuoPower plugs (no heavy glass over beds; no glossy float glass under gimbals). Vintage checks: (1) **Neodymium magnet** (solid brass/copper never snaps), (2) **Frass quarantine** (reject 1–2 mm woodworm pinholes; wipe vintage timber with borax/turpentine), (3) **Price anchor** at 50%–60% of ask (`~₹1,000–₹1,400/kg` solid brass).
+
+---
+
+## Interior Sourcing Spend Rollup & Pocket Card
+
+* **Combined Wave 1 + Wave 2 Sourcing Envelope:** **`~₹15.5L–₹22.5L`** across surfaces, loose furniture, drapery, lighting, paint/film, hardware, and decor (low end = Tier 1 VFM sofas/Kabir desk; high end = Stanley leather + Magari Kabir suite + optional limewash). *Excludes:* Homz turnkey (`₹20.89L`), 8 locked major appliances (`₹3.75L` net new in [[finalized-purchases]]), and MEP/tech systems (`~₹3.5L–₹5.5L` across bathrooms, smart home, air/water/robot, security grilles, Wi-Fi, audio — see Master Budget Ledger).
+
+### Pocket Card: 8 Instant Walk-Away Rules
 1. `LHS` horizontal geysers + mechanical thermostat only (no `RHS`/vertical).
 2. Single-brand `3000K` `55°` COBs (`Philips 12W MODCOB 55D`), `Ø 75 mm` cutout, `+120 mm` bedroom drop, zero `4000K` in Kitchen/Washrooms (2 samples now; bulk post-putty).
 3. 2-finger Euro pleat + wipe-clean cordless rollers (no ripple-fold/honeycomb).
