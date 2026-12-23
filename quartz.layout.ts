@@ -27,7 +27,7 @@ const explorerConfig = {
       "high-rise-engineering-gotchas": 10,
       "cabinetry-woodwork": 20,
       "kitchen-laundry": 30,
-      "kitchen-quartz-color-guide": 31,
+      "kitchen-countertop-backsplash-guide": 31,
       "bathrooms": 40,
       "false-ceiling-lighting": 45,
       "lighting-ambience": 50,
