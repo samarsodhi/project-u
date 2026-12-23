@@ -47,9 +47,17 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **Checks:** (1) **Trivet Gate:** Lock quartz if daily cooks use trivets; else pivot to `Ivory Fantasy` granite (`₹35k–₹42k`). (2) **4-Hr *Haldi* + Oil + Lemon + Tea Test** on a cut offcut under a bowl (zero yellow ghost) + check `3174 LU`/`158 LU`/`0765` under `3000K`. (3) **2-Slab Yield & Utility:** Slab 2 leaves `3,250×1,045 mm` (`₹0` extra stone for Utility folding + Vanity); **retain builder granite** on Utility South sink; add East uPVC UV film/blind (`₹4k–₹6k`) to shield quartz & Bosch housings. (4) **All-In Quote:** GST, polish, `>= 5 mm` radii, `<= 2.4–2.8 m` pre-cut (`2.1 m` lift), **zero upstand**, **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]).
 
 ### 1B-ii. [[kitchen-laundry/|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹32k`** Installed)
-* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad) + [Nexion (Rd 36)](https://maps.google.com/?q=Nexion+Tiles+Road+36+Jubilee+Hills+Hyderabad) ([+91 40 4585 1113](tel:+914045851113)): **`9 mm` `600×1200 mm` satin-matte GVT** (`~9` Kitchen tiles, zero upstand, `MYK Laticrete SP-100` epoxy vertical joints + **`2 mm` neutral-cure silicone** at counter per TCNA EJ171; see [[kitchen-laundry/kitchen-countertop-backsplash-guide|Countertop & Backsplash Guide]]). Kajaria Tier 1 `₹12k–₹16k` vs. Nexion *Satinato* Tier 2 `₹22k–₹29k`.
-* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock (`Travenstone Cream`, `Italus Ivory`).
+* **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad) + [Nexion (Rd 36)](https://maps.google.com/?q=Nexion+Tiles+Road+36+Jubilee+Hills+Hyderabad) ([+91 40 4585 1113](tel:+914045851113)): **`9 mm` `600×1200 mm` smooth satin-matte GVT** (`~12–13` tiles / `6–7` single-batch boxes, zero upstand, `MYK Laticrete SP-100` epoxy vertical joints + **`2 mm` neutral-cure silicone** at counter per TCNA EJ171; see [[kitchen-laundry/kitchen-countertop-backsplash-guide|Countertop & Backsplash Guide]]). **Warm Alabaster SKUs:** Nexion *Satinato* (`Endless Avorio`, `Botticino Satinato`, Tier 2 `₹22k–₹29k`) vs. Kajaria (`Cardiff / Bristol Ivory`, `Oslo Marfil` Matt, Tier 1 `₹12k–₹16k`).
+* **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock (Alabaster: `Cardiff/Bristol Ivory`, `Satin Ivory`, `Italus Ivory`; Travertine: `Travenstone Cream`).
 * **15%** [Hari Hara Enterprises (Gachibowli)](https://maps.google.com/?q=Hari+Hara+Enterprises+Gachibowli+Hyderabad) / [Home 360 Degree (Rd 40)](https://maps.google.com/?q=Home+360+Degree+Road+40+Jubilee+Hills+Hyderabad): West-Hyd & Nexion display backup.
+* **Copy-Paste Stock Check (WhatsApp Before Driving):**
+```text
+Hi, checking ready Hyderabad stock for 7 boxes (~100 sq ft, single batch/shade) of 600x1200 mm (9 mm rectified) plain warm-ivory / alabaster smooth satin-matte GVT (not glossy, not chalky/gritty matte):
+- Nexion Satinato: Endless Avorio / Botticino Satinato
+- OR Kajaria Eternity/GresTough: Cardiff Ivory / Bristol Ivory / Oslo Marfil Matt
+- OR Simpolo: Satin Ivory / Italus Ivory Satin
+Please confirm ready stock and per-sq-ft rate incl. 18% GST.
+```
 
 ### 1C. [[bathrooms|Wet Services]] (`1× 15L + 3× 10L LHS` Geysers `₹52k–₹58k`, `150 mm` Exhausts, Valves) · [[kitchen-laundry/|16G SS304 Sink]]
 * **50%** [Ganesh Plywood & Sanitary (Banjara Hills Rd 2)](https://maps.google.com/?q=Ganesh+Plywood+Sanitary+Rd+2+Banjara+Hills+Hyderabad): Resident-verified **Horizontal Left-Hand-Side (`LHS`)** Havells (`G/LHS`) & A. O. Smith (`HAS-X1-LHS`) stockist.
