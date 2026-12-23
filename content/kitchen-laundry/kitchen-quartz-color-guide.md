@@ -13,7 +13,7 @@ status: evergreen
 
 Visual and technical color-matching reference for Unit B4206's `20 mm` engineered quartz worktops (**2 jumbo slabs, same batch lot**, covering Kitchen `49.62 sq ft` + Utility `9.3–15.66 sq ft` + optional Lobby Vanity `5.75 sq ft`) across **Quantra**, **KalingaStone**, and **Advantis**.
 
-> **Verdict:** Pick a **polished, warm-ivory or creamy pearl off-white quartz with subtle hazel-gold or soft taupe veining**. Lock **Quantra *Calacatta Tuscany*** (or ***Classic Ivory*** for an invisible Countertop B seam) first, **KalingaStone *Crema Gold*** second, and **Advantis *Taj Mahal*** as your Kokapet upgrade over *Maple White*.
+> **Verdict (`dekho` Locked Hybrid):** Lock **2 same-batch jumbo `20 mm` quartz slabs** for horizontal counters only (Kitchen `49.62` + Utility folding `9.3` + Lobby Vanity `5.75 sq ft` from Slab 2's paid `3,250×1,045 mm` leftover), pair with **`9 mm` `600×1200 mm` satin-matte glazed vitrified tile (GVT) backsplash (zero quartz upstand)**, and **retain existing builder granite on the Utility South scrub sink**. Top tones: **Quantra *Calacatta Tuscany*** (or ***Classic Ivory*** for an invisible Countertop B seam), **KalingaStone *Crema Gold***, and **Advantis *Taj Mahal***. *(Pivot all horizontal counters to natural granite only if daily cooks will not enforce trivets.)*
 
 ![Kitchen Laminates & Quartz Countertop Comparison Board](../assets/decor/kitchen-quartz-color-comparison.png)
 
@@ -37,12 +37,14 @@ Same kitchen render with the top 4 quartz options plus the natural granite basel
 
 ---
 
-## 1. Inversion First: Four Choices to Reject
+## 1. `dekho` Surface Architecture & Four Choices to Reject
 
-1. **Stark Cool/Blue-White or Glass-Flecked Bright White** (including *Advantis Maple White* unless proven warm under `3000K` LEDs): turns `158 LU Taupe` (`#9C9187`) muddy, clashes with `0765 Morning Glory` (`#F0EFE8`), and highlights every turmeric (*haldi*) drop.
-2. **Bold, Heavy-Vein Statuario / Thick-Vein Calacatta** (e.g., *Quantra Calacatta Monteguidi*): Countertop B (`3,615 mm`) exceeds every jumbo slab (`3,210–3,300 mm`) and Tower B's `2.1 m` lift, forcing a corner seam that thick veins expose sharply. Busy veining also fights two glossy Lucida laminates plus the fluted-glass display shutter.
-3. **Mid-Dark Beige or Brown-Heavy Quartz** (e.g., *Quantra Antique Beige 3074*, *KalingaStone Crema Scuro*): merges into `3174 LU Brown Sugar` (`#7B5238`), killing horizontal contrast in the `13'10" × 13'0"` room.
-4. **Honed / Matte Quartz Finishes:** Grab cooking oil, fingerprints, and *haldi* pigment faster than polished quartz; keep the matte sheen break on the `600×1200 mm` satin-matte glazed vitrified tile (GVT) backsplash instead.
+**Why Hybrid Beats "Quartz Everywhere" or "Separate Utility Granite":** Two `605 mm` kitchen runs fill two rows (`1,210 mm`) of a `1,650 mm` slab, leaving a `440 mm` strip too narrow for a third counter. Kitchen alone (`49.62 sq ft`) forces **2 jumbo slabs**, leaving **`3,250 × 1,045 mm` (`~36.5 sq ft`)** of paid quartz on Slab 2 that yields Utility folding (`9.3 sq ft`) + Lobby Vanity (`5.75 sq ft`) for `₹0` extra stone. Buying a separate Utility granite piece wastes paid stone (`+₹8k–₹14k`), while running `20 mm` quartz up the `62.31 sq ft` backsplash forces a 3rd slab (`+₹55k–₹85k`), steals `12–14 mm` behind the Gas Domino, and risks resin scorching and switchbox cracks. Retaining dark builder granite on the Utility South scrub sink (`5.39 sq ft`) protects against *kadhai* scrubbing, bleach, and acid cleaners.
+
+1. **Stark Cool/Blue-White or Heavy-Vein Statuario:** Cool whites (including *Advantis Maple White* unless warm under `3000K`) turn `158 LU Taupe` muddy and spotlight *haldi*; thick veins (*Calacatta Monteguidi*) expose Countertop B's corner seam (`3,615 mm` exceeds `3,210–3,300 mm` slabs and Tower B's `2.1 m` lift).
+2. **Mid-Dark Beige/Brown Quartz or Honed Quartz:** Dark tones (*Antique Beige*, *Crema Scuro*) merge into `3174 LU Brown Sugar`; honed quartz grabs oil and *haldi* faster than polished quartz (keep matte texture on the `9 mm` GVT backsplash).
+3. **Full-Height Quartz Backsplash or `75–100 mm` Quartz Upstand:** `r/CounterTops` flags permanent resin browning behind gas burners (`150–200°C`), and a `75–100 mm` upstand creates a grease ledge while forcing lengthwise ripping of `600×1200 mm` tiles.
+4. **Rigid Grout at the 90° Countertop-to-Tile Joint:** Per Tile Council of North America (`TCNA EJ171`) and `r/Tile`, rigid cement or epoxy grout cracks within months as base cabinets settle `1–2 mm`. Use **`MYK Laticrete SP-100` epoxy grout strictly on vertical tile-to-tile joints** and **`2 mm` color-matched 100% neutral-cure sanitary silicone** (ASTM C920, non-acetoxy so it never etches stone or corrodes SS304) along the counter-to-tile joint.
 
 ---
 
@@ -69,16 +71,16 @@ All prices reflect **all-in 2 jumbo slabs landed & fabricated** (material + 18% 
 | **Quantra *Calacatta Monteguidi* / *Oro (9333)*** *(Designer heavy-vein tier)*                                     | $1,470–$1,765 (`₹1.25L–₹1.50L`, mid `₹1.375L`) |    8.3    |    8.3     |    8.6    |     9.2     |    **8.6**    | Bold veins expose Countertop B's corner seam (`μ = 1.51×`, `VFM_2 = 8.3`); `+51%` cost adds zero durability.                   | [Quantra Slabs](https://quantra.in/slabs)                       |
 | **Tier 2 Unconstrained: Cosentino Dekton *Danae*** *(20 mm sintered, 2 slabs)*                                     | $2,175–$2,530 (`₹1.85L–₹2.15L`, mid `₹1.95L`)  |    7.5    |    8.2     |    9.4    |     9.3     |    **8.6**    | Brittle undermount sink-edge chip risk; `μ = 2.14×` decays `VFM_2` to `7.5` under `k = 1.25`.                                  | [Cosentino Dekton](https://www.cosentino.com/)                  |
 
-* **Reddit Field Check (`site:reddit.com`):** `r/CounterTops` fabricators group **Quantra** (Bretonstone) alongside Caesarstone/Silestone; `r/interiordesignsindia` / `r/gurgaon` treat **KalingaStone** (`20 mm`) as an established domestic standard while flagging hidden GST/cutout extras; **Advantis** has **zero indexed Reddit threads**. On `r/CleaningTips`, overnight neat dish soap or Cif Cream lifts mild *haldi* stains (never bleach/acid).
+* **Reddit & Field Standards (`site:reddit.com` + TCNA / MYK Laticrete):** `r/CounterTops` fabricators rate Bretonstone **Quantra** alongside Caesarstone/Silestone, warn `"Stop putting quartz backsplashes behind gas ranges"` (permanent resin haze/scorch), and confirm clear window glass transmits `~70%` ultraviolet A (UVA), irreversibly yellowing unshaded quartz resin unless UV film is applied. `r/interiordesignsindia` treats **KalingaStone** (`20 mm`) as a solid domestic standard while flagging hidden GST/cutout extras; **Advantis** has **zero indexed Reddit threads**. `r/Tile` (`TCNA EJ171`) and MYK Laticrete field specs mandate `SP-100` epoxy only between tiles and **100% neutral-cure silicone** at the 90° counter-to-tile joint.
 
 ---
 
 ## 4. Mandatory Showroom & Site Gates
 
-1. **3000K Physical Chip Check:** Lay Century `3174 LU` + `158 LU` chips and a painted `0765` card directly on the full slab under `3000K` light (yard `5000K` LEDs mask yellow/blue casts).
-2. **4-Hour Home Stain Test:** Pool wet *haldi* paste, mustard oil, lemon juice, and tea under an inverted bowl on a real cut offcut for 4 hours (mandatory for Advantis; smart check for all three). Disqualify any yellow ghost.
-3. **Same-Batch Geometry & Zero In-Flat Cutting:** Lock 2 jumbo slabs from the **same batch lot**, pre-cut to `≤ 2.4–2.8 m` at the East Gate SIPL yard (Tower B `2.1 m` lift), with `≥ 5 mm` diamond-cored hob cutout radii (`50–70 mm` bridge) and a welded SS304 sink cradle.
-4. **8:00–9:30 AM Utility UV Gate:** Check Floor-42 Utility West wall for direct morning East sun before committing Slab 2 offcuts; keep *Ivory Fantasy* granite (or add UV film/blind) if direct sun hits the counter.
+1. **Daily Cook & Trivet Gate:** Lock 2-slab quartz only if daily cooks reliably use trivets under hot *tawas* and pressure cookers; otherwise pivot all horizontal tops to **`Ivory Fantasy` / honed `Steel Grey` granite + `9 mm` GVT** (saves `₹40k–₹55k`, zero heat anxiety).
+2. **3000K Physical Chip & 4-Hr Home Stain Test:** Lay `3174 LU`, `158 LU`, and painted `0765` chips on full slabs under `3000K` light, then pool wet *haldi*, mustard oil, lemon, and tea under an inverted bowl on a cut offcut for 4 hours (reject any yellow ghost).
+3. **Single 2-Slab Cutting Map & Zero Upstand:** Lock 2 same-batch jumbo slabs pre-cut to `<= 2.4–2.8 m` at the East Gate SIPL yard (`>= 5 mm` hob radii, welded SS304 sink cradle), leave `~21 sq ft` Slab 2 balance for sills/thresholds, omit any `75–100 mm` upstand, and seal the `600 mm` GVT-to-quartz junction with `2 mm` neutral-cure silicone.
+4. **Utility East UV Protection (`₹4k–₹6k`) & Builder Sink Hold:** Add UV-blocking film or a sunscreen roller blind on the Utility East uPVC glazing (protects both the free Slab-2 quartz folding top and `₹1.08L` Bosch washer/dryer housings from Floor-42 morning sun), and instruct Homz to leave the South scrub sink's builder granite untouched.
 
 ---
 
