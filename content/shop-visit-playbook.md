@@ -9,13 +9,9 @@ status: evergreen
 
 # Shop Visit & Sourcing Playbook (Unified Wave 1 + Wave 2)
 
-All Project U procurement, Hyderabad showrooms, Maps links, quantities, GST-inclusive budgets, online BIFL+ art platforms, vintage markets, and walk-away checks compiled into one page.
+All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantities, 18% GST-inclusive budgets, online BIFL+ art platforms, vintage markets, and walk-away checks in one place.
 
-> **Quick Jump:** **Wave 1 (Dec–Feb):** Shell, Stone, Tiles, Wet Services, Appliances, Hardware & Long-Lead Furniture · **Wave 2 (Feb–May+):** Paint, Curtains, Grilles, Decorative Lamps, IKEA, Art, Spend Rollup & Walk-Away Card.
-
----
-
-Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Financial District). Covers every irreversible site rough-in, surface slab, wet service, appliance, wardrobe hardware pack, and `8–12 wk` long-lead furniture booking. Prices include 18% goods and services tax (GST). `%` shows primary-buy conviction.
+> **Quick Jump:** [Phase 1: Stone & Rough-In](#phase-1-pre-ceiling-stone-and-wet-services-dec-jan) · [Phase 2: Film, Appliances & Furniture](#phase-2-pre-cabinet-trades-appliances-and-long-lead-bookings-jan-feb) · [Phase 3: Paint, Curtains & Lamps](#phase-3-empty-flat-finishing-curtains-and-decorative-lighting-feb-mar) · [Phase 4: IKEA & Craft](#phase-4-move-in-week-basics-direct-craft-and-tech-april) · [Phase 5: Art & Vintage](#phase-5-post-move-in-art-platforms-and-vintage-channels-may) · [8 Walk-Away Rules](#pocket-card-8-instant-walk-away-rules)
 
 ---
 
@@ -32,7 +28,7 @@ Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Fi
 
 ---
 
-## Phase 1: Pre-Ceiling, Stone & Wet Services (Dec–Jan · Blocks Homz Framing)
+## Phase 1: Pre-Ceiling, Stone and Wet Services (Dec-Jan)
 
 ### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, Channel, Downrods]], [[smart-home-automation|Plates]], [[gotchas-and-tips|SPD]])
 * **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `8 m` `16×16 mm` anodized channel (BR-03 only).
@@ -41,10 +37,10 @@ Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Fi
 * **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (BR-03) online (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3× Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
 
 ### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Same-Batch Jumbo Slabs · `~112–117 sq ft` Gross / `~59–65 sq ft` Net · **`₹76k–₹1.00L`** All-In)
-* **35%** [SBMG Rocks — KalingaStone Exclusive (100 Ft Rd, Madhapur)](https://maps.google.com/?q=SBMG+Rocks+KalingaStone+Madhapur+Hyderabad) (`+91 99499 01234`) + [Aakar Granites (Plot #P90, Kavuri Hills, Madhapur)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Top local stop for full-slab **`KalingaStone`** (`3250×1650 mm`; ***Crema Gold***, ***Miraggio Gold***, ***Calacatta Rio***; **`₹76k–₹92k`**). Aakar (2 min away) stocks `KalingaStone`, `AGL`, `Corian Quartz`, and Indian granites for a same-street price check.
-* **30%** [GL Stone Expo (Vattinagulapalle, Kokapet, 10m)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad) + [Om Marmo World (Kokapet Yard, off Outer Ring Road (ORR))](https://maps.google.com/?q=Om+Marmo+World+Kokapet+Hyderabad) + [Quartile (Kokapet Village Rd)](https://maps.google.com/?q=Quartile+Kokapet+Hyderabad) (`+91 99852 03010`): Closest full-slab belt. GL Stone carries **`AQ Advantis Quartz`** (`3210×1630 mm`; ***Taj Mahal*** `₹78k–₹95k` over ***Maple White*** `₹68k–₹80k`) as Quote 1; Om Marmo covers multi-brand quartz & `Ivory Fantasy` granite (`₹35k–₹42k`); Quartile is an optional curated gallery on the same road.
-* **25%** **Quantra Quartz (Call Pokarna HQ First: `+91 40 2784 2182` / `2789 6361`)** → Active West-Hyd Stockist or [La Italia Marbles (NH 44 Shamshabad / Attapur, 25–30m via ORR)](https://maps.google.com/?q=La+Italia+Marbles+Shamshabad+Hyderabad): Local Bretonstone **Quantra** (`3300×1650 mm`; `#1` picks: ***Calacatta Tuscany*** & ***Classic Ivory***; **`₹82k–₹1.00L`**; see Quartz Color Guide). No company showroom in West Hyd; confirm stock by phone first, and pair any south ORR trip with resident-verified [Stone Park Grani Marmo (Attapur Pillar 264)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad).
-* **10%** [Sri Shantinath Granites & Marbles (Gachibowli opp. Police Commissionerate & Madhapur 100 Ft Rd)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) (`+91 799 799 4321`): High-inventory multi-brand quartz & granite benchmark. *(Skip Kondapur commodity yards like `Shri Gyankamal` / `Rina Granite` unless reverting to granite.)*
+* **35%** [SBMG Rocks — KalingaStone Exclusive (100 Ft Rd, Madhapur)](https://maps.google.com/?q=SBMG+Rocks+KalingaStone+Madhapur+Hyderabad) ([+91 99499 01234](tel:+919949901234)) + [Aakar Granites (Plot #P90, Kavuri Hills, Madhapur)](https://maps.google.com/?q=Aakar+Granites+Kavuri+Hills+Madhapur+Hyderabad): Top local stop for full-slab **`KalingaStone`** (`3250×1650 mm`; ***Crema Gold***, ***Miraggio Gold***, ***Calacatta Rio***; **`₹76k–₹92k`**). Aakar (2 min away) stocks `KalingaStone`, `AGL`, `Corian Quartz`, and Indian granites for a same-street price check.
+* **30%** [GL Stone Expo (Vattinagulapalle, Kokapet, 10m)](https://maps.google.com/?q=GL+Stone+Expo+Kokapet+Hyderabad) + [Om Marmo World (Kokapet Yard, off Outer Ring Road (ORR))](https://maps.google.com/?q=Om+Marmo+World+Kokapet+Hyderabad) + [Quartile (Kokapet Village Rd)](https://maps.google.com/?q=Quartile+Kokapet+Hyderabad) ([+91 99852 03010](tel:+919985203010)): Closest full-slab belt. GL Stone carries **`AQ Advantis Quartz`** (`3210×1630 mm`; ***Taj Mahal*** `₹78k–₹95k` over ***Maple White*** `₹68k–₹80k`) as Quote 1; Om Marmo covers multi-brand quartz & `Ivory Fantasy` granite (`₹35k–₹42k`); Quartile is an optional curated gallery on the same road.
+* **25%** **Quantra Quartz (Call Pokarna HQ First: [+91 40 2784 2182](tel:+914027842182) / [2789 6361](tel:+914027896361))** → Active West-Hyd Stockist or [La Italia Marbles (NH 44 Shamshabad / Attapur, 25–30m via ORR)](https://maps.google.com/?q=La+Italia+Marbles+Shamshabad+Hyderabad): Local Bretonstone **Quantra** (`3300×1650 mm`; `#1` picks: ***Calacatta Tuscany*** & ***Classic Ivory***; **`₹82k–₹1.00L`**; see Quartz Color Guide). No company showroom in West Hyd; confirm stock by phone first, and pair any south ORR trip with resident-verified [Stone Park Grani Marmo (Attapur Pillar 264)](https://maps.google.com/?q=Stone+Park+Grani+Marmo+Attapur+Hyderabad).
+* **10%** [Sri Shantinath Granites & Marbles (Gachibowli opp. Police Commissionerate & Madhapur 100 Ft Rd)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) ([+91 799 799 4321](tel:+917997994321)): High-inventory multi-brand quartz & granite benchmark. *(Skip Kondapur commodity yards like `Shri Gyankamal` / `Rina Granite` unless reverting to granite.)*
 * **Checks:** (1) **4-Hr Home Haldi + Oil + Lemon + Tea Test** on a cut offcut under an inverted bowl (reject any yellow ghost). (2) **Hold `3174 LU` + `158 LU` + `0765` under `3000K` light** on full slabs. (3) **8:00–9:30 AM Utility UV Check:** check Floor-42 Utility West counter for direct morning sun (keep granite or add UV film if hit). (4) **All-In Written Quote:** GST, edge polish, `>= 5 mm` radiused cutouts, pre-cut `<= 2.4–2.8 m` (`2.1 m` lift), **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]; SIPL East Gate yard only).
 
 ### 1B-ii. [[kitchen-laundry|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹22k`** Installed)
@@ -67,7 +63,7 @@ Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Fi
 
 ---
 
-## Phase 2: Pre-Cabinet Trades, Appliances & Long-Lead Bookings (Jan–Feb)
+## Phase 2: Pre-Cabinet Trades, Appliances and Long-Lead Bookings (Jan-Feb)
 
 ### 2A. [[curtains-paint-finishes|Solar Film]] (`3M Prestige 70` on `4` Unshaded Windows · `~75–90 sq ft` · **`₹42k–₹52k`**)
 * **70%** [3M India Architectural Film Dispatch](https://www.3mindia.in/3M/en_IN/building-window-solutions-in/) *(Site Visit)*: Genuine roll + written thermal-stress breakage warranty + e-warranty.
@@ -97,11 +93,7 @@ Comprehensive Wave 1 field and procurement guide for Unit B4206 (The Olympus, Fi
 
 ---
 
-Comprehensive Wave 2 execution and sourcing guide for Unit B4206 after Homz framing completes. Covers empty-flat paint/limewash, curtains/rollers, invisible grilles, decorative lighting, move-in bulk/craft orders, vetted Buy-It-For-Life (BIFL+) online art platforms, Hyderabad vintage markets, and the reconciled interior spend rollup.
-
----
-
-## Phase 3: Empty-Flat Finishing, Envelope & Decorative Lighting (Late Feb–Mar)
+## Phase 3: Empty-Flat Finishing, Curtains and Decorative Lighting (Feb-Mar)
 
 ### 3A. [[curtains-paint-finishes|Paint & Optional Mineral Limewash]] (`~5,000–5,500 sq ft` Walls · **`₹85k–₹1.25L`** Base · Optional Limewash **`+₹35k–₹78k`**)
 * **50%** [Asian Paints Beautiful Homes (Gachibowli / JH)](https://maps.google.com/?q=Asian+Paints+Beautiful+Homes+Jubilee+Hills+Hyderabad): Single-account `Royale Luxury Soft Matte 0765` + West TV `Glitz Ultra Matt` + certified `Marmofresco` applicator.
@@ -128,7 +120,7 @@ Comprehensive Wave 2 execution and sourcing guide for Unit B4206 after Homz fram
 
 ---
 
-## Phase 4: Move-In Week Basics, Direct Craft & Smart/Tech (April)
+## Phase 4: Move-In Week Basics, Direct Craft and Tech (April)
 
 * **IKEA Hyderabad (HITEC City · `80%` · **`₹55k–₹1.10L`**):** [IKEA Hyderabad](https://maps.google.com/?q=IKEA+Hyderabad+HITEC+City) — `1× POÄNG` + footstool (`₹14.5k–₹18.9k`), `1× KOMPISHÄNG` pouffe (`₹13k`), `1× RÖDFLIK` KBR lamp (`₹9k`), `2× STENTRAPPA 18L` bins (`₹5k`), `10× SOLHETTA` `2700K CRI 90+` bulbs (`₹3k–₹4k`), `4× JÄMTSTARR` shower drapes (`₹4k–₹5k`), `1–2×` wide-belly planters (`₹5k`), opt. `STOCKHOLM` wool rug + `2× STOPP FILT` (`₹36.6k`) or `BERGLÄRKA` desk (`₹15k`). *Skip `VIDGA`, `KROKFJORDEN`, `MORABO`, `PEVA`.*
 * **Plants (`20%`):** [Kokapet Nurseries](https://maps.google.com/?q=Plant+Nursery+Kokapet+Hyderabad) (*ZZ Raven* / *Sansevieria* + `5 kg` ballast pebbles).
@@ -137,39 +129,39 @@ Comprehensive Wave 2 execution and sourcing guide for Unit B4206 after Homz fram
 
 ---
 
-## Phase 5: Post-Move-In Art, Soft Accents & Vintage Channels (May+, Live Light)
+## Phase 5: Post-Move-In Art, Platforms and Vintage Channels (May)
 
 * **Hyderabad Galleries & Accents (Live-Light Selection):** [Kalakriti Art Gallery (Rd 10, BH)](https://maps.google.com/?q=Kalakriti+Art+Gallery+Banjara+Hills+Hyderabad) (`45%`, `1–2` framed works `₹35k–₹77k` Tier 2) · [Freedom Tree (Rd 12, BH)](https://maps.google.com/?q=Freedom+Tree+Rd+12+Banjara+Hills+Hyderabad) (`35%`, `1–2×` woven textiles `₹10k–₹24k`) · [Sarita Handa (Rd 36, JH)](https://maps.google.com/?q=Sarita+Handa+Rd+36+Jubilee+Hills+Hyderabad) (opt. `4–8` cushions + `1–2` throws `₹15k–₹35k`) · [Good Earth (Rd 12, BH)](https://maps.google.com/?q=Good+Earth+Rd+12+Banjara+Hills+Hyderabad) (opt. SW vessel `₹18k–₹24k`).
 
 ### Online BIFL+ Art & Decor Platforms (India)
-| Platform / Route | B4206 Qty & Spend | Range | Value for Money (VFM) | Func | Dur | Style | Overall | Top Failure Mode | Link |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **[Used]** Signed Serigraphs + Teak Framer | `0–1×` hero (`₹15k–₹60k`) | ₹15k–₹60k | 9.5 | 9.0 | **9.8** | 9.6 | **9.5** | Unverified certificates of authenticity (COAs); buy gallery provenance, acid-free mat. | [Saffronart](https://www.saffronart.com) |
-| **[Tier 1]** Dessine Art (315 GSM + Oak) | `1` pair (`₹9.5k–₹14k`) + opt. triptych (`₹16.5k`) | ₹3.5k–₹14k | 9.0 | 8.8 | **8.6** | 8.8 | **8.8** | Reject 210 GSM pulp; acrylic scratches dry (damp microfiber only). | [Dessine Art](https://dessineart.com) |
-| **[Tier 1]** MeMeraki (Mineral Folk Art) | `0–1×` shaded (`₹4.5k–₹28k`) | ₹4.5k–₹28k | 8.8 | 8.5 | **8.7** | 9.2 | **8.8** | Natural pigments fade in sun; hang shaded or behind ultraviolet (UV) glass. | [MeMeraki](https://www.memeraki.com) |
-| **[Tier 1]** Freedom Tree (Woven Hangings) | `1–2×` textiles (`₹10k–₹24k`) | ₹8.5k–₹14k | 8.7 | 9.0 | **8.5** | 8.9 | **8.8** | Open weave traps dust; vacuum quarterly on low suction. | [Freedom Tree](https://freedomtree.in) |
-| **[Tier 2]** Artisera (Serigraphs / Pichwai) | `0–1×` focal (`₹25k–₹60k+`) | ₹25k–₹3.5L | 7.8 | 9.2 | **9.6** | 9.8 | **9.3** | Heavy >12 kg shears drywall plugs; anchor via Fischer masonry plugs. | [Artisera](https://www.artisera.com) |
-| **[Tier 2]** Baaya Design (Dhokra / Teak) | `0–1×` relief (`₹18k–₹45k`) | ₹18k–₹1.8L | 8.0 | 9.4 | **9.7** | 9.5 | **9.3** | Unlacquered brass oxidizes; specify factory matte polyurethane (PU) sealer. | [Baaya Design](https://baayadesign.com) |
-| **[Tier 2]** House of Things (Brass/Marble) | `0–1×` accent (`₹12k–₹35k`) | ₹12k–₹2.5L | 7.5 | 9.0 | **9.5** | 9.7 | **9.1** | Chemical sprays strip patinas; dust strictly with dry soft brush. | [House of Things](https://www.thehouseofthings.com) |
-| **[Tier 2]** Mojarto (Originals / 310 GSM) | `0–1×` original (`₹10k–₹45k`) | ₹10k–₹2.0L | 8.2 | 9.0 | **9.2** | 9.3 | **9.0** | Rolled canvases crack on green pine; mandate kiln-dried teak bars. | [Mojarto](https://www.mojarto.com) |
-| **[Tier 2]** Oorjaa (Stone-Dust / Fiber) | `0–1×` relief (`₹28k–₹32k`) | ₹9.5k–₹45k | 8.4 | 8.8 | **8.8** | 9.4 | **8.9** | Absorbs moisture; keep out of wet baths & utility balcony. | [Oorjaa](https://oorjaa.in) |
-| **[Reject]** Best of Bharat / Pepperfry D2C | **`0` (`Reject`)** | ₹1.5k–₹12k | 5.5 | 6.0 | **5.0** | 6.5 | **5.6** | 120–180 GSM polyester sags, vinyl peels, 3 mm MDF swells; 3–8 wk delays. | Reject |
+| Platform / Route | B4206 Qty & Spend | Score | Top Failure Mode | Link |
+| :--- | :--- | :---: | :--- | :--- |
+| **[Used]** Signed Serigraphs + Teak Framer | `0–1×` hero (`₹15k–₹60k`) | **9.5** | Unverified certificates of authenticity (COAs); buy gallery provenance, acid-free mat. | [Saffronart](https://www.saffronart.com) |
+| **[Tier 1]** Dessine Art (315 GSM + Oak) | `1` pair (`₹9.5k–₹14k`) + opt. triptych (`₹16.5k`) | **8.8** | Reject 210 GSM pulp; acrylic scratches dry (damp microfiber only). | [Dessine Art](https://dessineart.com) |
+| **[Tier 1]** MeMeraki (Mineral Folk Art) | `0–1×` shaded (`₹4.5k–₹28k`) | **8.8** | Natural pigments fade in sun; hang shaded or behind ultraviolet (UV) glass. | [MeMeraki](https://www.memeraki.com) |
+| **[Tier 1]** Freedom Tree (Woven Hangings) | `1–2×` textiles (`₹10k–₹24k`) | **8.8** | Open weave traps dust; vacuum quarterly on low suction. | [Freedom Tree](https://freedomtree.in) |
+| **[Tier 2]** Artisera (Serigraphs / Pichwai) | `0–1×` focal (`₹25k–₹60k+`) | **9.3** | Heavy >12 kg shears drywall plugs; anchor via Fischer masonry plugs. | [Artisera](https://www.artisera.com) |
+| **[Tier 2]** Baaya Design (Dhokra / Teak) | `0–1×` relief (`₹18k–₹45k`) | **9.3** | Unlacquered brass oxidizes; specify factory matte polyurethane (PU) sealer. | [Baaya Design](https://baayadesign.com) |
+| **[Tier 2]** House of Things (Brass/Marble) | `0–1×` accent (`₹12k–₹35k`) | **9.1** | Chemical sprays strip patinas; dust strictly with dry soft brush. | [House of Things](https://www.thehouseofthings.com) |
+| **[Tier 2]** Mojarto (Originals / 310 GSM) | `0–1×` original (`₹10k–₹45k`) | **9.0** | Rolled canvases crack on green pine; mandate kiln-dried teak bars. | [Mojarto](https://www.mojarto.com) |
+| **[Tier 2]** Oorjaa (Stone-Dust / Fiber) | `0–1×` relief (`₹28k–₹32k`) | **8.9** | Absorbs moisture; keep out of wet baths & utility balcony. | [Oorjaa](https://oorjaa.in) |
+| **[Reject]** Best of Bharat / Pepperfry D2C | **`0` (`Reject`)** | **5.6** | 120–180 GSM polyester sags, vinyl peels, 3 mm MDF swells; 3–8 wk delays. | Reject |
 
 ### Hyderabad Secondary, Vintage & Estate Channels (`r/hyderabad`)
-| Channel / Venue | B4206 Qty & Spend | Range | VFM | Func | Dur | Style | Overall | Top Failure Mode | Access |
-| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :--- | :--- |
-| **[Used]** MyGate (FD/Kokapet) & ISB / Sainikpuri | `0–2` frames (`₹2k–₹15k`) | ₹2k–₹25k | 9.5 | 8.5 | **8.8** | 8.5 | **8.9** | Fast sell-out on Good Earth / Artisera pieces; self-pickup. | MyGate / Expat |
-| **[Tier 1]** Chitramayee State Gallery (Kavuri Hills) & JNAFAU | `0–1×` original (`₹5k–₹25k`) | ₹3k–₹30k | 9.2 | 9.0 | **8.8** | 9.0 | **9.0** | Sold unframed; commission local seasoned teak framing. | [State Gallery](https://stategalleryofart.in/) |
-| **[Tier 1]** Vintage Art (Shaikpet / Whisper Valley Rd) | `0–1×` teak/brass (`₹5k–₹25k`) | ₹3.5k–₹35k | 8.5 | 8.5 | **9.0** | 8.6 | **8.7** | 30%–40% opening markup; inspect Burma teak for splits. | Shaikpet (20m) |
-| **[Tier 2]** Kalakriti Art Gallery (Rd 10, BH) | `0–2×` framed (`₹35k–₹77k`) | ₹15k–₹5.0L+ | 8.4 | 9.5 | **9.6** | 9.8 | **9.4** | Gallery markup; signed serigraphs sell out fast. | [Kalakriti](https://kalakriti.in/) |
-| **[Tier 2]** Moughal Art Decoration House (Masab Tank) | `0–1×` brass (`₹8k–₹25k`) | ₹8k–₹1.5L+ | 8.0 | 8.5 | **9.2** | 9.2 | **8.8** | Mixes *devdi* pieces with reproductions; negotiate 35%–50% off. | Masab Tank |
-| **[Reject]** Jummerat Bazaar & Erragadda Flea Market | **`0` (`Reject`)** | ₹500–₹8k | 3.5 | 4.0 | **4.5** | 4.0 | **4.0** | Acid-aged iron sold as brass; active woodworm (*ghun*); zero provenance. | Reject |
+| Channel / Venue | B4206 Qty & Spend | Score | Top Failure Mode | Access |
+| :--- | :--- | :---: | :--- | :--- |
+| **[Used]** MyGate (FD/Kokapet) & ISB / Sainikpuri | `0–2` frames (`₹2k–₹15k`) | **8.9** | Fast sell-out on Good Earth / Artisera pieces; self-pickup. | MyGate / Expat |
+| **[Tier 1]** Chitramayee State Gallery (Kavuri Hills) & JNAFAU | `0–1×` original (`₹5k–₹25k`) | **9.0** | Sold unframed; commission local seasoned teak framing. | [State Gallery](https://stategalleryofart.in/) |
+| **[Tier 1]** Vintage Art (Shaikpet / Whisper Valley Rd) | `0–1×` teak/brass (`₹5k–₹25k`) | **8.7** | 30%–40% opening markup; inspect Burma teak for splits. | Shaikpet (20m) |
+| **[Tier 2]** Kalakriti Art Gallery (Rd 10, BH) | `0–2×` framed (`₹35k–₹77k`) | **9.4** | Gallery markup; signed serigraphs sell out fast. | [Kalakriti](https://kalakriti.in/) |
+| **[Tier 2]** Moughal Art Decoration House (Masab Tank) | `0–1×` brass (`₹8k–₹25k`) | **8.8** | Mixes *devdi* pieces with reproductions; negotiate 35%–50% off. | Masab Tank |
+| **[Reject]** Jummerat Bazaar & Erragadda Flea Market | **`0` (`Reject`)** | **4.0** | Acid-aged iron sold as brass; active woodworm (*ghun*); zero provenance. | Reject |
 
 * **Direct-Framer & Vintage Inspection Protocol:** Locked Persian wall carpet refit = **`₹3.7k`** (`5 mm` archival breathing spacer + acid-free backing `₹2.5k` + aluminum Z-bar cleat `₹1.2k` via [Banjara Hills Framers](https://maps.google.com/?q=Custom+Picture+Framing+Banjara+Hills+Hyderabad)). Frame future 310 GSM prints (`₹4k–₹8k` ea) in seasoned CP teak; anchor heavy pieces with `8×50 mm` Fischer DuoPower plugs (no heavy glass over beds; no glossy float glass under gimbals). Vintage checks: (1) **Neodymium magnet** (solid brass/copper never snaps), (2) **Frass quarantine** (reject 1–2 mm woodworm pinholes; wipe vintage timber with borax/turpentine), (3) **Price anchor** at 50%–60% of ask (`~₹1,000–₹1,400/kg` solid brass).
 
 ---
 
-## Interior Sourcing Spend Rollup & Pocket Card
+## Spend Rollup and Walk-Away Card
 
 * **Combined Wave 1 + Wave 2 Sourcing Envelope:** **`~₹15.5L–₹22.5L`** across surfaces, loose furniture, drapery, lighting, paint/film, hardware, and decor (low end = Tier 1 VFM sofas/Kabir desk; high end = Stanley leather + Magari Kabir suite + optional limewash). *Excludes:* Homz turnkey (`₹20.89L`), 8 locked major appliances (`₹3.75L` net new in [[finalized-purchases]]), and MEP/tech systems (`~₹3.5L–₹5.5L` across bathrooms, smart home, air/water/robot, security grilles, Wi-Fi, audio — see Master Budget Ledger).
 
