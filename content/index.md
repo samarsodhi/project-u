@@ -23,7 +23,7 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[gotchas-and-tips|Gotchas & Field Protips]]** — Pressure Reducing Valves (PRV 3.0–3.5 bar), Type 2 Surge Protection (SPD), DG harmonics, local sourcing, and FM rules.
 * **[[cabinetry-woodwork|Cabinetry & Woodwork]]** — IS 710 BWP plywood, calibrated cores, wardrobe hardware schedule, and ceiling plasterboard.
 * **[[plans-drawings|Plans & Drawings]]** — Unit B4206 architectural floor plan, Daikin VRV 10 HP HVAC, plumbing shafts, and electrical DB.
-* **[[kitchen-laundry|Kitchen & Laundry]]** — Modular cabinetry, 20 mm engineered quartz worktops ([[kitchen-laundry/kitchen-quartz-color-guide|Quartz & Backsplash Guide]]), `600×1200 mm` GVT backsplash, undermount sinks, hybrid domino hob, 32A lines, and side-by-side laundry.
+* **[[kitchen-laundry|Kitchen & Laundry]]** — Modular cabinetry, 20 mm engineered quartz worktops ([[kitchen-laundry/kitchen-countertop-backsplash-guide|Countertop & Backsplash Guide]]), `600×1200 mm` GVT backsplash, undermount sinks, hybrid domino hob, 32A lines, and side-by-side laundry.
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
