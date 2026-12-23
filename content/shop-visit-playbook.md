@@ -34,7 +34,7 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `6× 250 mm` downrods, `4× 150 mm` SS304/brass Chandoya eye-bolts & `8 m` `16×16 mm` anodized channel (BR-03 only).
 * **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar unless saving `>= ₹4k`).
 * **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling bulk `Philips` Chip-on-Board (COB) lights + wires + optional Type 2 40kA Surge Protection Device (SPD).
-* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (BR-03) online (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3× Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
+* **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (`element14`/`robu.in`). Scan **QR holograms**; pull neutrals to all boxes & `L+SW` to `3× Shelly` points; **lock `+120 mm` bedroom drop & WhatsApp `₹37k` swap**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
 
 ### 1B-i. [[kitchen-laundry|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Same-Batch Jumbo Slabs · `~112–117 sq ft` Gross / `~59–65 sq ft` Net · **`₹76k–₹1.00L`** All-In)
 
