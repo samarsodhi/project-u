@@ -374,8 +374,8 @@
     <div>
       <div class="sec-label">Lighting Mood</div>
       <div class="seg two">
-        <button class="btn active" id="mode-day">☀ Fl 42 Daylight</button>
-        <button class="btn" id="mode-night">🌙 3000K Evening</button>
+        <button class="btn" id="mode-day">☀ Fl 42 Daylight</button>
+        <button class="btn active" id="mode-night">🌙 3000K Evening</button>
       </div>
     </div>
 
@@ -4218,7 +4218,7 @@ function setLighting(isNight) {
   MAT.lampShade.emissiveIntensity = isNight ? 1.35 : 0.0;
   applyLightingIntensities();
 }
-setLighting(false);
+setLighting(true);
 document.getElementById('mode-day').onclick = () => setLighting(false);
 document.getElementById('mode-night').onclick = () => setLighting(true);
 
