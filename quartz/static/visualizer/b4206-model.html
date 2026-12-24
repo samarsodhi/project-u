@@ -2416,10 +2416,10 @@ nightLightsGroup.visible = false;
 // Architectural Gypsum False Ceiling (Locked Zero-Track / Zero-Profile / Zero-Hatch Specification)
 // ceilingSlabsGroup -> Walk Mode only; ceilingFixturesGroup -> Walk Mode + togglable RCP overlay in Dollhouse/2D
 const ceilingMat = new THREE.MeshStandardMaterial({ color: 0xF5F3EE, roughness: 0.92, metalness: 0.0, side: THREE.DoubleSide });
-const cobBaffleMat = new THREE.MeshStandardMaterial({ color: 0x20232A, roughness: 0.55, metalness: 0.35 });
-const cobWhiteBaffleMat = new THREE.MeshStandardMaterial({ color: 0xEFECE6, roughness: 0.72, metalness: 0.05 });
-const cobCore2700Mat = new THREE.MeshStandardMaterial({ color: 0xFFF0CC, emissive: 0xFFC56B, emissiveIntensity: 0.08, roughness: 0.3 });
-const cobCore3000Mat = new THREE.MeshStandardMaterial({ color: 0xFFF9EC, emissive: 0xFFF1D6, emissiveIntensity: 0.08, roughness: 0.3 });
+const cobBaffleMat = new THREE.MeshStandardMaterial({ color: 0x20232A, roughness: 0.55, metalness: 0.35, side: THREE.DoubleSide });
+const cobWhiteBaffleMat = new THREE.MeshStandardMaterial({ color: 0xEFECE6, roughness: 0.72, metalness: 0.05, side: THREE.DoubleSide });
+const cobCore2700Mat = new THREE.MeshStandardMaterial({ color: 0xFFF0CC, emissive: 0xFFC56B, emissiveIntensity: 0.08, roughness: 0.3, side: THREE.DoubleSide });
+const cobCore3000Mat = new THREE.MeshStandardMaterial({ color: 0xFFF9EC, emissive: 0xFFF1D6, emissiveIntensity: 0.08, roughness: 0.3, side: THREE.DoubleSide });
 const washLipMat = new THREE.MeshStandardMaterial({ color: 0xEFEAE0, emissive: 0xFFCA70, emissiveIntensity: 0.06, roughness: 0.5 });
 const cassetteMat = new THREE.MeshStandardMaterial({ color: 0xF3F4F6, roughness: 0.65, metalness: 0.05 });
 const cassetteLouverMat = new THREE.MeshStandardMaterial({ color: 0x9CA3AF, roughness: 0.7 });
