@@ -61,7 +61,7 @@ Architectural ceiling specification for Unit B4206 anchored to builder mechanica
 ## 3b. Visual Ceiling Plans & Site Execution Sections
 
 ### Plate 1: Whole-Flat Reflected Ceiling Plan (RCP)
-![Unit B4206 Whole-Flat Reflected Ceiling Plan (46 Unified 3000K 12W MODCOB 55D, 7 Gimbals, 6 Fans, BR-03 ~7 m Wash Only, +120 mm Bedrooms, Zero Hatches)](assets/decor/b4206-false-ceiling-master-rcp.png)
+![Unit B4206 Whole-Flat Reflected Ceiling Plan (46 Unified 3000K 12W MODCOB 55D, 7 Gimbals, 5 Fans, BR-03 ~7 m Wash Only, +120 mm Bedrooms, Zero Hatches)](assets/decor/b4206-false-ceiling-master-rcp.png)
 
 ### Plate 2: Concealed Channel, Living Art Gimbals, BR-03 Chandoya & Zero-Hatch Execution Sections
 `Philips Pro FlexCove LS170S LED8 927` (`IP20`; or shelf-stocked `Hybec` `24V 2700K CRI 90+` COB) arrives as bare flexible tape (`5 m` reel) and must never stick raw onto painted gypsum or ply. Screw-mount **`8 m`** of anodized **`16×16 mm` `6063-T5` aluminum profile** (`>= 10 mm` internal slot, `~₹200–₹280/m` locally with clips & end caps) + **snap-in milky polycarbonate diffuser** inside the concealed BR-03 gypsum recesses (`~7 m` East+North only) so aluminum acts as a 10+ yr heat sink and the gypsum lip hides the channel from room sightlines.
