@@ -2378,7 +2378,7 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
 });
 
 // Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (46× Philips 12W MODCOB 55D)
-// Locked False Ceiling Spec (dekho): 46× Unified 3000K 12W MODCOB 55D (55°, Ø75mm) · 7× 7W MODCOB Gimbals · 10× 12W Washroom IP54 · 2× 15W Surface Utility + 2× 9W 3000K Balcony · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · +120mm Bedrooms · 3× Shelly Dimmer Gen3
+// Locked False Ceiling Spec (dekho): 46× Unified 3000K 12W MODCOB 55D (55°, Ø75mm) · 7× 7W MODCOB Gimbals · 2× 15W Surface Utility + 2× 9W 3000K Balcony · Washrooms Builder Plastic Ceiling Untouched (0 New Lights/Fans) · 5× BLDC Fans (Drawing, Dining & BR-03 Omitted) · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · +120mm Bedrooms · 3× Shelly Dimmer Gen3
 const eveningPoints = [
   [2.05, 2.45, 2.50, 0xFFD9A8, 2.75, 7.8],    // Drawing Room 6× 12W MODCOB 55D 3000K COBs (2 Legs) + 2700K Velar Arc
   [1.80, 2.05, 4.76, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 7W MODCOB 36D Honeycomb Gimbals on Persian Carpet
@@ -2396,10 +2396,10 @@ const eveningPoints = [
   [10.82, 2.38, 3.15, 0xFFE2BA, 1.60, 4.4],   // Common Vanity Lobby 1× 12W 3000K COB + Arch Mirror Halo
   [3.46, 2.38, 6.50, 0xFFE2BA, 1.65, 4.2],    // Puja Walk-In 2× 12W 3000K COBs + Arch Mirror Halo
   [15.10, 2.38, 9.60, 0xFFE4BE, 2.40, 5.8],   // Utility 2× 15W IP54/IP65 3000K Surface-Mounted Fixtures (Bare RCC Slab, ~260–280 lux)
-  [1.42, 2.35, 6.50, 0xFFE2BA, 1.85, 4.8],    // Master Bath 4× 12W IP54 3000K COBs (~300+ lux)
-  [4.92, 2.35, 10.30, 0xFFE2BA, 1.70, 4.4],   // BR-01 Bath 2× 12W IP54 3000K COBs (~235–260 lux)
-  [4.92, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],    // BR-02 Bath 2× 12W IP54 3000K COBs (~235–260 lux)
-  [10.77, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],   // BR-03 Bath 2× 12W IP54 3000K COBs (~235–260 lux)
+  [1.42, 2.35, 6.50, 0xFFE2BA, 1.85, 4.8],    // Master Bath Existing Builder Plastic Ceiling Lights
+  [4.92, 2.35, 10.30, 0xFFE2BA, 1.70, 4.4],   // BR-01 Bath Existing Builder Plastic Ceiling Lights
+  [4.92, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],    // BR-02 Bath Existing Builder Plastic Ceiling Lights
+  [10.77, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],   // BR-03 Bath Existing Builder Plastic Ceiling Lights
   [15.05, 2.20, 5.05, 0xFFD9A8, 1.45, 4.8],   // East Sit-Out 9W 3000K IP65 Surface Fixture
   [2.10, 2.20, 12.25, 0xFFD9A8, 1.45, 4.8],   // MBR South Balcony 9W 3000K IP65 Surface Fixture
 ];
@@ -2438,25 +2438,21 @@ floorRects.forEach(r => {
   ceilingSlabsGroup.add(slab);
 });
 
-// 1. Exact 46 Unified 3000K Philips 12W MODCOB 55D Ambient COBs + 10× 12W Washroom IP54 + 4× Surface IP54/IP65 (2× 15W Utility + 2× 9W Balconies)
+// 1. Exact 46 Unified 3000K Philips 12W MODCOB 55D Ambient COBs + 4× Surface IP54/IP65 (2× 15W Utility + 2× 9W Balconies); Washrooms retain builder plastic false ceiling untouched
 const cobTrimGeo = new THREE.RingGeometry(0.036, 0.056, 16);
 const cobCoreGeo = new THREE.CircleGeometry(0.035, 16);
-function addCeilingCob(cx, cz, is3000K, isIP54 = false) {
-  const trim = new THREE.Mesh(cobTrimGeo, isIP54 ? cassetteLouverMat : cobWhiteBaffleMat);
+function addCeilingCob(cx, cz, is3000K) {
+  const trim = new THREE.Mesh(cobTrimGeo, cobWhiteBaffleMat);
   trim.rotation.x = Math.PI / 2;
   trim.position.set(cx, WALL_FULL_H - 0.005, cz);
   const core = new THREE.Mesh(cobCoreGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
   core.rotation.x = Math.PI / 2;
   core.position.set(cx, WALL_FULL_H - 0.004, cz);
   core.userData.meta = {
-    tag: isIP54 ? 'WASHROOM IP54 COB · 12W 3000K' : 'UNIFIED AMBIENT COB · 12W 3000K (55°)',
-    title: isIP54
-      ? 'Jaquar Glide 12W IP54 Sealed COB (ICO-WHT-LGLD01R012PW · 3000K, CRI > 90)'
-      : 'Philips 12W MODCOB LED 55D (3000K WW, CRI > 90, 55° Matte-White Deep Baffle)',
-    desc: isIP54
-      ? 'Locked 12W sealed wet-zone downlight (~235–260+ lux even in 2-hole secondary baths; reject 4000K). Day-1 gate: ream 68mm builder holes to Ø75mm for 12W IP54, verify 1 hole inside each shower curtain, and check existing mirror points.'
-      : 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (46 pcs). Ø75mm cutout, 50–65mm engine (~65–75mm assembled; +120mm bedroom drops), 55° wide flood (~900 lm), Front-In/Front-Out driver swap via 300mm whip slack + WAGO 221 (zero hatches). Split Aqara T1/T2 ON/OFF legs.',
-    meta: '46 Unified 3000K 12W MODCOB 55D + 10× 12W IP54 + 4 Surface IP54/IP65'
+    tag: 'UNIFIED AMBIENT COB · 12W 3000K (55°)',
+    title: 'Philips 12W MODCOB LED 55D (3000K WW, CRI > 90, 55° Matte-White Deep Baffle)',
+    desc: 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (46 pcs). Ø75mm cutout, 50–65mm engine (~65–75mm assembled; +120mm bedroom drops), 55° wide flood (~900 lm), Front-In/Front-Out driver swap via 300mm whip slack + WAGO 221 (zero hatches). Split Aqara T1/T2 ON/OFF legs.',
+    meta: '46 Unified 3000K 12W MODCOB 55D + 4 Surface IP54/IP65'
   };
   inspectables.push(core);
   ceilingFixturesGroup.add(trim, core);
@@ -2477,7 +2473,7 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
 }
 // 46× Unified 3000K Philips 12W MODCOB 55D Ambient COBs (Drawing 6, Living 6, Dining 4, Lobby 1, Puja 2, Kitchen 6, MBR+Alcove 5, BR-01 6, BR-02 6, BR-03 4)
 [
-  // Drawing + Foyer (6× 12W 3000K, >=1.33m from NW fan, 0 over TV or sofa headrests; ~140 lux COBs / ~185 lux full)
+  // Drawing + Foyer (6× 12W 3000K, zero Drawing fan, 0 over TV or sofa headrests; ~140 lux COBs / ~185 lux full)
   [0.85, 0.80], [3.45, 0.80], [1.05, 2.65], [2.90, 2.75], [1.15, 4.10], [3.30, 4.15],
   // Living Spine (6× 12W 3000K, symmetric 3×2 grid straddling center fan [7.35, 5.65] >=1.40m radially; ~140 lux COBs / ~190 lux full)
   [4.65, 4.45], [6.20, 4.45], [9.15, 4.45], [4.65, 6.45], [6.20, 6.45], [9.15, 6.45],
@@ -2497,14 +2493,8 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   [9.05, 0.85], [9.05, 2.85], [7.70, 0.65], [6.35, 0.85], [6.35, 1.90], [6.35, 2.90],
   // BR-03 Home Gurudwara (4× 12W 3000K 4-corner perimeter for crisp Paath/cleaning ~220–245 lux w/ wash; +120mm drop; no BR-03 fan)
   [12.60, 0.95], [12.60, 2.75], [14.32, 0.65], [14.32, 3.13],
-].forEach(([x, z]) => addCeilingCob(x, z, true, false));
-// 10× Washroom 12W IP54 COBs (3000K — reject 4000K)
-[
-  [0.75, 6.00], [2.10, 6.00], [0.75, 7.02], [2.10, 7.02],
-  [4.92, 0.72], [4.92, 1.88],
-  [10.77, 0.72], [10.77, 1.88],
-  [4.92, 9.65], [4.92, 10.95],
-].forEach(([x, z]) => addCeilingCob(x, z, true, true));
+].forEach(([x, z]) => addCeilingCob(x, z, true));
+// Washrooms (4×) retain existing builder plastic/PVC false ceilings untouched — zero new ceiling lights or ceiling fans (150mm wall exhausts only)
 // 2× Utility 15W 3000K IP54/IP65 Surface Fixtures (Bare RCC Balcony Soffit — No False Ceiling)
 [
   [15.10, 8.65], [15.10, 10.55],
@@ -2578,11 +2568,10 @@ addRecessedGimbal(13.96, 1.85, 'E24','BR-03 Gurudwara (24° narrow beam, West of
   });
 });
 
-// 5. Exact 6× BLDC Ceiling Fans (Drawing NW, Living Center, Kitchen, MBR, BR-01, BR-02; Dining & BR-03 Fans DROPPED)
+// 5. Exact 5× BLDC Ceiling Fans (Living Center, Kitchen, MBR, BR-01, BR-02; Drawing, Dining & BR-03 Fans OMITTED)
 [
-  [2.04, 1.40, 'Drawing Room (NW)'],
   [7.35, 5.65, 'Living Spine (Center)'],
-  [12.20, 9.45, 'Kitchen (705–930mm Clear of COBs)'],
+  [12.35, 9.45, 'Kitchen (900mm / Aisle-Centered >=1,200mm Clear of COBs)'],
   [2.12, 9.47, 'Master Bedroom'],
   [7.89, 9.55, 'BR-01 Study / Guest'],
   [7.65, 1.85, 'BR-02 Kabir'],
@@ -2591,9 +2580,9 @@ addRecessedGimbal(13.96, 1.85, 'E24','BR-03 Gurudwara (24° narrow beam, West of
   hub.position.set(fx, WALL_FULL_H - 0.08, fz);
   hub.userData.meta = {
     tag: `BLDC CEILING FAN · ${room.toUpperCase()}`,
-    title: '1200mm Sweep BLDC Ceiling Fan (Direct RCC J-Hook Mount)',
-    desc: 'Anchored directly to RCC slab J-hook with rubber isolation bushing (never GI framing). Every COB clears fan center by ≥1,200mm (≥600mm from blade tips) for zero strobe. Dining and BR-03 Gurudwara fans intentionally omitted.',
-    meta: '6 Fans Flat-Wide · Dining & BR-03 Omitted'
+    title: 'BLDC Ceiling Fan (Direct RCC J-Hook Mount)',
+    desc: 'Anchored directly to RCC slab J-hook with rubber isolation bushing (never GI framing). Every COB clears fan center by ≥1,200mm (≥600mm from blade tips) for zero strobe. Drawing, Dining, and BR-03 Gurudwara fans intentionally omitted (washrooms have no ceiling fans).',
+    meta: '5 Fans Flat-Wide · Drawing, Dining & BR-03 Omitted'
   };
   inspectables.push(hub);
   ceilingFixturesGroup.add(hub);
