@@ -3,95 +3,89 @@ title: "Countertop & Backsplash Guide"
 aliases: [ kitchen-backsplash-guide, quartz-color-comparison, kitchen-countertop-colors, kitchen-quartz-color-guide]
 tags: [u-setup, kitchen, finishes, worktop]
 created: 2026-12-22
-updated: 2026-12-23
+updated: 2026-12-25
 status: evergreen
 ---
 
 [[index|← Back to Home Overview]] · [[kitchen-laundry/|Kitchen & Laundry]] · [[curtains-paint-finishes]] · [[shop-visit-playbook|Wave 1 Sourcing Playbook]]
 
-# Kitchen Countertop & Backsplash Color Guide (In Totality)
+# Kitchen Countertop & Backsplash Color Guide
 
-Totality palette and brand guide for Unit B4206's **`3174 LU Brown Sugar` + `158 LU Taupe` + Brushed Gold** cabinetry paired with **`20 mm` engineered quartz counters** (2 same-batch jumbo slabs covering Kitchen `49.62` + Utility folding `9.3` + Lobby Vanity `5.75 sq ft`) and **`9 mm` `600×1200 mm` satin-matte glazed vitrified tile (GVT) backsplash** (`62.31 sq ft` net / `~72 sq ft` purchased = `9–10` tiles, zero quartz upstand).
+Visual lookbook, true Tier 1 brand shortlist, and showroom checklist for Unit B4206's `20 mm` engineered quartz countertops and `9 mm` `600×1200 mm` smooth satin-matte glazed vitrified tile (GVT) backsplash.
 
-> **Totality Verdict (`dekho` Locked Hybrid):** Both shutters (`3174 LU` / `158 LU` gloss) and builder floor (veined gloss) carry sheen and pattern. Follow **"One Hero, Two Quiet Anchors"**: pair lightly veined **Quantra *Calacatta Tuscany*** with plain warm-alabaster satin-matte GVT (**Hybrid 1, `#1 Recommended`**), OR flip the hero with serene **Quantra *Classic Ivory*** (invisible Run B seam) + horizontal vein-cut travertine (**Hybrid 2**). Retain builder granite on Utility South sink; pivot horizontal tops to natural granite (**Hybrid 4**) only if cooks skip trivets.
+> **Decision Summary (`dekho` Re-Tiered):** Both glossy cabinetry and veined builder flooring carry visual weight. Follow **"One Hero, Two Quiet Anchors"**: for true **Tier 1 value (`₹60k–₹1.05L` combined)**, lock **Hybrid 2** with calm Regular-size **AGL *Costa Ivory / Bianco Pinta*** (`₹48k–₹64k`) or **Johnson Marble & Quartz (JMQ) *Sandstone Beige*** (`₹59k–₹76k`) + linear ivory travertine GVT. Pay `+₹25k–₹35k` for **Hybrid 1 (Designer Jumbo Bretonstone Quantra *Calacatta Tuscany*)** only if Tier 1 fails the 4-hr *haldi* test or you specifically want marble-veined counters. Switch to **Hybrid 4 (`Ivory Fantasy` granite)** if daily cooks skip trivets.
 
-## 0. Four Curated Hybrid 3D Renders (Laminates + Countertop + Backsplash)
+## 1. Locked Palette & 2-Slab Regular vs. Jumbo Math
 
-Same locked B4206 kitchen (`3174 LU` base, `158 LU` upper/lofts, Gold Gola & skirting, `3000K` LEDs, zero upstand, horizontal `600×1200 mm` satin-matte GVT with `2 mm` vertical joints):
+Every countertop and tile choice must harmonize with these fixed B4206 finishes under `3000K` LED lighting:
 
-| **Hybrid 1 (`#1 Recommended` · Quiet Luxury)**<br>**Quantra *Calacatta Tuscany*** + **Warm Alabaster GVT** | **Hybrid 2 (`Runner-Up` · Cleanest Seam · Japandi)**<br>**Quantra *Classic Ivory*** + **Vein-Cut Travertine GVT** |
+* **Cabinetry & Walls:** Base/tall `3174 LU Brown Sugar` (`Rehau 110135`), wall/lofts/Utility/Vanity `158 LU Taupe` (`#9C9187`, `Rehau 112008`), Brushed Gold Gola (`EP-1819L-3M AB`) + `110 mm` Gold skirting, `0765 Morning Glory` (`#F0EFE8`, light reflectance value (LRV) 74), black Häfele Domino hob, and handmade 16-gauge stainless steel 304 (SS304) undermount sink.
+* **Why 2 Regular Slabs (`93–95 sq ft`) Beat Jumbo (`115–117 sq ft`):** Kitchen (`49.62 sq ft`: two `605 mm` runs = `1,220 mm` paired), Utility folding (`9.3 sq ft`: `665 + 605 mm` = `1,280 mm`), and Lobby Vanity (`5.75 sq ft`; `64.7 sq ft` net total) all fit inside **2 Regular `3,050–3,100 × 1,400–1,450 mm` slabs** (`₹0` extra stone for Utility/Vanity, saving `₹12k–₹18k` in unused jumbo sill scraps). A quartz splash forces a 3rd slab (`+₹55k–₹85k`), steals `12–14 mm` behind the gas domino, and risks scorching. Retain builder granite on the Utility South scrub sink (`5.39 sq ft`). *(Fabrication geometry: [[kitchen-laundry/|Kitchen & Laundry]].)*
+
+## 2. Four Curated Countertop + Backsplash Pairings
+
+All renders lock B4206 cabinetry, Gold trim, `3000K` LEDs, zero upstand, and horizontal `600×1200 mm` satin-matte GVT:
+
+| **Hybrid 2 (`#1 Tier 1 Value` · Cleanest Seam · Japandi)**<br>**AGL *Costa Ivory* / JMQ *Sandstone Beige*** + **Vein-Cut Travertine GVT** | **Hybrid 1 (`Designer Step-Up` · Quiet Luxury)**<br>**Quantra *Calacatta Tuscany*** + **Warm Alabaster GVT** |
 | :-: | :-: |
-| ![Hybrid 1: Calacatta Tuscany + Warm Alabaster](../assets/decor/kitchen-hybrid-1-tuscany-alabaster.jpg) | ![Hybrid 2: Classic Ivory + Vein-Cut Travertine](../assets/decor/kitchen-hybrid-2-ivory-travertine.jpg) |
-| **Counter:** Warm off-white + hazel-gold pencil veins (`₹82k–₹1.00L`).<br>**Splash:** Plain warm-alabaster satin-matte (`Kajaria Cardiff/Bristol Ivory`, `Simpolo Satin Ivory`, or `Nexion Endless Avorio`; `₹12k–₹29k`).<br>**Totality (`₹94k–₹1.29L`):** Echoes Gold Gola while calming glossy shutters & LED glare. | **Counter:** Smooth warm ivory (`₹80k–₹95k`, hides Run B seam).<br>**Splash:** Linear horizontal ivory travertine (`Kajaria Travertino Ivory`, `Simpolo Travenstone Cream`, or `Nexion Travertine Navona`; `₹12k–₹29k`).<br>**Totality (`₹92k–₹1.24L`):** Calm counter + linear grain widen the galley & echo wood warmth. |
+| ![Hybrid 2: Classic Ivory + Vein-Cut Travertine](../assets/decor/kitchen-hybrid-2-ivory-travertine.jpg) | ![Hybrid 1: Calacatta Tuscany + Warm Alabaster](../assets/decor/kitchen-hybrid-1-tuscany-alabaster.jpg) |
+| **Counter:** Smooth warm ivory (`₹48k–₹76k` Regular; hides Run B seam; `Quantra Classic Ivory` Jumbo `₹80k–₹95k`).<br>**Tile:** Linear ivory travertine (`₹12k–₹29k`).<br>**Total `₹60k–₹1.05L`:** Calm Tier 1 slab + linear tile widen the galley. | **Counter:** Warm off-white + hazel-gold veins (`₹82k–₹1.00L` Jumbo Bretonstone).<br>**Tile:** Plain warm-alabaster satin-matte (`₹12k–₹29k`).<br>**Total `₹94k–₹1.29L`:** Echoes Gold Gola; `+₹25k–₹35k` style premium. |
 
-| **Hybrid 3 (`Best Value` · Gold Harmony)**<br>**KalingaStone *Crema Gold*** + **Soft Cream Marfil GVT** | **Hybrid 4 (`Rough-Use / No-Trivet Fallback`)**<br>**Ivory Fantasy Granite** + **Plain Warm-Ivory GVT** |
+| **Hybrid 3 (`Mid-Gold` · Warm Harmony)**<br>**KalingaStone *Classic Beige / Crema Gold*** + **Soft Cream Marfil GVT** | **Hybrid 4 (`No-Trivet Thermal Floor`)**<br>**Ivory Fantasy Granite** + **Plain Warm-Ivory GVT** |
 | :-: | :-: |
 | ![Hybrid 3: Crema Gold + Soft Cream Marfil](../assets/decor/kitchen-hybrid-3-cremagold-marfil.jpg) | ![Hybrid 4: Ivory Fantasy Granite + Minimalist Ivory](../assets/decor/kitchen-hybrid-4-granite-ivory.jpg) |
-| **Counter:** Warm cream + soft golden veins (`₹76k–₹92k`; or `Advantis Taj Mahal` below).<br>**Splash:** Pale-cream clouding (`Kajaria Oslo/Luxor Marfil`, `Simpolo Italus Ivory`, or `Nexion Botticino`; `₹12k–₹29k`).<br>**Totality (`₹88k–₹1.21L`):** Warmest bridge into `3174 LU` & Gold skirting; hides spice haze. | **Counter:** Natural `Ivory Fantasy` granite (`>500°C`, UV-proof, `₹35k–₹42k`, saves `₹40k–₹55k`).<br>**Splash:** Plain unpatterned warm-ivory satin-matte (`Kajaria Bristol/Cardiff Ivory` or `Nexion Endless Avorio`; `₹12k–₹29k`).<br>**Totality (`₹47k–₹71k`):** Quiet matte tile balances granite grain so the kitchen reads custom. |
+| **Counter:** Warm cream/beige (`₹72k–₹92k` Jumbo; `₹58k–₹72k` if cut-billed).<br>**Tile:** Pale-cream clouded marfil (`₹12k–₹29k`).<br>**Total `₹84k–₹1.21L`:** Warm bridge into `3174 LU`; hides spice haze. | **Counter:** Natural `Ivory Fantasy` granite (`₹35k–₹42k`, `>500°C`, ultraviolet (UV) proof).<br>**Tile:** Plain warm-ivory satin-matte (`₹12k–₹29k`).<br>**Total `₹47k–₹71k`:** Saves `₹15k–₹55k`; matte tile tames granite grain. |
 
-## 1. `dekho` Surface Architecture & Four Choices to Reject
+## 3. Four Choices to Reject
 
-**Why 2-Slab Hybrid Wins:** Two `605 mm` runs (`1,210 mm`) force **2 jumbo slabs** for Kitchen (`49.62 sq ft`). Slab 2 leaves **`3,250×1,045 mm` (`~36.5 sq ft`)** of paid quartz for Utility folding (`9.3 sq ft`) + Lobby Vanity (`5.75 sq ft`) at `₹0` extra stone. A quartz splash forces a 3rd slab (`+₹55k–₹85k`), steals `12–14 mm` behind Gas Domino, and risks scorching. Retain builder granite on Utility South sink (`5.39 sq ft`) for *kadhai*/bleach scrubbing.
+1. **Unbranded Morbi quartz or engineered *marble*:** Local high-resin slabs (`₹200–₹280/sq ft`) yellow fast with *haldi* (`Dur < 7.0`), while composite *marble* (`JMQ Royal Marfil`, `KalingaStone Marble`) etches from lemon and tamarind. Mandate **Composite Quartz (`>= 90%`)** in writing.
+2. **Competing marble veins, glossy tiles, or 3D fluted/gritty matte tiles:** Gloss throws `3000K` LED glare, fluted grooves trap *tadka* oil (`r/Tile`), and chalky grit absorbs *haldi*. Lock smooth satin-matte (`Satinato` / `Satin Matt`) only.
+3. **Cool whites, dark quartz, or `75–100 mm` upstands:** Cool whites muddy `158 LU`, dark quartz vanishes into `3174 LU`, and upstands trap grease while forcing cuts into `600 mm` tiles.
+4. **Rigid grout at the 90° counter joint:** Per Tile Council of North America (`TCNA EJ171`), cabinet settlement (`1–2 mm`) cracks rigid grout. Use `MYK Laticrete SP-100` epoxy on vertical tile joints only, and `2 mm` 100% neutral-cure sanitary silicone (non-acetoxy) along the counter joint.
 
-1. **Competing Marble Veins or Glossy Tiles:** Bold marble or gloss tiles clash with veined quartz and glossy shutters and throw harsh `3000K` LED glare. Never mix two marble patterns.
-2. **3D Fluted or Chalky Grit-Matte Tiles:** `r/Tile` / `r/InteriorDesign` confirm fluted grooves trap polymerized *tadka* oil and grit-matte grabs *haldi*. Lock **smooth satin-matte (`Satinato` / `Satin Matt`)** only.
-3. **Cool Whites, Dark Quartz, or `75–100 mm` Upstands:** Cool whites muddy `158 LU`; dark quartz merges into `3174 LU`; upstands trap grease and force ripping `600×1200 mm` tiles.
-4. **Rigid Grout at 90° Counter Joint:** Per Tile Council of North America (`TCNA EJ171`) & `r/Tile`, rigid grout cracks as cabinets settle `1–2 mm`. Use **`MYK Laticrete SP-100` epoxy only on vertical joints** and **`2 mm` 100% neutral-cure sanitary silicone** (ASTM C920, non-acetoxy) at the counter joint.
+## 4. Countertop Shortlist (`20 mm` · All-In Landed for `2` Slabs)
 
----
-
-## 2. Countertop Quartz & Granite Shortlist (2 Jumbo Slabs All-In · `k = 1.25`)
+Prices cover `2` slabs, 18% goods and services tax (GST), fabrication, cutouts, and delivery (`k = 1.25`). Scores show Overall (Durability / Value for Money (VFM)):
 
 ![Kitchen Laminates & Quartz Countertop Comparison Board](../assets/decor/kitchen-quartz-color-comparison.jpg)
 
-| Model / Colorway | Price (USD/INR) | VFM (/10) | Func (/10) | Dur (/10) | Style (/10) | Overall (/10) | Top Failure Mode & Seam Fit | Catalog / Yard Link |
-| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
-| **Raw Baseline: Ivory Fantasy Indian Granite** *(20 mm + Akemi Sealer)* | $410–$495 (`₹35k–₹42k`) | 9.4 | 8.4 | 9.0 | 7.7 | **8.6** | Annual sealing; speckled grain requires plain matte backsplash (Hybrid 4). | `Om Marmo` / `Sri Shantinath` |
-| **Quantra *Calacatta Tuscany* / *Classic Ivory*** *(20 mm, `3300×1650`, Breton)* **`[Tier 1 & Recommended]`** | $965–$1,175 (`₹82k–₹1.00L`) | 8.9 | 8.7 | 8.6 | 9.2 | **8.8** | Resin scorches `>150–175°C` (trivets mandatory); yellows in UV. Best `Dur × VFM` (`76.5`) & cleanest Run B seam. | [Quantra](https://quantra.in/slabs) · `Pokarna HQ` → `La Italia` |
-| **KalingaStone *Crema Gold* / *Miraggio Gold* / *Calacatta Rio*** *(20 mm, `3250×1650`)* | $895–$1,080 (`₹76k–₹92k`) | 9.0 | 8.6 | 8.4 | 9.0 | **8.7** | Same resin thermal/UV limits; street quotes often omit GST/cutouts. *Crema Gold* leads value (`75.6`). | [KalingaStone](https://www.kalingastone.com/) · `SBMG` / `Aakar` |
-| **Advantis *Taj Mahal* (`#1 Advantis · 94% Fit`)** *(20 mm, `3210×1630`)* | $920–$1,120 (`₹78k–₹95k`) | 8.7 | 8.4 | 8.0 | 9.1 | **8.5** | **Zero Reddit threads**; non-Breton line needs 4-hr *haldi* test. Most apt Advantis tone & seam fit. | [Advantis](https://advantisusa.com/) · `GL Stone Expo` |
-| **Advantis *Avenza Gold* (`#2 · 88% Fit`) / *Dolce Vita* (`#3 · 84% Fit`)** *(20 mm, `3210×1630`)* | $940–$1,150 (`₹80k–₹98k`) | 8.6 | 8.4 | 8.0 | 9.0 | **8.5** | Zero Reddit threads; *Avenza* diagonal veins need tight Run B seam; *Dolce Vita* skips gold echo. | [Advantis](https://advantisusa.com/) · `GL Stone Expo` |
-| **Advantis *Maple White* (`#4 · 76% Fit`)** *(20 mm, `3210×1630`)* | $800–$940 (`₹68k–₹80k`) | 9.2 | 8.4 | 8.0 | 8.1 | **8.4** | Cleanest Advantis seam & lowest price; cooler white needs warm travertine GVT + `3000K`. | [Advantis](https://advantisusa.com/) · `GL Stone Expo` |
-| **Quantra *Calacatta Monteguidi* / *Oro (9333)*** *(Designer heavy-vein)* | $1,470–$1,765 (`₹1.25L–₹1.50L`) | 8.3 | 8.3 | 8.6 | 9.2 | **8.6** | Bold veins expose Countertop B's corner seam (`μ = 1.51×`, `VFM_2 = 8.3`); `+51%` adds zero durability. | [Quantra](https://quantra.in/slabs) |
-| **Tier 2 Unconstrained: Cosentino Dekton *Danae*** *(20 mm sintered, 2 slabs)* | $2,175–$2,530 (`₹1.85L–₹2.15L`) | 7.5 | 8.2 | 9.4 | 9.3 | **8.6** | Brittle undermount sink-edge chip risk; `μ = 2.14×` decays `VFM_2` to `7.5` (`k = 1.25`). | [Cosentino](https://www.cosentino.com/) |
+| Brand, Series & Shortlisted Shades (`20 mm`) | All-In Cost | Score (Dur / VFM) | Trade-Off, Seam Fit & Watch-Out | Hyderabad Stockist |
+| :-- | :-- | :-: | :-- | :-- |
+| **AGL Quartz — *Silken / Elegant* (`3100×1400`)** *`Costa Ivory`, `Bianco Pinta`, `Gardenia`, `Antique White`* **`[Tier 1 Floor · Recommended]`** | `₹48k–₹64k` | **8.5** (`8.1 / 9.1`) | Best branded Tier 1 value (`₹310–₹450/sq ft` ex-GST); Regular size cuts jumbo waste. Non-Breton Indian press: run 4-hr *haldi* test on live batch. | [AGL](https://www.aglasiangranito.com/) · `Aakar` (Madhapur) / Bowenpally |
+| **Johnson Marble & Quartz (JMQ) — Standard (`3050×1450`)** *`Sandstone Beige`, `Savoy Beige`, `Sandstone White`* *(Tier 1 Peer)* | `₹59k–₹76k` | **8.5** (`8.2 / 8.8`) | 92–94% quartz fill (`₹400–₹520/sq ft` ex-GST); safe warm neutrals. Strictly verify *Composite Quartz* (never JMQ *Engineered Marble*). | [JMQ](https://www.johnsonmarblequartz.in/) · Johnson Experience Centre |
+| **Quantra — *Classic / Calacatta* (Bretonstone)** *Regular `3050×1400` Pure/Mono `₹65k–₹79k` vs. Jumbo `3300×1650` `Classic Ivory 6589` / `Calacatta Tuscany`* **`[Designer Step-Up]`** | `₹65k–₹79k` Reg / `₹80k–₹1.00L` Jumbo | **8.7** (`8.6 / 8.7–8.3`) | Authentic Italian Bretonstone density; *Classic Ivory 6589* ships in Jumbo only (call Pokarna for Regular stock). Skip heavy *Monteguidi/Oro* (`₹1.25L+`). | [Quantra](https://quantra.in/slabs) · `Pokarna HQ` → `La Italia` |
+| **KalingaStone — *Classic* / *Crema Gold* (`3250×1650`)** *`Classic Beige`, `Bianco Classic`, `Crema Gold`, `Miraggio Gold`* *(Designer Step-Up)* | `₹72k–₹92k` (`₹58k–₹72k` cut) | **8.5–8.7** (`8.4 / 8.5`) | Forced jumbo billing inflates total unless dealer cut-bills; verify street quotes include GST and cutouts. | [KalingaStone](https://www.kalingastone.com/) · `SBMG` / `Aakar` |
+| **AQ Advantis — *Taj Mahal* / *Avenza Gold* (`3210×1630`)** *(Kokapet Backup)* | `₹78k–₹98k` (`Maple ₹68k–₹80k`) | **8.5** (`8.0 / 8.3`) | Closest Kokapet yard (`GL Stone Expo`), but **zero Reddit threads** and Designer-tier price. Test *haldi* first. | [Advantis](https://advantisusa.com/) · `GL Stone Expo` |
+| **Ivory Fantasy Indian Granite** *(+ Akemi Sealer · No-Trivet Baseline)* | `₹35k–₹42k` | **8.7** (`9.0 / 9.5`) | Heat-proof (`>500°C`) and UV-proof; needs annual sealing and plain matte tile (Hybrid 4). | `Om Marmo` / `Sri Shantinath` |
+| **Cosentino Dekton *Danae*** *(Sintered · Tier 2 Unconstrained)* | `₹1.85L–₹2.15L` | **8.3** (`9.4 / 5.9`) | `3.57×` vs. AGL floor (`VFM_2 = 5.9`); brittle undermount sink-edge chip risk. | [Cosentino](https://www.cosentino.com/) · `FCML` (browse) |
 
-### 2A. Advantis Quartz Ranked Fit (`%`) & Hybrid Renders (`GL Stone Expo`, Kokapet)
+### Optional Kokapet Backup: Advantis Shade Order (`GL Stone Expo`)
 
-If buying from **GL Stone Expo** (`Advantis`, `3210×1630 mm` `20 mm`), inspect these 4 shades in exact rank order (run the 4-hr *haldi* test first; reject *Calacatta Gold* `70%` for harsh seams and *Golden Pearl* black):
+Only if choosing `GL Stone Expo` over Tier 1 AGL/JMQ: rank **#1 *Taj Mahal*** (`₹78k–₹95k`, best seam & gold blend), **#2 *Avenza Gold*** (`₹82k–₹98k`, diagonal gold veins), **#3 *Dolce Vita*** (`₹80k–₹96k`, taupe), **#4 *Maple White*** (`₹68k–₹80k`, cool).
 
-| **#1 Most Apt Advantis (`94% Fit`) · *Taj Mahal* + Warm Alabaster GVT** | **#2 Advantis (`88% Fit`) · *Avenza Gold* + Warm Alabaster GVT** |
-| :--: | :--: |
+| **#1 Advantis: *Taj Mahal*** + Warm Alabaster GVT | **#2 Advantis: *Avenza Gold*** + Warm Alabaster GVT |
+| :-: | :-: |
 | ![Advantis #1 Taj Mahal + Warm Alabaster GVT](../assets/decor/kitchen-advantis-1-taj-mahal.jpg) | ![Advantis #2 Avenza Gold + Warm Alabaster GVT](../assets/decor/kitchen-advantis-2-avenza-gold.jpg) |
-| **94% Fit (`₹78k–₹95k`):** Warm pearl-ivory quartzite base + soft drifting cream-gold layers bridge `158 LU`, `3174 LU` & Gold Gola cleanly while hiding Run B's seam. Pair with quiet `Kajaria Cardiff/Bristol Ivory`, `Oslo Marfil`, or `Nexion Endless Avorio / Botticino Satinato`. | **88% Fit (`₹82k–₹98k`):** Luminous warm-white base + diagonal feathered honey/champagne-gold veins directly echo Gold Gola & skirting. `-6%` vs. *Taj Mahal*: diagonal veins demand tighter corner alignment and lighter white flags *haldi* sooner. Pair with dead-quiet warm-alabaster GVT. |
 
-* **#3 Advantis — *Dolce Vita* (`84% Fit` · `₹80k–₹96k`):** Soft parchment-white base with delicate sweeping light-taupe veins locking cleanly into `158 LU Taupe` uppers and the veined floor (`-10%` because it skips gold vein echoes). Pair with warm horizontal ivory travertine (`Kajaria Travertino Ivory` / `Simpolo Travenstone Cream` / `Nexion Travertine Navona Satinato`) to pull warmth back in.
-* **#4 Advantis — *Maple White* (`76% Fit` · `₹68k–₹80k`):** Budget floor and cleanest invisible Run B seam (uniform glass-flecked white), but reads cooler/flatter against `158 LU` + Gold; pair strictly with warm horizontal ivory travertine GVT under `3000K` LEDs.
+## 5. Backsplash Tile Shortlist (`600×1200 mm`, `9 mm` Satin-Matte GVT)
 
----
+Kitchen installed costs cover `~72 sq ft` (`9–10` rectified tiles: `62.31 sq ft` net + 15% waste), polymer adhesive, `SP-100` epoxy, silicone, labor, and 18% GST. **Order Alert:** Bundle Lobby Vanity (`+24 sq ft` / `3` tiles) into `6–7` single-batch boxes (`~96 sq ft`, `₹16k–₹32k` per [[shop-visit-playbook|Wave 1]]) to lock one dye lot.
 
-## 3. Backsplash Tile Shortlist (`600×1200 mm` `9 mm` GVT · `~72 sq ft` Installed · `k = 1.25`)
+| Brand & Series | Kitchen Installed | Score (Dur / VFM) | Matched Shades (Alabaster / Travertine / Marfil) & Watch-Out | Hyderabad Showroom |
+| :-- | :-- | :-: | :-- | :-- |
+| **Nexion *Satinato*** **`[Tier 2 & Recommended]`** | `₹22k–₹29k` | **9.1** (`9.3 / 8.1`) | *Endless Avorio* / *Travertine Navona or Crema* / *Botticino Satinato*. `<0.1%` sintered body + silky glaze wipes oil cleanly (`+₹10k–₹13k` delta). | [Nexion](https://www.nexiontiles.com/) · `Rd 36` (`+91 40 4585 1113`) / `Home 360` |
+| **Kajaria Eternity / GresTough** **`[Tier 1 VFM]`** | `₹12k–₹16k` | **9.0** (`8.9 / 9.1`) | *Cardiff or Bristol Ivory* / *Travertino Ivory* / *Oslo or Luxor Marfil* Matt. Widest stock; verify silky satin-matte live batch (skip gritty matte). | [Kajaria](https://www.kajariaceramics.com/) · `Rd 36 Ext` / `Sri Venkata Sai` |
+| **Simpolo** *(`8.5–9 mm` · Tier 1 Peer)* | `₹13k–₹16.5k` | **8.9** (`8.8 / 8.9`) | *Satin Ivory* / *Travenstone Cream* / *Italus Ivory Satin*. Sharpest domestic travertine print for Hybrid 2; confirm ready Hyderabad batch. | [Simpolo](https://www.simpolo.com/) · `Sri Venkata Sai Madhapur` |
+| **Somany Duragres** *(Tier 1 Peer)* | `₹13k–₹16.5k` | **8.7** (`8.7 / 8.8`) | *Warm Ivory* / *Marfil Matte*. Reliable quality control, narrower alabaster and linear-travertine satin range. | [Somany](https://www.somanyceramics.com/) · Hyderabad dealers |
 
-Installed Kitchen pricing covers `9–10` rectified tiles (`62.31 sq ft` net + 15% waste), `MYK Laticrete` polymer adhesive, `SP-100` epoxy vertical grout, `2 mm` neutral-cure silicone, labor, and 18% goods and services tax (GST). Because the kitchen splash area is only `~72 sq ft`, stepping up to **Nexion *Satinato*** adds just `₹10k–₹13k` total while winning Overall (`9.1` vs `9.0`).
+* **Field Check (`site:reddit.com`):** `r/interiordesignsindia` backs **AGL** (budget-to-mid), **JMQ** (mid), and **Kajaria/Simpolo** + epoxy grout, warning against hidden GST/fabrication add-ons and engineered-marble mis-selling. `r/CounterTops` rates Bretonstone **Quantra** alongside Caesarstone/Silestone, bans quartz behind gas hobs, and notes clear glass passes `~70%` ultraviolet A (UVA). **Advantis** has zero indexed threads.
 
-| Model / Series (`600×1200 mm` Rectified) | Price (USD/INR) | VFM (/10) | Func (/10) | Dur (/10) | Style (/10) | Overall (/10) | Top Failure Mode & Best Hybrid Pairing | Showroom / Link |
-| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
-| **Raw Baseline: Unbranded Morbi `300×600 mm` Glossy Ceramic** *(Disqualified)* | $110–$135 (`₹9.5k–₹11.5k`) | 8.8 | 6.8 | 6.8 | 6.2 | **7.1** | Porous body (`>10%` absorption, `<7.0` Dur fail), 4× grout traps, harsh LED glare. | Local Morbi stockists |
-| **Rejected Trend: 3D Fluted / Grit-Matte Tile** *(Anti-Ghost Entry)* | $190–$260 (`₹16k–₹22k`) | 7.6 | 6.4 | 8.4 | 8.5 | **7.7** | Fluted channels behind gas hob trap polymerized *tadka* oil; chalky grit grabs *haldi*. | Market-wide |
-| **Kajaria Eternity / GresTough** *(*Cardiff / Bristol Ivory*, *Travertino Ivory*, *Oslo Marfil* Matt)* **`[Tier 1 VFM]`** | $140–$190 (`₹12k–₹16k`, mid `₹14k`) | 9.1 | 9.0 | 8.9 | 8.9 | **9.0** | Inspect live batch for smooth silky satin-matte (skip gritty matte). Best `Dur × VFM` (`81.0`); fits all 4 Hybrids. | [Kajaria](https://www.kajariaceramics.com/) · `Rd 36 Ext` / `Sri Venkata Sai` |
-| **Simpolo** *(*Travenstone Cream*, *Italus Ivory Satin*, `8.5–9 mm`)* *(Tier 1 Peer)* | $155–$195 (`₹13k–₹16.5k`, mid `₹14.75k`) | 8.9 | 8.9 | 8.8 | 9.1 | **8.9** | Verify ready Hyderabad batch stock; sharpest domestic travertine graphics for Hybrid 2 & 3. | [Simpolo](https://www.simpolo.com/) · `Sri Venkata Sai Madhapur` |
-| **Somany Duragres** *(Warm Ivory / Marfil Matte GVT)* *(Tier 1 Peer)* | $155–$195 (`₹13k–₹16.5k`, mid `₹14.75k`) | 8.8 | 8.8 | 8.7 | 8.6 | **8.7** | Solid QC, narrower alabaster/linear-travertine satin range than Kajaria/Simpolo. | [Somany](https://www.somanyceramics.com/) · Hyderabad dealers |
-| **Nexion *Satinato*** *(*Endless Avorio*, *Travertine Navona / Crema*, *Botticino*)* **`[Tier 2 & Recommended]`** | $260–$340 (`₹22k–₹29k`, mid `₹25.5k`) | 8.1 | 9.2 | 9.3 | 9.5 | **9.1** | Call Rd 36 office for ready stock (`μ = 1.82×`, `VFM_2 = 8.1` under `k = 1.25`). `<0.1%` sintered body + silky Italian *Satinato* glaze wipes grease effortlessly. | [Nexion](https://www.nexiontiles.com/) · `Rd 36` (`+91 40 4585 1113`) / `Home 360 Rd 40` |
+## 6. Showroom & Site Sign-Off Gates
 
-* **Reddit & Field Standards (`site:reddit.com`):** `r/CounterTops` rates Bretonstone **Quantra** alongside Caesarstone/Silestone, bans quartz behind gas hobs, and confirms clear glass passes `~70%` ultraviolet A (UVA), yellowing unshaded quartz resin. `r/interiordesignsindia` backs **Kajaria** (catalog depth) and **Simpolo** (modern textures) with epoxy grout; **Advantis** has **zero indexed Reddit threads**. `r/Tile` and `r/InteriorDesign` confirm smooth satin-matte hides water spots better than gloss without fluted/grit grease traps, and `TCNA EJ171` mandates `SP-100` epoxy only between vertical tiles + `2 mm` 100% neutral-cure silicone at the counter joint.
-
----
-
-## 4. Locked B4206 Finish Anchors & Showroom Site Gates
-
-* **Fixed Anchors:** Base/Tall `3174 LU Brown Sugar` (`Rehau 110135`) + Wall/Lofts/Utility/Vanity `158 LU Taupe` (`#9C9187`, `Rehau 112008`) + Brushed Gold Gola / `EP-1819L-3M AB` / `110 mm` Gold skirting + `0765 Morning Glory` (`#F0EFE8`, LRV 74) + black Häfele Domino hob + SS304 sink under `3000K` LEDs.
-* **Gate 1 (Trivet & Stain Test):** Lock quartz only if cooks use trivets (else Hybrid 4 granite). Lay `3174 LU`, `158 LU`, `0765`, quartz offcut, and tile **together under `3000K`**; run 4-hr *haldi*/oil/lemon/tea test on quartz and smear oil + *haldi* on tile to verify one-pass wipeability.
-* **Gate 2 (Cutting Map & Zero Upstand):** Pre-cut 2 same-batch slabs (`<= 2.4–2.8 m` East Gate SIPL yard, `>= 5 mm` radii, welded SS304 sink cradle), omit upstands, reserve `~21 sq ft` Slab 2 for sills, and seal the counter-to-tile joint with `2 mm` neutral-cure silicone.
-* **Gate 3 (Utility UV & South Sink):** Add `₹4k–₹6k` UV film/sunscreen blind on Utility East uPVC glazing (shields quartz + `₹1.08L` Bosch panels from Floor-42 UVA) and retain builder granite on the South scrub sink.
+* [ ] **Invoice & Batch Stain Test (Quartz):** Demand **Regular `3,050–3,100 × 1,400–1,450 mm`** slabs and **"Composite Quartz (`90%+`)"** (never marble) in writing. Inspect full slabs under `3000K` beside `3174 LU`/`158 LU`/`0765` and run a 4-hr *haldi*, oil, lemon, and tea test on a cut offcut (if Tier 1 AGL/JMQ ghosts yellow, step up to Bretonstone Quantra or pivot to Hybrid 4 granite).
+* [ ] **Oil-Wipe Test (Tile):** Smear oil and *haldi* on the live satin-matte batch and confirm clean one-pass wiping before booking `6–7` single-batch boxes.
+* [ ] **Fabrication & Joint Spec:** Tape-verify Lobby Vanity width before Slab-2 nesting (`69%` utilization leaves zero room for miscuts). Pre-cut slabs to `<= 2.4–2.8 m` at the East Gate stone yard (clears `2.1 m` lift), enforce `>= 5 mm` hob radii and welded SS304 sink cradle, omit upstands, and seal the 90° counter joint with `2 mm` neutral-cure silicone (`TCNA EJ171`).
+* [ ] **Utility UV Protection:** Install `₹4k–₹6k` UV film or sunscreen blind on Utility East unplasticized polyvinyl chloride (uPVC) glazing to shield Slab-2 quartz and Bosch panels from Floor-42 morning UVA; retain builder granite on the South scrub sink ([[rooms/utility]]).
 
 ## 🔗 Related Notes
 - [[kitchen-laundry/|Kitchen & Laundry]] · [[curtains-paint-finishes]] · [[shop-visit-playbook|Wave 1 Sourcing Playbook]] · [[rooms/utility]]
