@@ -1256,19 +1256,19 @@ addWindow(10.35, 0.00, 11.25, 0.00, 1.4, 2.2);
 addWall(11.25, 0.00, 15.78, 0.00);
 
 // WEST PERIMETER (x = 0)
-addWall(0.00, 0.00, 0.00, 0.30);
-addWall(0.00, 0.30, 0.00, 1.48, 0.14, MAT.wallBase, WALL_FULL_H - 2.25, 2.25); // Main Door header lintel
-const mainDoorLeaf = addBox(wallGroup, 0.04, 2.25, 1.15, 0.02, 1.125, 0.88, MAT.builderDoor, {
+addWall(0.00, 0.00, 0.00, 0.17);
+addWall(0.00, 0.17, 0.00, 1.25, 0.14, MAT.wallBase, WALL_FULL_H - 2.25, 2.25); // Main Door header lintel (2D p. 2)
+const mainDoorLeaf = addBox(wallGroup, 0.04, 2.25, 1.06, 0.02, 1.125, 0.71, MAT.builderDoor, {
   tag: 'ENTRY · WEST FACING (EXACT 40mm)', title: 'Main Entrance Door (40mm Solid Timber) + Aqara A100 & G4',
   desc: 'Strictly 40mm builder door fitted with Aqara A100 Zigbee mortise lock (40–50mm thin-door spindle kit, Apple Home Key) + Aqara Video Doorbell G4 on Mean Well HDR-15-12/24 DIN transformer (isolated from 230V mains) + Panasonic 230V Ding-Dong offline fail-safe.',
   meta: 'Lock ₹18.5k + G4 Doorbell ₹11.5k · West Floor 42'
 });
 mainDoorLeaf.userData.hFull = 2.25; mainDoorLeaf.userData.baseY = 0; mainDoorLeaf.userData.isGlass = true;
 wallMeshes.push(mainDoorLeaf);
-const mainDoorInlay = addBox(wallGroup, 0.052, 2.20, 0.14, 0.02, 1.125, 1.12, MAT.darkMetal); // Builder walnut door dark vertical inlay (Docket p.2)
+const mainDoorInlay = addBox(wallGroup, 0.052, 2.20, 0.14, 0.02, 1.125, 0.95, MAT.darkMetal); // Builder walnut door dark vertical inlay (Docket p.2)
 mainDoorInlay.userData.hFull = 2.20; mainDoorInlay.userData.baseY = 0.025; mainDoorInlay.userData.isGlass = true;
 wallMeshes.push(mainDoorInlay);
-const mainDoorHandle = addBox(wallGroup, 0.08, 0.04, 0.14, 0.04, 1.05, 1.28, MAT.brass); // Brass mortise handle
+const mainDoorHandle = addBox(wallGroup, 0.08, 0.04, 0.14, 0.04, 1.05, 1.11, MAT.brass); // Brass mortise handle
 mainDoorHandle.userData.hFull = 0.04; mainDoorHandle.userData.baseY = 1.03; mainDoorHandle.userData.isGlass = true;
 wallMeshes.push(mainDoorHandle);
 // Outer Entrance Niche: Godrej Interio Slimline 3-Tier CRCA Powder-Coated Steel Shoe Rack
@@ -1277,32 +1277,35 @@ addBox(furnGroup, 0.18, 1.05, 0.72, -0.18, 0.525, 0.25, MAT.steel, {
   desc: 'Wall-mounted 170mm slim profile steel shoe cabinet in outer corridor entrance niche (zero corridor egress obstruction per Sumadhura FM bylaws).',
   meta: 'Budget: ₹6,500 · Daily family footwear'
 });
-addWall(0.00, 1.48, 0.00, 5.48, 0.14, MAT.wallLimewash);
+addWall(0.00, 1.25, 0.00, 5.48, 0.14, MAT.wallLimewash);
 addWall(0.00, 5.48, 0.00, 6.05);
 addWindow(0.00, 6.05, 0.00, 6.95, 1.4, 2.2);
 addWall(0.00, 6.95, 0.00, 7.62);
 addWindow(0.00, 7.62, 0.00, 8.32); addCurtain(0.00, 7.62, 0.00, 8.32, 0.10, 0, true);
 addWall(0.00, 8.32, 0.00, 11.60);
 
-// EAST PERIMETER
-addWall(15.78, 0.00, 15.78, 1.05);
-addWindow(15.78, 1.05, 15.78, 2.65); addCurtain(15.78, 1.05, 15.78, 2.65, -0.14, 0);
-addWall(15.78, 2.65, 15.78, 3.78);
+// EAST PERIMETER (Verified vs floor-b6.png: BR-03 W1 in North half, Kitchen-Utility D2 at NE, Service Balcony D3a)
+addWall(15.78, 0.00, 15.78, 0.35);
+addWindow(15.78, 0.35, 15.78, 1.75); addCurtain(15.78, 0.12, 15.78, 3.66, -0.14, 0); // Full-wall 3.6m East sheer + dim-out drape behind Palki
+addWall(15.78, 1.75, 15.78, 3.78);
 addWall(14.40, 3.78, 15.90, 3.78);
 addSlider(14.40, 3.95, 14.40, 6.18, 2.40, -1); addCurtain(14.40, 3.95, 14.40, 6.18, -0.14, 0);
 addWall(14.40, 6.18, 14.40, 7.52);
 addWall(14.40, 6.28, 15.90, 6.28);
-addWall(14.40, 7.52, 14.40, 8.45);
-addWall(14.40, 9.30, 14.40, 11.60);
+addWall(14.40, 7.52, 14.70, 7.52, 0.12);
+addWall(14.70, 7.52, 15.40, 7.52, 0.12, MAT.wallBase, WALL_FULL_H - 2.20, 2.20); // Service Balcony D3a header
+addWall(15.40, 7.52, 15.90, 7.52, 0.12);
+addWall(14.40, 7.52, 14.40, 7.62);
+addWall(14.40, 8.42, 14.40, 11.60);
 
 // SOUTH PERIMETER (z = 11.60)
 addWall(0.00, 11.60, 2.15, 11.60);
 addSlider(2.15, 11.60, 3.95, 11.60, 2.40, -1); addCurtain(2.15, 11.60, 3.95, 11.60, 0, -0.14);
 addWall(3.95, 11.60, 4.45, 11.60);
 addWindow(4.45, 11.60, 5.35, 11.60, 1.4, 2.2);
-addWall(5.35, 11.60, 7.90, 11.60);
-addWindow(7.90, 11.60, 9.35, 11.60); addCurtain(7.90, 11.60, 9.35, 11.60, 0, -0.14);
-addWall(9.35, 11.60, 11.35, 11.60);
+addWall(5.35, 11.60, 8.53, 11.60);
+addWindow(8.53, 11.60, 9.88, 11.60); addCurtain(8.53, 11.60, 9.88, 11.60, 0, -0.14); // Exact SE W2 per floor-b6 & 2D p. 27 (0 mm overlap w/ 2585 wardrobe!)
+addWall(9.88, 11.60, 11.35, 11.60);
 addWindow(11.35, 11.60, 13.05, 11.60, 1.0, 2.2);
 addWall(13.05, 11.60, 15.90, 11.60);
 
@@ -1334,9 +1337,10 @@ addWall(8.75, 3.78, 9.65, 3.78, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); /
 addWall(9.65, 3.78, 9.92, 3.78, 0.14);
 
 addWall(9.92, 0.00, 9.92, 3.78, 0.14, MAT.wallKabir);
-addWall(9.92, 2.50, 11.62, 2.50, 0.12);
-addWall(11.62, 0.00, 11.62, 1.65, 0.14);
-addWall(11.62, 2.40, 11.62, 3.78, 0.14);
+addWall(9.92, 2.50, 10.78, 2.50, 0.12);
+addWall(10.78, 2.50, 11.52, 2.50, 0.12, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // BR-03 Toilet D2 opens into Lobby per floor-b6.png!
+addWall(11.52, 2.50, 11.62, 2.50, 0.12);
+addWall(11.62, 0.00, 11.62, 3.78, 0.14); // Solid West wall of BR-03 backing 2400 mm GBR Wardrobe (zero door cutout per floor-b6!)
 addWall(11.62, 3.78, 12.70, 3.78, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // BR-03 Door header
 addWall(12.70, 3.78, 15.78, 3.78, 0.14);
 
@@ -1364,11 +1368,11 @@ addWall(8.85, 7.52, 9.75, 7.52, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); /
 addWall(9.75, 7.52, 10.00, 7.52, 0.14);
 addWall(4.08, 8.95, 5.78, 8.95, 0.12); // MBR NE Dressing Nook South wall
 addWall(4.08, 8.95, 4.08, 11.60, 0.14);
-addWall(5.78, 7.52, 5.78, 10.20, 0.14); // MBR NE Dressing Nook East wall
-addWall(5.78, 10.20, 5.78, 11.00, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // BR-01 Bath header
-addWall(5.78, 11.00, 5.78, 11.60, 0.14);
+addWall(5.78, 7.52, 5.78, 10.10, 0.14); // MBR NE Dressing Nook East wall
+addWall(5.78, 10.10, 5.78, 10.90, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // BR-01 Bath header (leaves exact 690 mm SWD stub per 2D p. 19!)
+addWall(5.78, 10.90, 5.78, 11.60, 0.14);
 addWall(10.00, 7.52, 10.00, 11.60, 0.14);
-addWall(14.40, 8.45, 14.40, 9.30, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // Kitchen-Utility header
+addWall(14.40, 7.62, 14.40, 8.42, 0.14, MAT.wallBase, WALL_FULL_H - 2.28, 2.28); // Kitchen-Utility NE D2 header (floor-b6 exact!)
 
 // Balcony Parapets, SS316 Grilles & Utility White uPVC 3-Track Enclosure
 const grilleMeta = {
@@ -1468,13 +1472,15 @@ lantern.userData.meta = {
 inspectables.push(lantern); decorGroup.add(lantern);
 addBox(decorGroup, 0.012, 0.62, 0.012, 0.60, 2.49, 4.90, MAT.brass);
 
-// West Media Wall (Homz Docket p. 2 — Burnished Morning Glory 0765 Mineral Limewash)
-// Console: 2200mm wide (z: 1.65..3.85), exact 210mm FFL clearance, leaving 1.05m limewash wall to SW vase for Nataraja
-addBox(furnGroup, 0.42, 0.36, 2.20, 0.30, 0.39, 2.75, MAT.cinnHickory, {
-  tag: 'DRAWING · WEST MEDIA WALL', title: 'Homz Floating TV Console (220cm · 424 1D Cinnamon Hickory)',
-  desc: 'West wall South of Main Door MD. 18mm BWP ply on M10 French cleat, exact 210mm floor clearance, backed by Morning Glory 0765 burnished limewash.',
-  meta: 'Docket p. 2 · Finish: 424 1D Cinnamon Hickory'
+// West Media Wall (Homz 20-Dec 2D p. 2 — Burnished Morning Glory 0765 Mineral Limewash)
+// Console: exact 2300 mm W × 450 mm D × 300 mm H (z: 1.46..3.76), floating 345 mm AFF, 3 drawers + 1 drop-down flap, Matte Black Gola
+addBox(furnGroup, 0.45, 0.30, 2.30, 0.295, 0.495, 2.61, MAT.cinnHickory, {
+  tag: 'DRAWING · WEST MEDIA WALL (20-DEC 2D P. 2)', title: 'Homz Floating TV Console (230cm × 45cm × 30cm · 424 1D Cinnamon Hickory)',
+  desc: 'West wall South of Main Door MD (250 mm gap). 18mm BWP ply floating 345mm off floor (3 drawers + 1 center-right drop-down flap + Wire Magnet hole + Matte Black Gola BL), backed by Morning Glory 0765 burnished limewash.',
+  meta: '20-Dec 2D p. 2 · Finish: 424 1D Cinnamon Hickory + Gola BL'
 });
+addBox(furnGroup, 0.02, 0.025, 2.30, 0.525, 0.625, 2.61, MAT.darkMetal); // Matte Black Gola profile BL
+[2.00, 2.60, 3.20].forEach(sz => addBox(furnGroup, 0.014, 0.28, 0.012, 0.524, 0.495, sz, MAT.seamDark)); // 3 drawers + 1 flap seams
 // Owned 65" Sony Bravia XBR-65X90CH: exact 1450 W × 833 H × 70 D mm, centered at z=2.82m
 addBox(furnGroup, 0.07, 0.833, 1.45, 0.115, 1.18, 2.82, MAT.tvScreen, {
   tag: 'DRAWING · WEST AV (EXACT 65")', title: 'Owned 65" Sony Bravia TV (1450×833mm) + Brateck VESA 400×400 Mount',
@@ -1636,21 +1642,21 @@ addBox(furnGroup, 0.45, 0.03, 0.35, 4.55, 1.42, 2.74, MAT.cinnHickory, netShelfM
 addBox(decorGroup, 0.22, 0.05, 0.16, 4.46, 1.46, 2.74, MAT.darkMetal, netShelfMeta); // GL.iNet Flint 2 router
 addBox(decorGroup, 0.14, 0.16, 0.12, 4.66, 1.52, 2.72, MAT.steel, netShelfMeta);     // Mean Well DRC-100A DIN DC-UPS + 7Ah SLA box
 
-// Puja Walk-in Wardrobe (Docket p. 6): two-sided open multi-tier shelving flanking backlit dome mirror
+// Puja Walk-in Wardrobe (20-Dec 2D pp. 6–7): W1 580 mm D (North) + W2 450 mm D (South) flanking 550×1700 mm backlit arch mirror
 const walkinMeta = {
-  tag: 'PUJA WALK-IN · DOCKET P. 6', title: 'Walk-in Wardrobe (Two-Sided Open Shelving + Backlit Arch Mirror)',
-  desc: 'Two-sided open multi-tier 3163 SI / 5133 SD shelving flanking a full-height backlit arch/dome mirror on the West back wall.',
-  meta: 'Clear Size: 1220 × 1850 mm'
+  tag: 'PUJA WALK-IN · 20-DEC 2D PP. 6–7', title: 'Walk-in Wardrobe (W1 580 mm N + W2 450 mm S + 550×1700 Arch Mirror)',
+  desc: 'Asymmetric open multi-tier 3163 SI / 5133 SD units (W1 580 mm deep North, W2 450 mm deep South, 1120 mm wide) flanking a 550×1700 mm backlit arch mirror (300 mm AFF) on the West wall.',
+  meta: 'Clear Size: 1220 × 1850 mm · 20-Dec 2D pp. 6–7'
 };
-[5.72, 7.28].forEach((wz, sideIdx) => {
-  addBox(furnGroup, 1.05, 2.35, 0.03, 3.46, 1.175, sideIdx === 0 ? 5.55 : 7.45, MAT.internalLinen, sideIdx === 0 ? walkinMeta : null);
-  [2.96, 3.46, 3.96].forEach(vx => addBox(furnGroup, 0.03, 2.35, 0.36, vx, 1.175, wz, MAT.beigeWool));
-  [0.10, 0.55, 1.00, 1.45, 1.90, 2.33].forEach(sy => addBox(furnGroup, 1.02, 0.03, 0.35, 3.46, sy, wz, MAT.internalLinen));
+[[5.84, 0.58, 5.55], [7.225, 0.45, 7.45]].forEach(([wz, dep, backZ], sideIdx) => {
+  addBox(furnGroup, 1.12, 2.35, 0.03, 3.44, 1.175, backZ, MAT.internalLinen, sideIdx === 0 ? walkinMeta : null);
+  [2.90, 3.59, 3.98].forEach(vx => addBox(furnGroup, 0.03, 2.35, dep, vx, 1.175, wz, MAT.beigeWool));
+  [0.11, 0.55, 1.00, 1.45, 1.90, 2.33].forEach(sy => addBox(furnGroup, 1.08, 0.03, dep - 0.02, 3.44, sy, wz, MAT.internalLinen));
 });
-addDomeMirror(2.94, 1.18, 6.50, 0.70, 1.80, 'x', {
-  tag: 'PUJA WALK-IN · MIRROR', title: 'Full-Height Backlit Dome Mirror (24V COB Halo)',
-  desc: 'Saint-Gobain copper-free mirror on West walk-in wall with 3000K CRI 95+ COB halo.',
-  meta: 'Docket p. 6'
+addDomeMirror(2.94, 1.15, 6.56, 0.55, 1.70, 'x', {
+  tag: 'PUJA WALK-IN · MIRROR (2D P. 7)', title: '550 × 1700 mm Backlit Arch Mirror (24V COB Halo, 300 mm AFF)',
+  desc: 'Saint-Gobain copper-free arch mirror (1425 straight + 275 arch, 12 mm back + 50 mm cove) on West walk-in wall between W1 (580 mm) and W2 (450 mm).',
+  meta: '20-Dec 2D p. 7'
 });
 
 addBox(furnGroup, 3.00, 0.015, 2.20, 7.05, 0.01, 5.95, MAT.rugWool, {
@@ -1725,40 +1731,39 @@ addBox(decorGroup, 1.35, 0.055, 0.12, 12.15, 1.55, 5.65, MAT.cpTeak, {
 });
 [-0.48, 0.48].forEach(dx => addBox(decorGroup, 0.012, 1.22, 0.012, 12.15 + dx, 2.18, 5.65, MAT.brass));
 
-// NE Dining Open Grid Bookshelf + Books (Homz Docket pp. 7–8)
-const bsX = 13.55, bsZ = 3.96;
-addBox(furnGroup, 0.05, 2.45, 0.32, bsX - 0.26, 1.225, bsZ, MAT.cinnHickory, {
-  tag: 'DINING · NE OPEN BOOKSHELF', title: 'Homz Floor-to-Ceiling Open Grid Bookshelf (424 1D)',
-  desc: 'Mounted on NE Dining wall directly between BR-03 entrance door and East Sit-out slider. 2 vertical dividers × 5 horizontal shelves.',
-  meta: 'Docket pp. 7–8 · Finish: 424 1D Cinnamon Hickory'
+// NE Dining Open Grid Bookshelf + Books (20-Dec 2D p. 8: exact 1150 W × 270 D mm, 250 mm clear of East SD curtain!)
+const bsX = 13.505, bsZ = 3.985;
+addBox(furnGroup, 0.034, 2.45, 0.27, bsX - 0.258, 1.225, bsZ, MAT.cinnHickory, {
+  tag: 'DINING · NE OPEN BOOKSHELF (20-DEC 2D P. 8)', title: 'Homz Floor-to-Ceiling Open Grid Bookshelf (1150 × 270 mm · 424 1D)',
+  desc: 'Mounted on NE Dining wall between BR-03 entrance door and East Sit-out slider (exact 250 mm clear right gap for SD curtain). 2 vertical dividers × 5 horizontal 34 mm BSL ledges.',
+  meta: '20-Dec 2D p. 8 · Finish: 424 1D Cinnamon Hickory'
 });
-addBox(furnGroup, 0.05, 2.45, 0.32, bsX + 0.26, 1.225, bsZ, MAT.cinnHickory);
-[0.45, 0.90, 1.35, 1.80, 2.22].forEach((sy, idx) => {
-  addBox(furnGroup, 1.32, 0.04, 0.32, bsX, sy, bsZ, MAT.cinnHickory);
-  if (idx < 4) addBooksRow(bsX, sy, bsZ, 1.15, false);
+addBox(furnGroup, 0.034, 2.45, 0.27, bsX + 0.076, 1.225, bsZ, MAT.cinnHickory);
+[0.54, 0.87, 1.21, 1.82, 2.16].forEach((sy, idx) => {
+  addBox(furnGroup, 1.15, 0.034, 0.27, bsX, sy, bsZ, MAT.cinnHickory);
+  if (idx < 4) addBooksRow(bsX, sy, bsZ, 1.02, false);
 });
 
-// Lobby West Common Vanity + Botanical Wallpaper + Backlit Dome Mirror + Robot Bay (Docket p. 10)
-addBox(decorGroup, 0.02, 2.25, 1.22, 10.00, 1.125, 3.14, MAT.wallBotanical);
-addBox(furnGroup, 0.50, 0.54, 1.15, 10.24, 0.57, 3.15, MAT.taupeGloss, {
-  tag: 'LOBBY · COMMON VANITY (DOCKET P. 10)', title: 'Homz Floating Common Vanity (158 LU Taupe) + Robot Bay',
-  desc: 'West wall of Lobby niche in glossy 158 LU Taupe (left swing door + 2 right stacked drawers with brass knobs), stone top, vessel basin, botanical wallpaper, backlit dome mirror, and plumbed Roborock Qrevo S Pro bay directly underneath.',
-  meta: 'Docket pp. 10–11 · Finish: Century 158 LU Taupe'
+// Lobby West Common Vanity + Botanical Wallpaper + Backlit Dome Mirror + Robot Bay (20-Dec 2D p. 9: exact 980 W × 470 D, 210 mm AFF, 2 swing doors!)
+addBox(decorGroup, 0.02, 2.25, 0.98, 10.00, 1.125, 3.15, MAT.wallBotanical);
+addBox(furnGroup, 0.47, 0.50, 0.98, 10.235, 0.46, 3.15, MAT.taupeGloss, {
+  tag: 'LOBBY · COMMON VANITY (20-DEC 2D P. 9)', title: 'Homz Floating Common Vanity (980 × 470 mm · 158 LU Taupe) + Robot Bay',
+  desc: 'West wall of Lobby niche in glossy 158 LU Taupe floating 210 mm AFF (500 mm cabinet + 40 mm stone = 750 mm top): left 440 mm open-bottom/no-shelf swing door (710 mm clear H for Roborock Qrevo S Pro) + right 540 mm swing door (bottom, no shelf), 600×1250 mm backlit arch mirror.',
+  meta: '20-Dec 2D p. 9 · Finish: Century 158 LU Taupe'
 });
-addBox(furnGroup, 0.52, 0.03, 1.17, 10.24, 0.855, 3.15, MAT.graniteIvory); // Stone counter slab
-addBox(furnGroup, 0.015, 0.54, 0.012, 10.495, 0.57, 3.18, MAT.seamDark); // Left door / right drawers vertical seam
-addBox(furnGroup, 0.015, 0.012, 0.58, 10.495, 0.57, 2.88, MAT.seamDark); // 2 stacked drawers horizontal seam
-[0.70, 0.44].forEach(ky => addBox(furnGroup, 0.025, 0.025, 0.025, 10.505, ky, 2.88, MAT.brass)); // Brass drawer knobs
-addBox(furnGroup, 0.36, 0.14, 0.52, 10.24, 0.94, 3.15, MAT.offWhite); // Vessel basin
-addBox(decorGroup, 0.025, 0.24, 0.025, 10.12, 0.99, 2.86, MAT.brass); // Tall brushed brass basin mixer
-addBox(decorGroup, 0.12, 0.025, 0.025, 10.18, 1.10, 2.86, MAT.brass);
-addBox(furnGroup, 0.40, 0.22, 0.40, 10.24, 0.12, 3.45, MAT.offWhite, {
+addBox(furnGroup, 0.49, 0.04, 1.00, 10.235, 0.73, 3.15, MAT.graniteIvory); // 40mm stone counter slab (750mm AFF)
+addBox(furnGroup, 0.015, 0.50, 0.012, 10.475, 0.46, 3.20, MAT.seamDark); // Left 440 / Right 540 swing door seam
+[3.27, 3.13].forEach(kz => addBox(furnGroup, 0.022, 0.025, 0.025, 10.485, 0.62, kz, MAT.brass)); // 2 swing door knobs
+addBox(furnGroup, 0.36, 0.14, 0.50, 10.235, 0.82, 2.95, MAT.offWhite); // Vessel basin over right 540 bay
+addBox(decorGroup, 0.025, 0.24, 0.025, 10.12, 0.87, 2.74, MAT.brass); // Tall brushed brass basin mixer
+addBox(decorGroup, 0.12, 0.025, 0.025, 10.18, 0.98, 2.74, MAT.brass);
+addBox(furnGroup, 0.40, 0.20, 0.36, 10.24, 0.10, 3.42, MAT.offWhite, {
   tag: 'LOBBY · ROBOT VACUUM BAY (TIER 2 RECOMMENDED)', title: 'Roborock Qrevo S Pro (Under-Vanity Plumbed Bay)',
-  desc: 'Dual 200 RPM spinning mops, 55°C hot wash + 45°C warm-air dry, detachable 1-piece sink-rinse washboard tray on waterproof silicone mat (≥100mm lateral IR clearance). Tier 1 alt: Dreame L50 Ultra CE Plumbed (₹64k).',
+  desc: 'Dual 200 RPM spinning mops, 55°C hot wash + 45°C warm-air dry, detachable 1-piece sink-rinse washboard tray on waterproof silicone mat inside open-bottom left 440 mm bay (710 mm clear H). Tier 1 alt: Dreame L50 Ultra CE Plumbed (₹64k).',
   meta: 'Budget: ₹74,999–₹89,990 · 1/2" cold valve + 32mm drain'
 });
-addDomeMirror(10.03, 1.62, 3.15, 0.66, 1.08, 'x', {
-  tag: 'LOBBY · DOME MIRROR', title: 'Saint-Gobain SGG Mirasafe 5mm Copper-Free Arch Mirror + 24V COB Halo',
+addDomeMirror(10.03, 1.57, 3.15, 0.60, 1.25, 'x', {
+  tag: 'LOBBY · DOME MIRROR (20-DEC 2D P. 9)', title: '600 × 1250 mm Saint-Gobain Arch Mirror + 24V COB Halo',
   desc: '3000K dot-free CRI 95+ COB halo in aluminum channel powered by potted Mean Well LPV-60-24 Class-II driver on neutral-cure alkoxy silicone.',
   meta: 'Mirror in Homz ₹20.89L scope + ₹3,600 24V COB Halo'
 });
@@ -1872,58 +1877,72 @@ addBox(furnGroup, 1.05, 0.64, 0.32, 13.55, 1.60, 11.35, MAT.flutedGlass);
 [13.025, 13.55, 14.075].forEach(fx => addBox(furnGroup, 0.03, 0.66, 0.35, fx, 1.60, 11.35, MAT.goldProfile));
 [1.49, 1.71].forEach(sy => addBox(furnGroup, 1.00, 0.022, 0.28, 13.55, sy, 11.36, MAT.internalLinen));
 
-// East Wall (Kitchen-A, Docket p. 10): 2× 300mm Domino Hobs + 150mm Quartz Bridge (750mm total) + Bosch 90cm BLDC Chimney
-addBox(furnGroup, 0.64, 0.76, 1.75, 13.98, 0.46, 10.05, MAT.brownSugar);
-addBox(furnGroup, 0.04, 0.08, 1.75, 13.67, 0.04, 10.05, MAT.goldProfile); // East Gold PVC skirting
-addBox(furnGroup, 0.02, 0.026, 1.75, 13.655, 0.81, 10.05, MAT.goldProfile); // East Gold Gola top rail
-addBox(furnGroup, 0.02, 0.024, 1.75, 13.655, 0.46, 10.05, MAT.goldProfile); // East Gold Gola mid rail
-addBox(furnGroup, 0.66, 0.04, 1.78, 13.98, 0.86, 10.05, MAT.graniteIvory);
-addBox(decorGroup, 0.02, 0.62, 1.75, 14.31, 1.19, 10.05, MAT.kitchenBacksplash);
+// East Wall (Kitchen-1, 20-Dec 2D p. 10 & kitchen-slab.pdf Slab A: exact 2690 mm from South wall -> z: 8.84..10.90 + 0.63 S counter)
+addBox(furnGroup, 0.61, 0.76, 2.06, 14.00, 0.46, 9.87, MAT.brownSugar);
+addBox(furnGroup, 0.04, 0.08, 2.06, 13.71, 0.04, 9.87, MAT.goldProfile); // East Gold PVC skirting
+addBox(furnGroup, 0.02, 0.026, 2.06, 13.69, 0.81, 9.87, MAT.goldProfile); // East Gold Gola top rail
+addBox(furnGroup, 0.02, 0.024, 2.06, 13.69, 0.46, 9.87, MAT.goldProfile); // East Gold Gola mid rail
+addBox(furnGroup, 0.63, 0.04, 2.08, 14.00, 0.86, 9.87, MAT.graniteIvory);
+addBox(decorGroup, 0.02, 0.62, 2.06, 14.31, 1.19, 9.87, MAT.kitchenBacksplash);
 const dominoMeta = {
   tag: 'KITCHEN EAST · LOCKED HOB EXCEPTION (750mm SPAN)', title: 'Häfele Domino Pair: Altius FS 230 (30cm Gas) + Bella/Nero 30 (30cm Induction)',
   desc: 'Two 300×520mm domino hobs separated by a 150mm continuous 20mm quartz structural bridge (750mm total span per 2D p. 10; 75mm overhang per side under 900mm chimney). Dedicated 16A induction line + 50mm BGL PNG ventilation grommets.',
   meta: 'Locked Owner Exception · ₹53,000 Pair · 2× Tandem Drawers Below'
 };
-addBox(furnGroup, 0.52, 0.03, 0.30, 13.96, 0.89, 9.87, MAT.darkMetal, dominoMeta);  // 30cm Gas Domino
-addBox(furnGroup, 0.52, 0.03, 0.30, 13.96, 0.89, 10.23, MAT.darkMetal, dominoMeta); // 30cm Induction Domino
-addBox(furnGroup, 0.425, 0.22, 0.90, 14.088, 1.56, 10.05, MAT.darkMetal, {
+addBox(furnGroup, 0.52, 0.03, 0.30, 13.98, 0.89, 9.84, MAT.darkMetal, dominoMeta);  // 30cm Gas Domino
+addBox(furnGroup, 0.52, 0.03, 0.30, 13.98, 0.89, 10.20, MAT.darkMetal, dominoMeta); // 30cm Induction Domino
+addBox(furnGroup, 0.425, 0.22, 0.90, 14.10, 1.56, 10.02, MAT.darkMetal, {
   tag: 'KITCHEN EAST · 90CM BLDC CHIMNEY (TIER 2 RECOMMENDED)', title: 'Bosch Serie 4 DWB91CJ60I (900×425mm Flat T-Box)',
   desc: '1,600 m³/h IS 374 suction, BLDC SilentPowerDrive, 425mm flat T-box canopy, filterless + heat auto-clean, unified BSH Hyderabad service, vented via 150mm rigid PVC duct + gravity flap (crack utility slider 50mm for MUA).',
   meta: 'Budget: ₹26k–₹30k street (<= ₹26.5k Elitehaus bundle; Faber Coral BLDC 90 fallback) · 650–700mm above hob'
 });
-addBox(furnGroup, 0.36, 0.44, 1.75, 14.12, 1.70, 10.05, MAT.taupeGloss); // East mid overheads
-addBox(furnGroup, 0.36, 0.46, 1.75, 14.12, 2.15, 10.05, MAT.taupeGloss); // East top loft
-addBox(furnGroup, 0.015, 0.014, 1.75, 13.935, 1.92, 10.05, MAT.seamDark); // East loft datum seam
-// Kitchen-to-Utility Doorway (x=14.40, z:8.45..9.30): Dormakaba TS 73 V Overhead Hydraulic Backcheck Closer on dry Kitchen side
-addBox(decorGroup, 0.06, 0.065, 0.24, 14.35, 2.24, 8.64, MAT.steel, {
+addBox(furnGroup, 0.35, 0.44, 2.06, 14.14, 1.70, 9.87, MAT.taupeGloss); // East mid overheads
+addBox(furnGroup, 0.35, 0.46, 2.06, 14.14, 2.15, 9.87, MAT.taupeGloss); // East top loft
+addBox(furnGroup, 0.015, 0.014, 2.06, 13.96, 1.92, 9.87, MAT.seamDark); // East loft datum seam
+// Kitchen-to-Utility Doorway (x=14.40, z:7.62..8.42 per floor-b6.png): Dormakaba TS 73 V Overhead Hydraulic Backcheck Closer on dry Kitchen side
+addBox(decorGroup, 0.06, 0.065, 0.24, 14.35, 2.24, 7.80, MAT.steel, {
   tag: 'KITCHEN-UTILITY DOOR · WIND SLAM ARRESTOR', title: 'Dormakaba TS 73 V Overhead Hydraulic Closer (Thinking Backcheck)',
   desc: 'Mounted on dry interior Kitchen side with aluminum drop plate + M5/M6 SS304 threaded rivnuts + floor rubber dome stop (₹650) to arrest Floor 42 wind-tunnel slams.',
   meta: 'Tier 2 Recommended · ₹7,500–₹9,500 (Tier 1: Häfele DCL 110 ₹4.5k)'
 });
 
-// Utility + Service Balcony (Docket p. 15 + Side-by-Side Bosch Laundry + Over-Sink Cabinet)
-addBox(furnGroup, 0.50, 2.16, 0.48, 15.05, 1.08, 9.65, MAT.taupeGloss, {
-  tag: 'UTILITY · JANITOR 500×2,160mm (24-DEC)', title: 'Utility Janitor Tall Unit (500×450–480×2,160mm, 158 LU)',
-  desc: 'Tall janitor storage cabinet (reduced to 500mm wide on 24-Dec for plumbing clearance) with Gold PVC skirting beside Kitchen door + open West wall above side-by-side Bosch Serie 6 10kg washer & Serie 4 10kg heat-pump dryer + South service sink (open wall above; over-sink cabinet dropped 17-Dec).',
-  meta: 'Utility Width: 1500 mm · White uPVC Enclosure'
+// Utility + Service Balcony (Verified vs floor-b6.png + 20-Dec 2D p. 13 + utility-slab.pdf + 24-Dec 500 mm Janitor)
+// All West-wall units sit FLUSH against x=14.47 (leaving 835 mm clear East walking aisle to x=15.84!)
+addBox(furnGroup, 0.47, 2.16, 0.50, 14.705, 1.08, 8.83, MAT.taupeGloss, {
+  tag: 'UTILITY · JANITOR 500×470×2,160mm (24-DEC)', title: 'Utility Janitor Tall Unit (500×470×2,160mm, 158 LU)',
+  desc: 'Flush on Utility West wall 160 mm South of NE D2 door (reduced to 500 mm wide on 24-Dec for plumbing clearance), 100 mm ABS legs behind Gold PVC skirting, 2× ASGS-15-AT vents, 1600 mm open lower bay + 560 mm top shelf.',
+  meta: '20-Dec 2D p. 13 + 24-Dec Lock · White uPVC Enclosure'
 });
-addBox(furnGroup, 0.56, 0.08, 0.52, 15.05, 0.04, 9.65, MAT.goldProfile); // Utility Tall Cabinet Gold PVC skirting
-addBox(furnGroup, 0.02, 0.26, 0.02, 14.76, 1.02, 9.84, MAT.goldProfile); // Utility vertical gold pull
-// Utility Side-by-Side Bosch Serie 6 Washer (WGA254ZSIN, 600×850×600) + Serie 4 Heat-Pump Dryer (WQG2520XIN, 600×850×600)
+addBox(furnGroup, 0.47, 0.10, 0.50, 14.705, 0.05, 8.83, MAT.goldProfile); // Utility Tall Cabinet 100mm Gold PVC skirting
+addBox(furnGroup, 0.02, 0.26, 0.02, 14.95, 1.02, 8.98, MAT.goldProfile); // Utility vertical gold pull
+// Utility Side-by-Side Bosch Serie 6 Washer (WGA254ZSIN) + Serie 4 Heat-Pump Dryer (WQG2520XIN) FLUSH on West wall under 665mm Quartz Folding Counter!
 const laundryMeta = {
   tag: 'UTILITY · SIDE-BY-SIDE BOSCH LAUNDRY (1200×850mm)', title: 'Bosch WGA254ZSIN (10kg Washer) + WQG2520XIN (10kg Heat-Pump Dryer) Side-by-Side',
-  desc: 'Two side-by-side 600×850×600mm Bosch machines on structural tile with rubber anti-vibration pads, 20-bar SS304 braided inlet hose, inline polyphosphate scale filter on cold inlet, and 2× dedicated 16A radial drops.',
+  desc: 'Two side-by-side 600×850×600mm Bosch machines flush on Utility West wall under 1,320 × 665 mm engineered quartz folding counter (890 mm AFF, 835 mm clear East aisle). Dedicated 16A drops, rubber pads, inline polyphosphate filter.',
   meta: 'Decided · ₹44k Washer + ₹64k Dryer (Side-by-Side)'
 };
-addBox(furnGroup, 0.60, 0.84, 0.60, 15.05, 0.42, 10.22, MAT.offWhite, laundryMeta);
-addBox(furnGroup, 0.60, 0.84, 0.60, 15.05, 0.42, 10.84, MAT.offWhite, laundryMeta);
-[10.22, 10.84].forEach(dz => {
+addBox(furnGroup, 0.60, 0.84, 0.60, 14.77, 0.42, 9.52, MAT.offWhite, laundryMeta);
+addBox(furnGroup, 0.60, 0.84, 0.60, 14.77, 0.42, 10.16, MAT.offWhite, laundryMeta);
+[9.52, 10.16].forEach(dz => {
   const drum = new THREE.Mesh(new THREE.CylinderGeometry(0.19, 0.19, 0.04, 20), MAT.darkMetal);
-  drum.rotation.z = Math.PI / 2; drum.position.set(14.74, 0.44, dz); furnGroup.add(drum);
+  drum.rotation.z = Math.PI / 2; drum.position.set(15.08, 0.44, dz); furnGroup.add(drum);
 });
-addBox(furnGroup, 0.55, 0.05, 0.62, 15.05, 0.84, 11.50, MAT.graniteBlack, {
-  tag: 'UTILITY · SERVICE SINK & PLUMBING', title: 'Utility Black Granite Service Counter & Deep Scrub Sink',
-  desc: 'Heavy-duty utility scrub sink beside side-by-side Bosch laundry; P-SHAFT-74 metered feed tested for Zoloto Art. 1040B forged brass PRV if line pressure >4.5 bar.',
+// Color-Matched Engineered Quartz Laundry Folding Countertop (1,320 × 665 × 20 mm at 890 mm AFF on MS/SS304 frame)
+addBox(furnGroup, 0.665, 0.025, 1.32, 14.802, 0.885, 9.84, MAT.graniteIvory, {
+  tag: 'UTILITY · QUARTZ FOLDING COUNTER (890 mm AFF)', title: '1,320 × 665 × 20 mm Color-Matched Quartz Laundry Counter (Kitchen Slab-2 Offcut)',
+  desc: 'Supported on 25×40 mm MS/SS304 center T-post & rear wall cleat (20–25 mm air gap above 1,400 RPM machines, 60×150 mm rear grommet, R8 edge). Leaves 835 mm clear East aisle.',
+  meta: 'Zero Extra Stone Cost · Open Wall Above (SS304 Fold-Flat Rail)'
+});
+// P-SHAFT-61 South-West Utility Plumbing Shaft Box (500 × 450 mm per floor-b6.png & 2D p. 13!)
+addBox(furnGroup, 0.50, 2.40, 0.45, 14.72, 1.20, 11.305, MAT.wallBase, {
+  tag: 'UTILITY SW · P-SHAFT-61 (FLOOR-B6)', title: 'Plumbing Shaft P-SHAFT-61 (500 × 450 mm + Homz Shaft Door)',
+  desc: 'South-West corner shaft housing 75 mm Kitchen Waste, 50 mm Utility drain, and 20 mm MWS riser with 500 mm flush service door.',
+  meta: 'Verified on floor-b6.png & 20-Dec 2D p. 13'
+});
+// South-East Utility Scrub Sink (910 × 550 mm per floor-b6.png & utility-slab.pdf, flush inside South wall z=11.53!)
+addBox(furnGroup, 0.86, 0.05, 0.55, 15.40, 0.84, 11.255, MAT.graniteBlack, {
+  tag: 'UTILITY SE · SERVICE SCRUB SINK (UTILITY-SLAB.PDF)', title: 'Utility Black Granite Service Counter & Deep Scrub Sink (910 × 550 mm)',
+  desc: 'Heavy-duty utility scrub sink on South-East wall East of P-SHAFT-61 (open wall above; over-sink cabinet dropped 17-Dec); Jaquar Florentine high-arch swivel tap + rigid PVC P-trap.',
   meta: '3–5mm underside capillary drip groove · DZR brass stopcocks'
 });
 // Over-sink wall cabinet dropped 17-Dec-2026 (open-to-sky + shaft door above Utility South scrub sink)
@@ -1981,27 +2000,25 @@ const serigraphMeta = {
 addFloorLamp(3.68, 11.12, 'Orange Tree Ayra Brass Corner Floor Lamp', 'Soft 2700K evening wind-down light for co-sleeping years on Aqara T1 outlet.', 'Budget: ₹12,399');
 addCowayPurifier(3.68, 9.65, 'MASTER SUITE');
 
-// South Wall 4-Door Wardrobe (beside SD2 slider — Docket pp. 17–19)
-addBox(furnGroup, 1.96, 2.45, 0.60, 1.12, 1.225, 11.24, MAT.beigeWool, {
-  tag: 'MASTER SUITE · SOUTH WARDROBE (DOCKET P. 18)', title: 'Homz 4-Door Wardrobe (3163 SI Beige Wool) + Claro Satin Brass',
-  desc: 'South wall beside South Balcony Slider SD2 (manual Forest KS track locked + paid East 6A C.P. blank-plated; 100% reversible for Aqara CD-M01D). 4 mid swing doors (4× 256mm CC Spruce & Pop Claro Brushed Satin Brass PVD pulls, ₹2,275 ea), 2 bottom external drawers (Gold G-profile), 4 Tip-On lofts.',
-  meta: 'Docket pp. 17–19 · Century Club Prime BWP + Blum BLUMOTION'
+// South Wall 4-Door Wardrobe (exact 1,880 mm flush West wall x=0.07..1.95, 20-Dec 2D pp. 14–15)
+addBox(furnGroup, 1.88, 2.45, 0.60, 1.01, 1.225, 11.23, MAT.beigeWool, {
+  tag: 'MASTER SUITE · SOUTH WARDROBE (20-DEC 2D PP. 14–15)', title: 'Homz 4-Door Wardrobe (1,880 mm · 3163 SI Beige Wool) + 220 mm Side Bay + Claro Satin Brass',
+  desc: 'Exact 1,880 mm run flush on West wall beside SD2 slider (leaves clean 200 mm curtain gap; manual Forest KS track locked + paid East 6A C.P. blank-plated). 4 mid swing doors (4× 256mm CC Spruce & Pop Claro Brushed Satin Brass PVD pulls), 220 mm East side shutter, 2 bottom tandems (BG G-profile), 4 Tip-On lofts.',
+  meta: '20-Dec 2D pp. 14–15 · Century Club Prime BWP + Blum BLUMOTION'
 });
-addBox(furnGroup, 1.96, 0.03, 0.03, 1.12, 0.46, 10.93, MAT.goldProfile); // Gold G-profile bottom drawer rail
-addBox(furnGroup, 1.96, 0.012, 0.012, 1.12, 1.90, 10.935, MAT.seamDark); // Loft horizontal datum seam
-[0.63, 1.12, 1.61].forEach(sx => addBox(furnGroup, 0.012, 2.45, 0.012, sx, 1.225, 10.935, MAT.seamDark));
-[0.57, 0.69, 1.55, 1.67].forEach(px => addBox(furnGroup, 0.016, 0.28, 0.025, px, 1.08, 10.925, MAT.brass)); // 4× 256mm CC Claro Satin Brass mid pulls
-// MBR bottom drawers use included Homz Brushed Gold G-profile rail (line above); no 128mm Claro pulls
+addBox(furnGroup, 1.61, 0.03, 0.03, 0.875, 0.41, 10.92, MAT.goldProfile); // Gold G-profile bottom drawer rail
+addBox(furnGroup, 1.88, 0.012, 0.012, 1.01, 1.90, 10.925, MAT.seamDark); // Loft horizontal datum seam
+[0.52, 0.92, 1.325, 1.73].forEach(sx => addBox(furnGroup, 0.012, 2.45, 0.012, sx, 1.225, 10.925, MAT.seamDark));
+[0.46, 0.58, 1.265, 1.385].forEach(px => addBox(furnGroup, 0.016, 0.28, 0.025, px, 1.08, 10.915, MAT.brass)); // 4× 256mm CC Claro Satin Brass mid pulls
 
-// MOVED PER OWNER: NE DRESSING NOOK BEHIND DOOR (x: 4.08..5.78, z: 7.52..8.95)
-// Dresser console (3 drawers) + Backlit Dome Mirror + Brushed-Gold Brown-Tinted Glass Cabinet on East wall of NE Nook!
-addBox(furnGroup, 0.44, 0.56, 1.28, 5.48, 0.28, 8.24, MAT.beigeWool, {
-  tag: 'MASTER SUITE · NE DRESSING NOOK (BEHIND DOOR)', title: 'Homz NE Nook 3-Drawer Dresser + Backlit Dome Mirror + Glass Cabinet',
-  desc: 'Positioned inside the NE Dressing Nook behind the MBR entrance door (facing West): 3163 SI Beige Wool 3-drawer vanity console (3× Spruce & Pop Claro 28mm Ø Brushed Satin Brass PVD knobs, ₹675 ea) + full-height backlit dome mirror + brushed-gold brown-tinted glass display cabinet.',
-  meta: '24V CRI 95+ Mirror Halo · 3× Claro Satin Brass Knobs (₹2,025)'
+// NE DRESSING NOOK BEHIND DOOR (x: 4.08..5.78, z: 7.52..8.95) — Exact 20-Dec 2D p. 16 (1,330 mm W: 2 Base Drawers w/ BG G-Profile + 500 mm Fluted Glass + 600×1772 Arch Mirror)
+addBox(furnGroup, 0.45, 0.43, 1.30, 5.485, 0.215, 8.24, MAT.beigeWool, {
+  tag: 'MASTER SUITE · NE DRESSING NOOK (20-DEC 2D P. 16)', title: 'Homz NE Nook 2-Drawer Dresser (1,330 mm) + Backlit Arch Mirror + Fluted-Glass Cabinet',
+  desc: 'Positioned inside the NE Dressing Nook behind the MBR entrance door (facing West): 3163 SI Beige Wool 2-drawer vanity base (615+615 mm, Brushed Gold G-profile) + 500 mm brushed-gold brown-tinted fluted-glass tall cabinet (1422 H + 350 H open shelf) + 600×1772 mm backlit arch mirror.',
+  meta: '20-Dec 2D p. 16 · 24V CRI 95+ Mirror Halo · BG G-Profile'
 });
-[8.02, 8.46].forEach(sz => addBox(furnGroup, 0.012, 0.54, 0.012, 5.255, 0.28, sz, MAT.seamDark)); // 3-drawer vertical seams
-[7.82, 8.24, 8.66].forEach(kz => addBox(furnGroup, 0.025, 0.028, 0.028, 5.245, 0.36, kz, MAT.brass)); // 3× 28mm Ø Claro brass knobs
+addBox(furnGroup, 0.014, 0.41, 0.012, 5.255, 0.215, 8.24, MAT.seamDark); // 2-drawer center vertical seam
+addBox(furnGroup, 0.025, 0.026, 1.30, 5.25, 0.41, 8.24, MAT.goldProfile); // Brushed Gold G-profile handle rail
 // MBR Door Floor Pillar Stopper + Acoustic Drop Seal (at x=4.18, z=8.42 behind door swing; zero 90° backing wall)
 const mbrStop = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.075, 16), MAT.steel);
 mbrStop.position.set(4.18, 0.0375, 8.42);
@@ -2072,57 +2089,61 @@ addBox(decorGroup, 0.36, 0.20, 0.36, 9.68, 0.58, 9.55, MAT.darkMetal, {
 });
 addCowayPurifier(7.35, 7.82, 'BR-01 STUDY');
 
-// South Wall 4-Door Wardrobe (West) + Open 424 1D Bookshelf with Books (East beside W2)
-addBox(furnGroup, 1.56, 2.45, 0.58, 6.68, 1.225, 11.24, MAT.beigeWool, {
-  tag: 'BR-01 · SOUTH WARDROBE & LIBRARY (20-DEC 2D PP. 19–20)', title: 'Homz South Wardrobe (3163 SI, 2,585 mm) + East Open Cinnamon Hickory Bookshelf',
-  desc: '3163 SI Beige Wool 4-door wardrobe extends West to SW toilet wall (4× 256mm CC ₹2,275 ea Spruce & Pop Claro Antique Smoked Bronze pulls + Homz BG G-profile base tandems + 4× Tip-On lofts); open 530 mm 424 1D Cinnamon Hickory bookshelf sits flush beside South Window W2 (2,585 + 1,400 pelmet = 3,985 mm, 0 mm overlap).',
-  meta: 'Docket pp. 25–27 · Claro Antique Smoked Bronze + Häfele Planet -42dB Door Seal'
+// South Wall 4-Door Wardrobe (exact 2,055 mm West) + Open 530 mm 424 1D Bookshelf (East) = 2,585 mm total (x: 5.85..8.435, flush w/ 1,400 mm W2 pelmet, 0 mm overlap!)
+addBox(furnGroup, 2.055, 2.45, 0.60, 6.878, 1.225, 11.23, MAT.beigeWool, {
+  tag: 'BR-01 · SOUTH WARDROBE & LIBRARY (20-DEC 2D PP. 19–20)', title: 'Homz South Wardrobe (3163 SI, 2,585 mm) + East 530 mm Open Cinnamon Hickory Bookshelf',
+  desc: 'Exact 2,585 mm run flush against West toilet wall (690 mm SWD stub clears BR-01 Bath D2): 4× 500 mm 3163 SI doors (4× 256mm CC Spruce & Pop Claro Antique Smoked Bronze pulls) + 2 base tandems (Brushed Gold G-profile) + 530 mm open 424 1D bookshelf flush beside South Window W2 (2,585 + 1,400 pelmet = 3,985 mm, 0 mm overlap).',
+  meta: '20-Dec 2D pp. 19–20, 27 · Claro Smoked Bronze + BG G-Profile'
 });
-addBox(furnGroup, 1.56, 0.012, 0.012, 6.68, 1.90, 10.945, MAT.seamDark); // Loft seam
-addBox(furnGroup, 1.56, 0.012, 0.012, 6.68, 0.46, 10.945, MAT.seamDark); // Bottom external drawer seam
-[6.29, 6.68, 7.07].forEach(sx => addBox(furnGroup, 0.012, 2.45, 0.012, sx, 1.225, 10.945, MAT.seamDark));
-[6.23, 6.35, 7.01, 7.13].forEach(px => addBox(furnGroup, 0.016, 0.28, 0.025, px, 1.08, 10.935, MAT.bronze)); // Claro Smoked Bronze mid pulls
-[6.29, 7.07].forEach(px => addBox(furnGroup, 0.165, 0.016, 0.025, px, 0.24, 10.935, MAT.bronze)); // 2× 128mm CC Claro Smoked Bronze bottom drawer pulls
-// Open Bookshelf Carcass + Shelves + Books
-addBox(furnGroup, 0.04, 2.45, 0.58, 7.47, 1.225, 11.24, MAT.cinnHickory);
-addBox(furnGroup, 0.04, 2.45, 0.58, 7.88, 1.225, 11.24, MAT.cinnHickory);
-addBox(furnGroup, 0.42, 2.45, 0.04, 7.67, 1.225, 11.51, MAT.cinnHickory);
-[0.42, 0.88, 1.34, 1.80, 2.24].forEach((sy, idx) => {
-  addBox(furnGroup, 0.42, 0.04, 0.56, 7.67, sy, 11.24, MAT.cinnHickory);
-  if (idx < 4) addBooksRow(7.67, sy, 11.24, 0.34, false);
+addBox(furnGroup, 2.055, 0.012, 0.012, 6.878, 1.90, 10.925, MAT.seamDark); // Loft seam
+addBox(furnGroup, 2.055, 0.026, 0.026, 6.878, 0.385, 10.92, MAT.goldProfile); // Brushed Gold G-profile base tandem rail (2D p. 19)
+[6.40, 6.90, 7.40].forEach(sx => addBox(furnGroup, 0.012, 2.45, 0.012, sx, 1.225, 10.925, MAT.seamDark));
+[6.34, 6.46, 7.34, 7.46].forEach(px => addBox(furnGroup, 0.016, 0.28, 0.025, px, 1.08, 10.915, MAT.bronze)); // 4× Claro Smoked Bronze mid pulls
+// Open 530 mm Bookshelf Carcass + Shelves + Books (x: 7.905..8.435)
+addBox(furnGroup, 0.036, 2.45, 0.60, 7.923, 1.225, 11.23, MAT.cinnHickory);
+addBox(furnGroup, 0.036, 2.45, 0.60, 8.417, 1.225, 11.23, MAT.cinnHickory);
+addBox(furnGroup, 0.53, 2.45, 0.036, 8.17, 1.225, 11.51, MAT.cinnHickory);
+addBox(furnGroup, 0.53, 0.55, 0.60, 8.17, 2.175, 11.23, MAT.beigeWool); // Top PTO loft above open bookshelf (2D p. 19)
+[0.38, 0.78, 1.18, 1.58, 1.89].forEach((sy, idx) => {
+  addBox(furnGroup, 0.49, 0.036, 0.56, 8.17, sy, 11.23, MAT.cinnHickory);
+  if (idx < 4) addBooksRow(8.17, sy, 11.23, 0.42, false);
 });
 
-// Reading Nook beside Open Bookshelf & South Window W2 (clear of desk & Amia chair)
+// Reading Nook beside Open Bookshelf & South Window W2 (clear of 2,585 mm wardrobe & desk)
 const poangMeta = {
   tag: 'BR-01 · READING NOOK', title: 'IKEA POÄNG Armchair & Footstool (Birch / Kelinge Beige)',
   desc: 'Birch veneer high-back reading chair + detached footstool angled beside open bookshelf & South window W2, keeping 120cm West bath corridor and 110cm desk clearance.',
   meta: 'Budget: ₹14,480–₹18,880 · Tier 1 Recommended'
 };
-addBox(furnGroup, 0.68, 0.42, 0.72, 7.15, 0.24, 10.05, MAT.fabricOat, poangMeta);
-addBox(furnGroup, 0.52, 0.34, 0.44, 7.52, 0.17, 10.48, MAT.fabricOat, poangMeta);
-addFloorLamp(8.08, 10.92, 'Orange Tree Ayra Reading Floor Lamp', '2700K CRI 90+ warm reading lamp beside open bookshelf and South window W2.', 'Budget: ₹12,399');
+addBox(furnGroup, 0.68, 0.42, 0.72, 7.12, 0.24, 9.95, MAT.fabricOat, poangMeta);
+addBox(furnGroup, 0.52, 0.34, 0.44, 7.50, 0.17, 10.38, MAT.fabricOat, poangMeta);
+addFloorLamp(7.72, 10.12, 'Orange Tree Ayra Reading Floor Lamp', '2700K CRI 90+ warm reading lamp beside open bookshelf and POÄNG reading nook.', 'Budget: ₹12,399');
 
 // ---------- G. BR-02 KABIR'S ROOM (x: 5.78..9.92, z: 0..3.78) ----------
-// East Wall Wardrobe: North Open 424 1D Book Niche (with real shelves + books!) + 3163 SI + 3267 SI Indigo Drawers
-addBox(furnGroup, 0.58, 2.45, 0.04, 9.54, 1.225, 0.14, MAT.cinnHickory, {
-  tag: 'BR-02 KABIR · EAST WARDROBE (20-DEC 2D PP. 17–18)', title: 'Locked KBR Wardrobe (2,450 mm: 3163 SI + 490 mm 424 1D Niche + 3267 SI Indigo Drawers)',
-  desc: 'North bay: 490 mm open 424 1D Cinnamon Hickory book niche. Center 880 mm bay: 10 fixed cubbies (zero internal drawers). Main shutters: 4× 3163 SI Beige Wool doors + Mantara W-0024 50mm Ø solid beech elephant knobs (₹649 ea, single M4 bolt). Base: 2× 880 mm external 3267 SI Vintage Indigo tandem drawers (2× Mantara knobs) + 4× Tip-On lofts.',
-  meta: 'Wall Paint: Morning Glory (0765) #F0EFE8 · Blum Soft-Close'
+// Exact 2,450 mm East Wall Wardrobe FLUSH TO NORTH WALL (z: 0.07..2.52 per 20-Dec 2D pp. 17–18 & 28, leaving 1,190 mm clear at SE for D1 door!)
+// Layout N->S: 490 mm Open 424 1D Book Niche (z:0.07..0.56) + 1,760 mm 4×440 3163 SI Doors & 2× Single-Row 300H 3267 SI Indigo Tandems (z:0.56..2.32) + 200 mm Side Storage (z:2.32..2.52)
+addBox(furnGroup, 0.58, 2.45, 0.04, 9.54, 1.225, 0.09, MAT.cinnHickory, {
+  tag: 'BR-02 KABIR · EAST WARDROBE (20-DEC 2D PP. 17–18)', title: 'Locked KBR Wardrobe (Exact 2,450 mm N-Flush: 490 mm Niche + 1,760 mm Doors/Indigo Tandems + 200 mm Side Bay)',
+  desc: 'Exact 2,450 mm run flush against North wall (leaving 1,190 mm clear at SE for D1 door): 490 mm North open 424 1D Cinnamon Hickory book niche + 880 mm center 10-cubby bay + 880 mm double H.R. bay (4× 3163 SI doors w/ Mantara W-0024 beech elephant knobs + 2× wide single-row 300H 3267 SI Vintage Indigo base tandems) + 200 mm South side storage + 5 Tip-On lofts.',
+  meta: '20-Dec 2D pp. 17–18, 28 · Wall Paint: Morning Glory (0765)'
 });
-addBox(furnGroup, 0.58, 2.45, 0.04, 9.54, 1.225, 0.88, MAT.cinnHickory);
-addBox(furnGroup, 0.04, 2.45, 0.76, 9.81, 1.225, 0.51, MAT.cinnHickory);
-[0.42, 0.88, 1.34, 1.80, 2.24].forEach((sy, idx) => {
-  addBox(furnGroup, 0.56, 0.04, 0.72, 9.54, sy, 0.51, MAT.cinnHickory);
-  if (idx < 4) addBooksRow(9.52, sy, 0.51, 0.60, true);
+addBox(furnGroup, 0.58, 2.45, 0.04, 9.54, 1.225, 0.54, MAT.cinnHickory);
+addBox(furnGroup, 0.04, 2.45, 0.49, 9.81, 1.225, 0.315, MAT.cinnHickory);
+addBox(furnGroup, 0.58, 0.55, 0.49, 9.54, 2.175, 0.315, MAT.beigeWool); // Top PTO loft over niche
+[0.36, 0.74, 1.12, 1.50, 1.88].forEach((sy, idx) => {
+  addBox(furnGroup, 0.56, 0.036, 0.44, 9.54, sy, 0.315, MAT.cinnHickory);
+  if (idx < 4) addBooksRow(9.52, sy, 0.315, 0.36, true);
 });
-addBox(furnGroup, 0.58, 0.52, 2.45, 9.54, 0.26, 2.12, MAT.vintageIndigo);
-addBox(furnGroup, 0.012, 0.012, 2.45, 9.245, 0.26, 2.12, MAT.seamDark); // Horizontal seam between top & bottom rows of 2×2 Vintage Indigo tandem drawers
-addBox(furnGroup, 0.58, 1.93, 2.45, 9.54, 1.485, 2.12, MAT.beigeWool);
-addBox(furnGroup, 0.012, 0.012, 2.45, 9.245, 1.90, 2.12, MAT.seamDark); // Loft horizontal seam
-addBox(furnGroup, 0.012, 2.45, 0.012, 9.245, 1.225, 2.12, MAT.seamDark); // Center vertical seam (full height)
-[1.51, 2.73].forEach(sz => addBox(furnGroup, 0.012, 1.93, 0.012, 9.245, 1.485, sz, MAT.seamDark)); // Outer shutter seams stop at y=0.52 above wide indigo drawers!
-[1.42, 1.60, 2.64, 2.82].forEach(kz => addBox(furnGroup, 0.028, 0.055, 0.055, 9.235, 1.06, kz, MAT.oakLight)); // Mantara W-0024 beech elephant knobs on 3163 SI doors
-[1.51, 2.73].forEach(kz => [0.14, 0.39].forEach(ky => addBox(furnGroup, 0.028, 0.050, 0.050, 9.235, ky, kz, MAT.oakLight))); // 4× Mantara W-0024 beech elephant knobs centered on 2×2 indigo drawers
+// 1,760 mm Main Wardrobe (z: 0.56..2.32, center 1.44): 110 mm skirting + single-row 300 mm H Vintage Indigo tandems (y: 0.11..0.41) + 3163 SI doors/lofts above!
+addBox(furnGroup, 0.58, 0.11, 1.76, 9.54, 0.055, 1.44, MAT.beigeWool); // 110mm skirting
+addBox(furnGroup, 0.58, 0.30, 1.76, 9.54, 0.26, 1.44, MAT.vintageIndigo); // 2× wide single-row 300H Vintage Indigo tandems (2D p. 17-18)
+addBox(furnGroup, 0.58, 2.04, 1.76, 9.54, 1.43, 1.44, MAT.beigeWool); // 4× 440mm 3163 SI doors + 4 PTO lofts
+addBox(furnGroup, 0.58, 2.45, 0.20, 9.54, 1.225, 2.42, MAT.beigeWool); // 200 mm South-facing side storage unit (2D p. 17)
+addBox(furnGroup, 0.012, 0.012, 1.96, 9.245, 1.90, 1.54, MAT.seamDark); // Loft horizontal seam
+addBox(furnGroup, 0.012, 2.45, 0.012, 9.245, 1.225, 1.44, MAT.seamDark); // Center vertical seam (full height between 880+880 bays)
+[1.00, 1.88].forEach(sz => addBox(furnGroup, 0.012, 2.04, 0.012, 9.245, 1.43, sz, MAT.seamDark)); // Outer shutter seams stop above 880mm indigo drawers
+[0.93, 1.07, 1.81, 1.95].forEach(kz => addBox(furnGroup, 0.028, 0.055, 0.055, 9.235, 1.06, kz, MAT.oakLight)); // 4× Mantara W-0024 beech elephant knobs on doors
+[1.00, 1.88].forEach(kz => addBox(furnGroup, 0.028, 0.050, 0.050, 9.235, 0.26, kz, MAT.oakLight)); // 2× Mantara W-0024 knobs on 2× single-row indigo tandems
 
 // North Study Desk (Exact 1200×700mm, age-6 step height 550mm) + Removable Wood Easel + Slotted Growth Chair + Orange Tree Semer Lamp
 addBox(furnGroup, 1.20, 0.04, 0.70, 8.20, 0.53, 0.46, MAT.oakLight, {
@@ -2250,24 +2271,38 @@ addBox(furnGroup, 1.83, 0.015, 2.74, 13.32, 0.01, 1.90, MAT.dhurrie, {
 });
 addCowayPurifier(15.32, 0.36, 'BR-03 GURUDWARA');
 
-// West Wall 5-Bay GBR Wardrobe (Docket pp. 29–31)
-addBox(furnGroup, 0.56, 2.45, 0.92, 11.98, 1.225, 0.52, MAT.beigeWool, {
-  tag: 'BR-03 · 5-BAY WEST WARDROBE (DOCKET P. 29)', title: 'GBR-2 5-Bay Wardrobe (3163 SI + Center Gold Tinted-Glass Bay)',
-  desc: 'Full 2.35m West run: 2 Beige Wool doors + center 5mm toughened brown-tinted glass display bay (silicone perimeter gasket + integrated 20mm warm gold profile edge pull + 5133 SD linen shelves for Rumala Sahib) + 2 Beige Wool doors + 5 Tip-On lofts. Fitted with Häfele Planet -42dB door drop seal.',
-  meta: 'Docket pp. 29–31 · 4× 256mm CC Claro Warm Gold PVD Pulls (₹2,275 ea)'
+// West Wall 5-Bay GBR Wardrobe (Exact 2,400 mm FLUSH TO NORTH WALL z: 0.07..2.47 per 20-Dec 2D pp. 21–22, 29; leaves 1,240 mm clear SW for D1!)
+// 50 mm North filler + 2×470 mm North doors (z:0.12..1.06) + 470 mm Center Gold Tinted-Glass bay (z:1.06..1.53) + 2×470 mm South doors (z:1.53..2.47)
+addBox(furnGroup, 0.60, 2.45, 0.99, 11.99, 1.225, 0.565, MAT.beigeWool, {
+  tag: 'BR-03 · 5-BAY WEST WARDROBE (20-DEC 2D PP. 21–22)', title: 'GBR-2 5-Bay Wardrobe (Exact 2,400 mm N-Flush · 3163 SI + Center Gold Tinted-Glass Bay)',
+  desc: 'Exact 2,400 mm run flush against North wall on solid West wall (zero bath door cutout; leaves 1,240 mm clear SW for D1): 50 mm N filler + 2×470 mm Beige Wool doors + 470 mm center 5mm toughened brown-tinted glass display bay (4 shelves, silicone gasket, integrated warm gold edge pull) + 2×470 mm Beige Wool doors + 5 Tip-On lofts (houses sole ELG-75-24A driver).',
+  meta: '20-Dec 2D pp. 21–22, 29 · 4× 256mm CC Claro Warm Gold PVD Pulls'
 });
-addBox(furnGroup, 0.56, 0.55, 0.48, 11.98, 2.175, 1.22, MAT.beigeWool);
-addBox(furnGroup, 0.56, 1.90, 0.48, 11.98, 0.95, 1.22, MAT.tintedGlass);
-[0.98, 1.46].forEach(gz => addBox(furnGroup, 0.04, 1.90, 0.03, 12.265, 0.95, gz, MAT.goldProfile));
-[0.02, 1.89].forEach(gy => addBox(furnGroup, 0.04, 0.03, 0.50, 12.265, gy, 1.22, MAT.goldProfile)); // 4-sided brushed gold glass frame
-[0.42, 0.80, 1.18, 1.56].forEach(sy => addBox(furnGroup, 0.48, 0.025, 0.44, 11.96, sy, 1.22, MAT.internalLinen)); // Internal 5133 SD shelves
-addBox(furnGroup, 0.56, 2.45, 0.92, 11.98, 1.225, 1.92, MAT.beigeWool);
-addBox(furnGroup, 0.012, 0.012, 2.32, 12.265, 1.90, 1.22, MAT.seamDark); // Continuous 5-bay loft seam
-[0.52, 1.92].forEach(sz => addBox(furnGroup, 0.012, 2.45, 0.012, 12.265, 1.225, sz, MAT.seamDark));
-[0.46, 0.58, 1.86, 1.98].forEach(pz => addBox(furnGroup, 0.025, 0.28, 0.016, 12.275, 1.08, pz, MAT.brass)); // 4× Claro Warm Gold pulls
+addBox(furnGroup, 0.60, 0.55, 0.47, 11.99, 2.175, 1.295, MAT.beigeWool);
+addBox(furnGroup, 0.60, 1.90, 0.47, 11.99, 0.95, 1.295, MAT.tintedGlass);
+[1.06, 1.53].forEach(gz => addBox(furnGroup, 0.04, 1.90, 0.03, 12.295, 0.95, gz, MAT.goldProfile));
+[0.02, 1.89].forEach(gy => addBox(furnGroup, 0.04, 0.03, 0.49, 12.295, gy, 1.295, MAT.goldProfile)); // 4-sided brushed gold glass frame
+[0.42, 0.80, 1.18, 1.56].forEach(sy => addBox(furnGroup, 0.50, 0.025, 0.43, 11.98, sy, 1.295, MAT.internalLinen)); // Internal 5133 SD shelves
+addBox(furnGroup, 0.60, 2.45, 0.94, 11.99, 1.225, 2.00, MAT.beigeWool);
+addBox(furnGroup, 0.012, 0.012, 2.40, 12.295, 1.90, 1.27, MAT.seamDark); // Continuous 5-bay loft seam
+[0.59, 2.00].forEach(sz => addBox(furnGroup, 0.012, 2.45, 0.012, 12.295, 1.225, sz, MAT.seamDark));
+[0.53, 0.65, 1.94, 2.06].forEach(pz => addBox(furnGroup, 0.025, 0.28, 0.016, 12.305, 1.08, pz, MAT.brass)); // 4× Claro Warm Gold pulls
+
+// 4× Bedroom Wall-Mounted Daikin VRV Indoor Units (Exact hvac-b6.png walls & 1.32 TR models, 2.12m AFF!)
+[
+  [3.90, 2.12, 10.95, 0.22, 0.29, 0.88, 'MASTER BEDROOM (SE EAST WALL)', 'FXAQ40ARVE6 (1.32 TR)', 'Mounted at SE corner of MBR East wall (~150–300 mm off South wall per hvac-b6); tape gap before framing SD2 pelmet.'],
+  [5.96, 2.12, 9.15,  0.22, 0.29, 0.88, 'BR-01 STUDY (WEST WALL)', 'FSAQ40ARVE6 (1.32 TR)', 'Mounted on BR-01 West wall blowing East over desk/study zone (hvac-b6 verified).'],
+  [5.96, 2.12, 2.35,  0.22, 0.29, 0.88, 'BR-02 KABIR (SW WEST WALL)', 'FSAQ40ARVE6 (1.32 TR)', 'Mounted on BR-02 West wall south of toilet partition blowing East (hvac-b6 verified).'],
+  [14.25, 2.12, 3.60, 0.88, 0.29, 0.22, 'BR-03 GURUDWARA (SE SOUTH WALL)', 'FSAQ40ARVE6 (1.32 TR)', 'Mounted on BR-03 South wall blowing North (sole cooling; zero ceiling fan so 4×4 ft Chandoya never billows).'],
+].forEach(([ax, ay, az, aw, ah, ad, rm, mdl, desc]) => {
+  addBox(decorGroup, aw, ah, ad, ax, ay, az, MAT.offWhite, {
+    tag: `DAIKIN VRV WALL IDU · ${rm}`, title: `Daikin Wall-Mounted IDU ${mdl}`, desc,
+    meta: 'Verified on hvac-b6.png · 10 HP VRV System'
+  });
+});
 
 // ---------- I. BATHROOMS (4 WASHROOMS — FULL BIFL HARDWARE, LHS GEYSERS & ALUFURN VANITIES) ----------
-function addBathSet(cx, cz, isMaster, bathName, winPos) {
+function addBathSet(cx, cz, isMaster, bathName, winPos, isBR03 = false) {
   // 1. Porcelain WC + Kohler Cuff ABS Health Faucet Set (98100IN-0, ₹999–₹1,350) + Chilly/Nirali SS304 Weighted Cockroach Trap (₹549)
   addBox(furnGroup, 0.42, 0.42, 0.62, cx, 0.21, cz, MAT.offWhite, {
     tag: `${bathName} · WC & HEALTH FAUCET`, title: 'Wall-Hung WC + Kohler Cuff Health Faucet (98100IN-0) + SS304 Drain Trap',
@@ -2275,14 +2310,19 @@ function addBathSet(cx, cz, isMaster, bathName, winPos) {
     meta: 'Tier 1 Recommended · Zero zinc-alloy valves'
   });
   // 2. Wall-Hung Alufurn 600/750mm Powder-Coated Aluminium Vanity Base Unit (mounted ≥250mm off floor, zero wood/plywood!)
-  const vx = cx + (isMaster ? 0.95 : 0), vz = cz + (isMaster ? 0 : 0.85);
+  const isBR01Bath = bathName === 'BR-01 BATH';
+  const isBR02Bath = bathName === 'BR-02 BATH';
+  const vx = isMaster ? cx + 0.95 : (isBR01Bath || isBR02Bath ? 4.38 : cx);
+  const vz = isMaster ? cz : (isBR01Bath ? 10.30 : (isBR02Bath ? 1.32 : cz + 0.72));
+  const vW = isMaster ? 0.72 : 0.44;
+  const vD = isMaster ? 0.44 : 0.58;
   const vanityMeta = {
     tag: `${bathName} · 100% WATERPROOF VANITY`, title: 'Alufurn 600/750mm Powder-Coated Aluminium Wall-Hung Vanity Base',
     desc: '100% waterproof powder-coated aluminium frame & ACP liner (zero wood/BWP plywood rot) wall-hung ≥250mm above floor under builder granite counter with top U-notch for 32mm bottle trap.',
     meta: 'Budget: ₹9,500–₹13,500 ea · Tier 1 Recommended'
   };
-  addBox(furnGroup, isMaster ? 0.72 : 0.58, 0.48, 0.44, vx, 0.54, vz, MAT.offWhite, vanityMeta); // Wall-hung y=0.30..0.78m (≥250mm floor clearance!)
-  addBox(furnGroup, isMaster ? 0.75 : 0.60, 0.035, 0.46, vx, 0.80, vz, MAT.graniteBlack, vanityMeta); // Builder granite counter
+  addBox(furnGroup, vW, 0.48, vD, vx, 0.54, vz, MAT.offWhite, vanityMeta); // Wall-hung y=0.30..0.78m (≥250mm floor clearance!)
+  addBox(furnGroup, vW + 0.03, 0.035, vD + 0.02, vx, 0.80, vz, MAT.graniteBlack, vanityMeta); // Builder granite counter
   // 3. Locked Horizontal LHS False-Ceiling Geyser (1× 15L Master HAS-X1-015 + 3× 10L Secondary HAS-X1-010)
   const geyserMeta = isMaster ? {
     tag: `${bathName} · FALSE CEILING GEYSER (15L HORIZONTAL LHS)`,
@@ -2307,9 +2347,16 @@ function addBathSet(cx, cz, isMaster, bathName, winPos) {
     desc: 'Screw-mounted wall-flanged 25mm OD SS304 rod + IKEA JÄMTSTARR/STRANDLUMMER hydrophobic polyester drape + 25mm epoxy-bonded floor water threshold bar (₹3,200/bath; glass partition struck) + Plantex electropolished SS304 no-drill corner caddy (₹799).',
     meta: 'Budget: ₹3,200 + ₹799 Caddy · Tier 1 Recommended'
   };
-  const rodX = isMaster ? 0.72 : cx, rodZ = isMaster ? 6.50 : cz + 1.42;
-  addBox(decorGroup, isMaster ? 1.38 : 1.56, 0.025, 0.025, rodX, 2.05, rodZ, MAT.steel, rodMeta);
-  addBox(decorGroup, isMaster ? 1.38 : 1.56, 0.025, 0.035, rodX, 0.015, rodZ, MAT.graniteIvory, rodMeta); // 25mm bonded floor threshold water bar
+  if (isMaster) {
+    // Master Bath West shower zone runs North-South at x=0.95 (z: 5.55..7.45 per floor-b6.png!)
+    addBox(decorGroup, 0.025, 0.025, 1.88, 0.95, 2.05, 6.50, MAT.steel, rodMeta);
+    addBox(decorGroup, 0.035, 0.025, 1.88, 0.95, 0.015, 6.50, MAT.graniteIvory, rodMeta);
+  } else {
+    const rodZ = isBR03 ? 0.88 : (bathName === 'BR-01 BATH' ? 9.85 : cz + 1.35);
+    const rodX = isBR03 ? 10.77 : cx;
+    addBox(decorGroup, 1.54, 0.025, 0.025, rodX, 2.05, rodZ, MAT.steel, rodMeta);
+    addBox(decorGroup, 1.54, 0.025, 0.035, rodX, 0.015, rodZ, MAT.graniteIvory, rodMeta);
+  }
   // 5. Cata B-15 Plus / X-Mart 15 (150mm) Exhaust Fan + Phifer Black-Oxidized SS304 Window Mesh
   if (winPos) {
     addBox(decorGroup, 0.18, 0.18, 0.06, winPos[0], 2.02, winPos[1], MAT.offWhite, {
@@ -2320,10 +2367,10 @@ function addBathSet(cx, cz, isMaster, bathName, winPos) {
     });
   }
 }
-addBathSet(1.15, 6.05, true,  'MASTER BATH', [0.09, 6.50]);
-addBathSet(4.92, 0.65, false, 'BR-02 BATH',  [4.90, 0.09]);
-addBathSet(10.75, 0.65, false,'BR-03 BATH',  [10.80, 0.09]);
-addBathSet(4.92, 9.75, false, 'BR-01 BATH',  [4.90, 11.51]);
+addBathSet(1.30, 5.88, true,  'MASTER BATH', [0.09, 6.50]);
+addBathSet(4.92, 0.55, false, 'BR-02 BATH',  [4.90, 0.09]);
+addBathSet(10.30, 1.32, false,'BR-03 BATH',  [10.80, 0.09], true); // West-wall WC/Vanity + North shower clearing SE Lobby D2!
+addBathSet(4.92, 11.10, false,'BR-01 BATH',  [4.90, 11.51]);
 
 // ============================================================================
 // 8. CIRCULATION OVERLAY, LIGHTING, WALK-MODE CEILING & FLOOR 42 SKY DOME
@@ -2332,8 +2379,8 @@ function addPath(points) {
   const pts = points.map(([x, z]) => new THREE.Vector3(x, 0.06, z));
   pathGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(pts), new THREE.LineBasicMaterial({ color: 0x38BDF8 })));
 }
-addPath([[0.3, 0.9], [1.4, 1.8], [2.2, 4.6], [5.2, 5.6], [10.4, 5.6], [14.1, 5.6]]);
-addPath([[10.8, 5.6], [11.7, 9.2], [14.1, 8.9]]);
+addPath([[0.3, 0.7], [1.4, 1.8], [2.2, 4.6], [5.2, 5.6], [10.4, 5.6], [14.1, 5.6]]);
+addPath([[10.8, 5.6], [11.7, 8.8], [14.1, 8.02], [15.25, 8.02], [15.25, 9.8]]);
 addPath([[4.6, 5.6], [4.6, 8.2], [2.9, 8.2], [2.9, 11.2]]);
 addPath([[9.2, 5.6], [9.2, 3.6], [6.4, 2.2], [5.8, 0.9]]);
 addPath([[9.2, 5.6], [9.2, 7.8], [6.3, 9.2], [6.3, 10.6]]);
@@ -2433,7 +2480,7 @@ floorRects.forEach(r => {
   ceilingSlabsGroup.add(slab);
 });
 
-// 1. Exact 46 Unified 3000K Philips 12W MODCOB 55D Ambient COBs + 4× Surface IP54/IP65 (2× 15W Utility + 2× 9W Balconies); Washrooms retain builder plastic false ceiling untouched
+// 1. Exact 48 Unified 3000K 12W Wide-Beam Ambient COBs + 4× Surface IP54/IP65 (2× 15W Utility + 2× 9W Balconies); Washrooms retain builder plastic false ceiling untouched
 const cobTrimGeo = new THREE.RingGeometry(0.036, 0.056, 16);
 const cobCoreGeo = new THREE.CircleGeometry(0.035, 16);
 function addCeilingCob(cx, cz, is3000K) {
@@ -2510,11 +2557,10 @@ function addRecessedGimbal(gx, gz, aimDir, specLabel, wattLabel) {
   outer.position.set(gx, WALL_FULL_H - 0.006, gz);
   const pivot = new THREE.Group();
   pivot.position.set(gx, WALL_FULL_H - 0.012, gz);
-  const tilt = aimDir === 'E24' ? 0.42 : Math.PI / 6; // 24° sacred or 30° art
+  const tilt = Math.PI / 6; // 30° art aim
   if (aimDir === 'S') pivot.rotation.x = -tilt;
   else if (aimDir === 'N') pivot.rotation.x = tilt;
   else if (aimDir === 'W') pivot.rotation.z = -tilt;
-  else if (aimDir === 'E24') pivot.rotation.z = tilt;
   const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.030, 0.042, 14), cobBaffleMat);
   const lens = new THREE.Mesh(new THREE.CircleGeometry(0.026, 14), cobCore2700Mat);
   lens.rotation.x = Math.PI / 2;
@@ -2544,11 +2590,11 @@ addRecessedGimbal(7.73, 3.18, 'S',  'BR-02 Kabir South East (W1950,S600, 750mm s
   addBox(ceilingFixturesGroup, w, 0.03, d, cx, WALL_FULL_H - 0.016, cz, washLipMat);
 });
 
-// 4. Exact 3× Flush Daikin 4-Way Ceiling Cassettes (Drawing 2.08 TR, Living 2.08 TR, Dining 1.32 TR per hvac-b6)
+// 4. Exact 3× Flush Daikin 4-Way Ceiling Cassettes (Drawing 2.08 TR, Living 2.08 TR, Dining 1.32 TR at exact hvac-b6 E2770)
 [
   [2.04, 2.85, 'Drawing Room', 'FSFXQ63ARV16 (2.08 TR)'],
   [5.60, 5.65, 'Living Spine', 'FSFXQ63ARV16 (2.08 TR)'],
-  [11.30, 5.65, 'Dining Room', 'FSFXQ40ARV16 (1.32 TR)'],
+  [11.55, 5.65, 'Dining Room', 'FSFXQ40ARV16 (1.32 TR)'],
 ].forEach(([cx, cz, room, model]) => {
   const fascia = addBox(ceilingFixturesGroup, 0.84, 0.024, 0.84, cx, WALL_FULL_H - 0.014, cz, cassetteMat, {
     tag: `DAIKIN VRV · 4-WAY CASSETTE (${room.toUpperCase()})`,
@@ -2589,11 +2635,11 @@ addRecessedGimbal(7.73, 3.18, 'S',  'BR-02 Kabir South East (W1950,S600, 750mm s
 
 // 6. Drapery-Only Recessed Curtain Pelmets (Zero Pelmet LEDs; +100 mm Default Bedrooms Bare RCC; Zero BR-01 Overlap)
 [
-  [2.10, 0.25, 2.15, 0.14, 'Drawing North W (250 mm Widened Drapery-Only Pelmet, 140 mm Batten)'],
+  [2.10, 0.25, 2.50, 0.14, 'Drawing North W (250 mm Widened Drapery-Only Pelmet, 140 mm Batten, 2D p. 23)'],
   [0.22, 2.75, 14.27, 5.25, 'Dining East SD (200–220 × 2,750 mm Extended South Drapery-Only Pelmet)'],
-  [1.95, 0.25, 3.00, 11.45, 'MBR South SD2 (250 × 100 mm Bare-RCC Manual Forest KS Pelmet; Paid East 6A C.P. Blank-Plated; Check SE AC)'],
+  [1.90, 0.25, 2.95, 11.45, 'MBR South SD2 (250 × 100 mm Bare-RCC Manual Forest KS Pelmet; Paid East 6A C.P. Blank-Plated; Check SE AC)'],
   [0.20, 0.80, 0.12, 7.97, 'MBR West W3 (200 × 800 mm Cutout; Inside-Reveal Cordless Blackout Roller)'],
-  [1.40, 0.20, 8.60, 11.48, 'BR-01 South W2 (200 × 1,400 mm Bare-RCC Pelmet; Flush w/ 2,585 mm Wardrobe = 3,985 mm, 0 mm Overlap)'],
+  [1.40, 0.20, 9.18, 11.48, 'BR-01 South W2 (200 × 1,400 mm Bare-RCC Pelmet; Flush w/ 2,585 mm Wardrobe = 3,985 mm, 0 mm Overlap)'],
   [2.10, 0.22, 7.00, 0.12, 'BR-02 Kabir North W1 (+NEW 200–220 mm Bare-RCC Pelmet, +350–400 mm East Stack)'],
   [0.25, 3.61, 15.64, 1.89, 'BR-03 East W1 (250 × 3,610 mm Full-Wall Bare-RCC Double-Track Sheer + 2700K Wash Pelmet)'],
 ].forEach(([w, d, cx, cz, desc]) => {
@@ -2773,8 +2819,8 @@ const NAV_NODES = {
   T_din_se:   { pos: [12.20, 6.85] },
   D_kitchen:  { pos: [12.20, 7.52] },
   R_kitchen:  { pos: [12.20, 8.85] },
-  D_utility:  { pos: [14.40, 8.85] },
-  R_utility:  { pos: [15.05, 8.60] },
+  D_utility:  { pos: [14.40, 8.02] },
+  R_utility:  { pos: [15.32, 8.40] },
   T_br1_n:    { pos: [9.30, 6.85] },
   D_br1:      { pos: [9.30, 7.52] },
   T_br1_in:   { pos: [8.95, 8.75] },
@@ -2833,7 +2879,7 @@ const WALK_NODES = [
   { id: 'dining',    navKey: 'R_dining',   group: 'social',  label: 'Dining Room',          dim: '13\'11" × 11\'10"', pos: [11.20, 4.65],look: [13.25, 5.65] },
   { id: 'dining',    navKey: 'R_sitout',   group: 'outdoor', label: 'East Sit-Out',         dim: '4\'11" Balcony',    pos: [14.78, 5.05],look: [15.95, 4.65] },
   { id: 'kitchen',   navKey: 'R_kitchen',  group: 'social',  label: 'Kitchen',              dim: '13\'11" × 13\'1"',  pos: [12.20, 8.85],look: [12.20, 11.20] },
-  { id: 'kitchen',   navKey: 'R_utility',  group: 'outdoor', label: 'Kitchen Utility',      dim: 'uPVC Laundry Bay',  pos: [15.05, 8.60],look: [15.05, 10.40] },
+  { id: 'kitchen',   navKey: 'R_utility',  group: 'outdoor', label: 'Kitchen Utility',      dim: 'uPVC Laundry Bay',  pos: [15.32, 8.40],look: [14.80, 10.10] },
   { id: 'gurudwara', navKey: 'R_br3',      group: 'private', label: 'BR-03 Home Gurudwara', dim: '1/5 East Palki',    pos: [12.65, 2.75],look: [14.55, 1.55] },
   { id: 'kabir',     navKey: 'R_br2',      group: 'private', label: 'BR-02 Kabir Room',     dim: '13\'1" × 12\'0"',   pos: [7.45, 1.95], look: [7.35, 3.68] },
   { id: 'study',     navKey: 'R_br1',      group: 'private', label: 'BR-01 Study / Guest',  dim: '13\'1" × 13\'1"',   pos: [7.50, 9.20], look: [9.30, 10.25] },
@@ -2852,7 +2898,7 @@ const DOOR_PORTALS = [
   { pos: [12.16, 3.78],axis: 'z', posLabel: 'BR-03 Home Gurudwara', posNode: 9,  negLabel: 'Dining Room',          negNode: 5 },
   { pos: [12.20, 7.52],axis: 'z', posLabel: 'Dining Room',          posNode: 5,  negLabel: 'Kitchen',              negNode: 7 },
   { pos: [14.40, 5.05],axis: 'x', posLabel: 'Dining Room',          posNode: 5,  negLabel: 'East Sit-Out',         negNode: 6 },
-  { pos: [14.40, 8.85],axis: 'x', posLabel: 'Kitchen',              posNode: 7,  negLabel: 'Kitchen Utility',      negNode: 8 },
+  { pos: [14.40, 8.02],axis: 'x', posLabel: 'Kitchen',              posNode: 7,  negLabel: 'Kitchen Utility',      negNode: 8 },
   { pos: [2.75, 11.60],axis: 'z', posLabel: 'Master Suite',         posNode: 13, negLabel: 'South Balcony',        negNode: 14 },
   { pos: [4.08, 6.50], axis: 'x', posLabel: 'Puja Walk-in',         posNode: 15, negLabel: 'Living Spine',         negNode: 2 },
 ];
