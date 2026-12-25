@@ -532,6 +532,24 @@ try {
 const camera = new THREE.PerspectiveCamera(42, window.innerWidth / window.innerHeight, 0.1, 120);
 camera.position.set(-3.5, 15.8, 19.2);
 
+const ORTHO_HALF_H = 8.4;
+const orthoCam = new THREE.OrthographicCamera(-ORTHO_HALF_H, ORTHO_HALF_H, ORTHO_HALF_H, -ORTHO_HALF_H, 0.1, 80);
+orthoCam.up.set(0, 0, -1);
+orthoCam.position.set(7.95, 26.0, 6.55);
+orthoCam.lookAt(7.95, 0.0, 6.55);
+function syncOrthoFrustum() {
+  const aspect = window.innerWidth / window.innerHeight;
+  orthoCam.left = -ORTHO_HALF_H * aspect;
+  orthoCam.right = ORTHO_HALF_H * aspect;
+  orthoCam.top = ORTHO_HALF_H;
+  orthoCam.bottom = -ORTHO_HALF_H;
+  orthoCam.updateProjectionMatrix();
+}
+syncOrthoFrustum();
+
+let isOrtho2D = false;
+function getActiveCamera() { return isOrtho2D ? orthoCam : camera; }
+
 const controls = new OrbitControls(camera, renderer.domElement);
 controls.enableDamping = true;
 controls.dampingFactor = 0.07;
@@ -539,6 +557,16 @@ controls.maxPolarAngle = Math.PI / 2 - 0.02;
 controls.minDistance = 1.2;
 controls.maxDistance = 36;
 controls.target.set(8.0, 0.3, 6.2);
+
+const orthoControls = new OrbitControls(orthoCam, renderer.domElement);
+orthoControls.enableRotate = false;
+orthoControls.enableDamping = true;
+orthoControls.dampingFactor = 0.08;
+orthoControls.screenSpacePanning = true;
+orthoControls.minZoom = 0.65;
+orthoControls.maxZoom = 4.5;
+orthoControls.target.set(7.95, 0.0, 6.55);
+orthoControls.enabled = false;
 
 // ============================================================================
 // 2. PROCEDURAL ARCHITECTURAL & ART TEXTURES
@@ -1461,16 +1489,19 @@ const hookMeta = {
   bird.userData.meta = hookMeta;
   inspectables.push(bird); decorGroup.add(bird);
 });
-// 4. Pierced Brass Pendant Lantern in Drawing SW Corner (RCC ceiling drop, Aqara T1 ON/OFF)
+// 4. Pierced Brass Pendant Lantern in Drawing SW Corner (RCC ceiling drop, plain ON/OFF)
 const lantern = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 0.34, 12), MAT.brass);
-lantern.position.set(0.60, 2.02, 4.90);
+lantern.position.set(0.67, 2.02, 4.83);
 lantern.userData.meta = {
-  tag: 'DRAWING · SW CORNER AMBIENT LANTERN (RCC DROP)', title: 'Fos / Moradabad Hand-Pierced Solid Brass Pendant (16")',
-  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop in Drawing SW corner (warming SW floor vase, West Nataraja & South carpet corner); 4W–5W warm 2700K filament bulb wired to plain Aqara T1 ON/OFF (Shelly dimmer cut in dekho review).',
-  meta: 'Budget: ₹12.5k–₹18.5k · Aqara T1 ON/OFF (3× Shelly Flat-Wide)'
+  tag: 'DRAWING · SW CORNER AMBIENT LANTERN (RCC DROP)', title: 'Hand-Pierced Solid Brass Pendant Lantern (16")',
+  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop in Drawing SW corner (W600, S580 off interior faces; warming SW floor vase, West Nataraja & South carpet corner); 4W–5W warm 2700K filament bulb wired to plain ON/OFF relay (non-dimmable).',
+  meta: '2700K Filament · Direct RCC Drop · Plain ON/OFF'
 };
 inspectables.push(lantern); decorGroup.add(lantern);
-addBox(decorGroup, 0.012, 0.62, 0.012, 0.60, 2.49, 4.90, MAT.brass);
+addBox(decorGroup, 0.012, 0.62, 0.012, 0.67, 2.49, 4.83, MAT.brass);
+const lanternCanopy = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.055, 0.022, 16), MAT.brass);
+lanternCanopy.position.set(0.67, WALL_FULL_H - 0.011, 4.83);
+ceilingFixturesGroup.add(lanternCanopy);
 
 // West Media Wall (Homz 20-Dec 2D p. 2 — Burnished Morning Glory 0765 Mineral Limewash)
 // Console: exact 2300 mm W × 450 mm D × 300 mm H (z: 1.46..3.76), floating 345 mm AFF, 3 drawers + 1 drop-down flap, Matte Black Gola
@@ -1617,7 +1648,7 @@ ct2Base.position.set(1.74, 0.15, 2.82); furnGroup.add(ct2Base);
 // Recessed cleanly inside CP Teak frame (zero side-edge texture smearing!)
 const carpetMeta = {
   tag: 'DRAWING · SOUTH WALL ART (EXACT 1.52:1)', title: 'Owned Framed Persian Pictorial Wall Carpet (184×121cm)',
-  desc: 'Mounted on Drawing South wall above the entry bench, flanked by the SW floor vase and South-East foyer hooks (exact 1.52:1 aspect). 5mm archival breathing spacer + Z-bar aluminum French cleat + 2× 7W 36° recessed honeycomb gimbals (Hybec Pro / Philips MODCOB) (720mm off South wall, 30° aim, zero track).',
+  desc: 'Mounted on Drawing South wall above the entry bench, flanked by the SW floor vase and South-East foyer hooks (exact 1.52:1 aspect). 5mm archival breathing spacer + Z-bar aluminum French cleat + 2× 7W 36° black-baffle recessed honeycomb gimbals (720mm off South wall, 30° aim, zero track).',
   meta: 'Drawing Room South Wall · Protected from UV'
 };
 addBox(decorGroup, 1.96, 1.33, 0.048, 1.80, 1.52, 5.385, MAT.cpTeak, carpetMeta);
@@ -1686,14 +1717,14 @@ addBox(furnGroup, 0.68, 0.42, 0.68, 13.55, 0.21, 6.82, MAT.fabricSand, {
 addBox(furnGroup, 0.68, 0.40, 0.14, 13.55, 0.56, 7.12, MAT.oakLight);
 
 // ---------- C. DINING ROOM, NE BOOKSHELF & LOBBY COMMON VANITY ----------
-// Exact 2200×1000×750mm Custom Seasoned CP Teak 8-Seat Table (40mm continuous solid slab, KD bolted legs)
-addBox(furnGroup, 2.20, 0.04, 1.00, 12.15, 0.73, 5.65, MAT.cpTeak, {
+// Exact 2200×1000×750mm Custom Seasoned CP Teak 8-Seat Table (centered at E2,200 = x:12.20, 40mm continuous solid slab, KD bolted legs)
+addBox(furnGroup, 2.20, 0.04, 1.00, 12.20, 0.73, 5.65, MAT.cpTeak, {
   tag: 'DINING · HERO TABLE (EXACT 220×100×75cm)', title: 'Custom Seasoned CP Teak 8-Seat Dining Table',
   desc: 'Exact 220×100 cm continuous 40mm solid CP teak slab top (750mm H) with KD bolted legs for 2.1m service lift clearance.',
   meta: 'Budget: ~₹68,000 · Tier 1 Recommended'
 });
 [[-0.96,-0.39],[0.96,-0.39],[-0.96,0.39],[0.96,0.39]].forEach(([lx,lz]) =>
-  addBox(furnGroup, 0.065, 0.71, 0.065, 12.15+lx, 0.355, 5.65+lz, MAT.cpTeak));
+  addBox(furnGroup, 0.065, 0.71, 0.065, 12.20+lx, 0.355, 5.65+lz, MAT.cpTeak));
 // 6 Everyday + 2 End/Guest Solid Wood Dining Chairs (Orange Tree Emiko / Spin Sono: 4 wood legs + fabric cushion + teak backrest)
 function addDiningChair(cx, cz, rotY) {
   const g = new THREE.Group(); g.position.set(cx, 0, cz); g.rotation.y = rotY;
@@ -1714,22 +1745,23 @@ function addDiningChair(cx, cz, rotY) {
   inspectables.push(seat); furnGroup.add(g);
 }
 [-0.70, 0, 0.70].forEach(dx => {
-  addDiningChair(12.15 + dx, 4.92, 0);        // 3 North side facing South
-  addDiningChair(12.15 + dx, 6.38, Math.PI);  // 3 South side facing North
+  addDiningChair(12.20 + dx, 4.92, 0);        // 3 North side facing South
+  addDiningChair(12.20 + dx, 6.38, Math.PI);  // 3 South side facing North
 });
-addDiningChair(10.82, 5.65, Math.PI / 2);     // West end chair
-addDiningChair(13.48, 5.65, -Math.PI / 2);    // East end chair
-// Over-Table Linear Wood & Spun Brass Pendant (exact 800mm above 750mm tabletop = 1550mm AFF + twin suspension rods)
-addBox(decorGroup, 1.35, 0.055, 0.12, 12.15, 1.55, 5.65, MAT.cpTeak, {
-  tag: 'DINING · PENDANT (800mm ABOVE TABLE)', title: 'Orange Tree Kaze / Fos Linear Wood & Spun Brass Chandelier',
-  desc: 'Shaded solid wood & spun brass linear luminaire hung exactly 800mm above the 750mm tabletop (1,550mm AFF) on Shelly Dimmer Gen3.',
-  meta: 'Budget: ₹13k–₹18k · 2700K CRI 90+'
+addDiningChair(10.87, 5.65, Math.PI / 2);     // West end chair
+addDiningChair(13.53, 5.65, -Math.PI / 2);    // East end chair
+// Over-Table Rigid-Rod / Stem-Mounted Dining Pendant (900mm above 750mm tabletop = 1650mm AFF, 800mm bar with twin rigid stems at x=12.20 & 12.68 clearing 1.32 TR cassette East edge x=12.035 by 165mm)
+addBox(decorGroup, 0.80, 0.055, 0.12, 12.44, 1.65, 5.65, MAT.cpTeak, {
+  tag: 'DINING · RIGID-ROD PENDANT (850–950mm ABOVE TABLE)', title: 'Shorter Rigid-Rod Dining Pendant (2700K, <=850–900 mm Bar or Compact Cluster)',
+  desc: 'Shaded solid wood & spun brass rigid-rod luminaire hung 900mm above the 750mm tabletop (1,650mm AFF) on a dimmed leg with twin rigid stems clearing the 1.32 TR cassette East fascia (E2,295) so airflow never sways cords (tape live cassette vs. table on Day 1).',
+  meta: '2700K CRI >=90 · Rigid Downrods · Dimmed Circuit'
 });
-[-0.45, 0, 0.45].forEach(dx => {
-  const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.11, 0.11, 16), MAT.brass);
-  shade.position.set(12.15 + dx, 1.48, 5.65); decorGroup.add(shade);
+[-0.28, 0, 0.28].forEach(dx => {
+  const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.055, 0.105, 0.11, 16), MAT.brass);
+  shade.position.set(12.44 + dx, 1.58, 5.65); decorGroup.add(shade);
 });
-[-0.48, 0.48].forEach(dx => addBox(decorGroup, 0.012, 1.22, 0.012, 12.15 + dx, 2.18, 5.65, MAT.brass));
+[-0.24, 0.24].forEach(dx => addBox(decorGroup, 0.012, 1.14, 0.012, 12.44 + dx, 2.23, 5.65, MAT.brass));
+addBox(ceilingFixturesGroup, 0.56, 0.024, 0.09, 12.44, WALL_FULL_H - 0.012, 5.65, MAT.brass);
 
 // NE Dining Open Grid Bookshelf + Books (20-Dec 2D p. 8: exact 1150 W × 270 D mm, 250 mm clear of East SD curtain!)
 const bsX = 13.505, bsZ = 3.985;
@@ -1764,7 +1796,7 @@ addBox(furnGroup, 0.40, 0.20, 0.36, 10.24, 0.10, 3.42, MAT.offWhite, {
 });
 addDomeMirror(10.03, 1.57, 3.15, 0.60, 1.25, 'x', {
   tag: 'LOBBY · DOME MIRROR (20-DEC 2D P. 9)', title: '600 × 1250 mm Saint-Gobain Arch Mirror + 24V COB Halo',
-  desc: '3000K dot-free CRI 95+ COB halo in aluminum channel powered by potted Mean Well LPV-60-24 Class-II driver on neutral-cure alkoxy silicone.',
+  desc: '3000K dot-free CRI 95+ COB halo in aluminum channel powered by potted 24V IP67 Class-II driver on neutral-cure alkoxy silicone.',
   meta: 'Mirror in Homz ₹20.89L scope + ₹3,600 24V COB Halo'
 });
 
@@ -1992,7 +2024,7 @@ const serigraphMeta = {
 [8.46, 10.60].forEach(sz => {
   addBox(decorGroup, 0.14, 0.09, 0.09, 0.14, 1.30, sz, MAT.brass, {
     tag: 'MASTER SUITE · READING SCONCE', title: 'EGLO SERAS Brushed-Brass Wall Spotlight (×2)',
-    desc: '2-axis rotatable GU10 head with frosted SOLHETTA 2700K dimmable bulb + anti-glare honeycomb ring on Shelly Dimmer Gen3.',
+    desc: '2-axis rotatable GU10 head with frosted 2700K dimmable bulb + anti-glare honeycomb ring on trailing-edge dimmer.',
     meta: '1,300mm AFF · ₹2,056 ea'
   });
 });
@@ -2035,7 +2067,7 @@ addBox(furnGroup, 0.36, 1.50, 0.50, 5.52, 1.28, 7.90, MAT.tintedGlass);
 [0.88, 1.28, 1.66].forEach(sy => addBox(furnGroup, 0.32, 0.022, 0.46, 5.54, sy, 7.90, MAT.internalLinen)); // 5133 SD shelves
 addDomeMirror(5.68, 1.38, 8.55, 0.58, 1.56, 'x', {
   tag: 'MASTER SUITE · NE NOOK MIRROR', title: 'Full-Height Backlit Saint-Gobain Dome Mirror',
-  desc: 'Mounted on neutral-cure alkoxy silicone on the right side of NE Dressing Nook with 24V CRI 95+ COB halo (Mean Well LPV-60-24).',
+  desc: 'Mounted on neutral-cure alkoxy silicone on the right side of NE Dressing Nook with 24V CRI 95+ COB halo (potted 24V IP67 driver).',
   meta: 'Zero facial shadows'
 });
 
@@ -2201,7 +2233,7 @@ const mapPlane = new THREE.Mesh(new THREE.PlaneGeometry(1.50, 0.90), MAT.worldMa
 mapPlane.position.set(7.35, 1.52, 3.695); mapPlane.rotation.y = Math.PI;
 mapPlane.userData.meta = {
   tag: 'BR-02 KABIR · SOUTH WALL (EXACT 150×90cm)', title: 'Woodsify 3D Multilayer Birch World Map (Size L)',
-  desc: 'Exact 1500×900mm wood continents mounted directly on cured South wall Morning Glory 0765 Royale paint above daybed (20cm clear of East Henka sconce, no BWP backer); grazed by 2× 7W 36° 2700K recessed gimbals (W1400/W2150, 600mm off South wall, 750mm apart, 30° South aim, own bedtime switch).',
+  desc: 'Exact 1500×900mm wood continents mounted directly on cured South wall Morning Glory 0765 Royale paint above daybed (20cm clear of East Henka sconce, no BWP backer); grazed by 2× 7W 36° 2700K black-baffle recessed gimbals (centered symmetrically over map at 600mm off interior South wall, 750mm apart, 30° South aim away from fan blades, plain manual switch leg).',
   meta: 'South Wall Above Daybed · ₹5,689–₹9,540'
 };
 inspectables.push(mapPlane); decorGroup.add(mapPlane);
@@ -2230,12 +2262,7 @@ const rumalaMeta = {
 addBox(decorGroup, 0.56, 0.05, 0.72, pkX - 0.02, 0.725, pkZ, MAT.goldProfile, rumalaMeta); // Silk Rumala Sahib drape
 addBox(decorGroup, 0.025, 0.025, 0.34, pkX - 0.18, 0.76, pkZ + 0.32, MAT.brass, rumalaMeta); // Turned brass Chaur Sahib handle
 addBox(decorGroup, 0.04, 0.035, 0.22, pkX - 0.18, 0.76, pkZ + 0.04, MAT.bedLinen, rumalaMeta); // White Chaur Sahib plume
-// 24V CRI 90+ 2700K ~7m Concealed East Palki Sheer + North Wall Wash (Mean Well ELG-75-24A in West Loft, zero hatches)
-addBox(decorGroup, 3.32, 0.028, 0.045, 13.94, 2.66, 0.16, MAT.goldProfile, {
-  tag: 'BR-03 · ~7m CONCEALED EAST + NORTH WASH (2700K CRI 90+)', title: '~7m 24V 2700K East Palki Sheer + North Wall Wash + Mean Well ELG-75-24A (West Loft)',
-  desc: 'Concealed 2-wall wash on East full-wall sheer behind Palki (3.6m) + clean North wall (3.4m) ONLY (skips South-wall Daikin AC shadow & West wardrobe lofts; shelf-stocked Hybec 24V 2700K CRI 90+ COB or Philips LS170S LED8 927 in 16×16mm anodized channel). Single <5m 2.5 sq mm DC feed to the flat’s sole earth-bonded ELG-75-24A (56% load) inside vented West loft. Paired with 5× 12W 50°–60° 3000K COBs (incl. W1100 center-West Paath COB, ~205–224 lux full; zero Palki ceiling gimbal); zero loose/floor lamps.',
-  meta: 'Primary Sacred Lighting · Sole ELG-75-24A · Zero Hatches'
-});
+// Concealed ~7m 2700K East+North wash is modeled flush inside the ceiling cove in ceilingFixturesGroup (Section 8) so it never floats above cut walls in Dollhouse.
 // 18" (457mm Ø) Circular Handcrafted Solid Brass Ik Onkar Medallion on North sacred wall (Upright CircleGeometry UV fix!)
 const ikMeta = {
   tag: 'BR-03 · SACRED CALLIGRAPHY (EXACT 18" Ø)', title: '18" (457 mm Ø) Handcrafted Solid Brass Ik Onkar Medallion',
@@ -2275,7 +2302,7 @@ addCowayPurifier(15.32, 0.36, 'BR-03 GURUDWARA');
 // 50 mm North filler + 2×470 mm North doors (z:0.12..1.06) + 470 mm Center Gold Tinted-Glass bay (z:1.06..1.53) + 2×470 mm South doors (z:1.53..2.47)
 addBox(furnGroup, 0.60, 2.45, 0.99, 11.99, 1.225, 0.565, MAT.beigeWool, {
   tag: 'BR-03 · 5-BAY WEST WARDROBE (20-DEC 2D PP. 21–22)', title: 'GBR-2 5-Bay Wardrobe (Exact 2,400 mm N-Flush · 3163 SI + Center Gold Tinted-Glass Bay)',
-  desc: 'Exact 2,400 mm run flush against North wall on solid West wall (zero bath door cutout; leaves 1,240 mm clear SW for D1): 50 mm N filler + 2×470 mm Beige Wool doors + 470 mm center 5mm toughened brown-tinted glass display bay (4 shelves, silicone gasket, integrated warm gold edge pull) + 2×470 mm Beige Wool doors + 5 Tip-On lofts (houses sole ELG-75-24A driver).',
+  desc: 'Exact 2,400 mm run flush against North wall on solid West wall (zero bath door cutout; leaves 1,240 mm clear SW for D1): 50 mm N filler + 2×470 mm Beige Wool doors + 470 mm center 5mm toughened brown-tinted glass display bay (4 shelves, silicone gasket, integrated warm gold edge pull) + 2×470 mm Beige Wool doors + 5 Tip-On lofts (houses sole 75W 24V IP67 wash driver).',
   meta: '20-Dec 2D pp. 21–22, 29 · 4× 256mm CC Claro Warm Gold PVD Pulls'
 });
 addBox(furnGroup, 0.60, 0.55, 0.47, 11.99, 2.175, 1.295, MAT.beigeWool);
@@ -2420,40 +2447,36 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
   dayWindowLightsGroup.add(wl);
 });
 
-// Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (51× 12W Deep COBs)
-// Locked False Ceiling Spec (dekho): 51× Unified 3000K 12W Wide-Beam COBs (1-piece Hybec Elite/Pro default / Signify B2B conditional, 50°–60°, >=920–1,000 lm, Ø75mm) · 6× 7W 36° Gimbals · 2× 15W Surface Utility + 2× 9W 3000K Balcony (*4× if 2 RCC pts live) · Washrooms Builder PVC Grid Untouched · 3× BLDC Fans at Off-Center hvac-b6 Hooks (MBR, BR-01, BR-02) · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · Zero Kitchen Under-Cabinet Strips · +100mm Default Bedrooms · 3× Shelly Dimmer Gen3 (+1 Spare)
+// Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (47× 12W Wide-Beam COBs)
+// Brand-Agnostic False Ceiling Spec: 47× Unified 3000K 12W True Wide-Beam COBs (50°–60°, CRI >=90, >=920–1,000 lm, <=60–65mm body height for +100mm bedrooms) · 6× 7W 36° Black-Baffle Gimbals · Confirmed 3000K Kitchen Under-Cabinet Lighting · 1–2× West-Wall IP65 Utility + 4× 6W–9W 3000K IP65 Balcony Ceiling Lights · Washrooms Builder PVC Grid Untouched · 3× BLDC Fans at Off-Center hvac-b6 Hooks (MBR, BR-01, BR-02) · BR-03 ~7m 2700K Wash (Single 75W 24V IP67 Driver) · 3× Dimmed Mood Legs (+1 Spare)
 const eveningPoints = [
-  [2.05, 2.45, 2.50, 0xFFE2BA, 2.85, 7.8],    // Drawing Room 6× 12W 50°–60° 3000K COBs (E1050 off sofa) + 2700K Velar Arc
-  [1.80, 2.05, 4.76, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 7W 36D Honeycomb Gimbals on Persian Carpet
-  [0.60, 2.02, 4.90, 0xFFB460, 1.85, 4.8],    // Drawing SW Corner Pierced Brass Pendant (Aqara T1 ON/OFF, 4–5W 2700K filament)
-  [7.88, 2.25, 4.35, 0xFFC278, 2.05, 5.4],    // Living North 2× 7W 36D Art Gimbals (W3350 & W4250, replaces deleted 3.1m wash)
-  [7.10, 2.48, 5.85, 0xFFE2BA, 2.85, 8.0],    // Living Spine 6× 12W 3000K COBs (W2550 >=475mm clear of 950mm cassette; No Living Fan)
-  [12.35, 1.55, 5.65, 0xFFB864, 3.25, 7.6],   // Dining Centered 2700K Linear Chandelier (>=2,000 lm, Shelly Dimmer Gen3) + 6× 12W 3000K COBs (3×2)
-  [12.25, 2.48, 9.55, 0xFFE3BC, 3.30, 8.2],   // Kitchen 8× 12W 3000K COBs (loft-clear W1150/S850/E850 3-2-3 ring; ~300+ lx counters; zero under-cabinet strips)
-  [2.15, 2.42, 9.65, 0xFFE2BA, 3.05, 7.4],    // MBR 6× 12W 3000K Main COBs (symmetric 3×2, loft-clear S1050, >=1307mm off fan, 0 over pillows) + EGLO SERAS
-  [4.92, 2.38, 8.24, 0xFFE0B4, 1.65, 4.4],    // MBR NE Dressing Alcove 1× 12W 3000K COB + 3000K Mirror Halo
-  [8.15, 2.44, 9.85, 0xFFE2BA, 3.00, 7.2],    // BR-01 Study 6× 12W 3000K COBs (S1100 loft-clear, >=1238mm off fan, 0 over sofa-bed)
-  [7.80, 2.42, 1.90, 0xFFE2BA, 2.85, 7.2],    // BR-02 Kabir 5× 12W 3000K COBs (clears West AC over D2, East E1100 lofts, >=1320mm off fan + 2× Map Gimbals)
-  [13.85, 2.45, 1.88, 0xFFB25A, 3.20, 7.4],   // BR-03 Gurudwara ~7m East+North 2700K Wash (sole ELG-75-24A) + 5× 12W 3000K COBs (incl. W1100 Paath light; no Palki gimbal)
-  [10.82, 2.38, 3.15, 0xFFE2BA, 1.60, 4.4],   // Common Vanity Lobby 1× 12W 3000K COB + Arch Mirror Halo
-  [3.46, 2.38, 6.50, 0xFFE2BA, 1.65, 4.2],    // Puja Walk-In 1× 12W 3000K COB (centered in 820mm aisle, 410mm clear of W1 & W2) + Arch Mirror Halo
-  [15.10, 2.38, 9.60, 0xFFE4BE, 2.40, 5.8],   // Utility 2× 15W IP54/IP65 3000K Surface-Mounted Fixtures (Bare RCC Slab, ~260–280 lux)
+  [2.05, 2.45, 2.50, 0xFFE2BA, 2.85, 7.8],    // Drawing Room 6× 12W 50°–60° 3000K COBs (N1050/E1050 off sofas) + 2700K Arc Floor Lamp
+  [1.80, 2.05, 4.69, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 7W 36D Honeycomb Gimbals on Persian Carpet
+  [0.67, 2.02, 4.83, 0xFFB460, 1.85, 4.8],    // Drawing SW Corner Pierced Brass Pendant (ON/OFF, 4–5W 2700K filament)
+  [7.24, 2.25, 4.40, 0xFFC278, 2.05, 5.4],    // Living North 2× 7W 36D Art Gimbals on N550 line (W2450 & W3725, centered on W3088)
+  [7.15, 2.48, 5.85, 0xFFE2BA, 2.85, 8.0],    // Living Spine 6× 12W 3000K COBs (symmetric 3×2 W650/W3000/E650; No Living Fan)
+  [12.44, 1.65, 5.65, 0xFFB864, 3.15, 7.6],   // Dining Rigid-Rod 2700K Pendant (900mm above table, dimmed) + 4× 12W 3000K COBs (2×2)
+  [12.35, 2.48, 9.56, 0xFFE3BC, 3.25, 8.2],   // Kitchen 6× 12W 3000K COBs (loft-clear 3×2) + Confirmed 3000K Under-Cabinet Lighting
+  [2.15, 2.42, 9.55, 0xFFE2BA, 3.05, 7.4],    // MBR 6× 12W 3000K Main COBs (symmetric 3×2, 1-leg, loft-clear, >=1270mm off fan) + 2700K Sconces
+  [4.90, 2.38, 8.24, 0xFFE0B4, 1.65, 4.4],    // MBR NE Dressing Alcove 1× 12W 3000K COB + 3000K Mirror Halo
+  [8.15, 2.44, 9.65, 0xFFE2BA, 3.00, 7.2],    // BR-01 Study 6× 12W 3000K COBs (aligned 3×2, loft-clear, >=1230mm off fan)
+  [7.80, 2.42, 1.90, 0xFFE2BA, 2.85, 7.2],    // BR-02 Kabir 5× 12W 3000K COBs (1-leg, loft-clear, >=1320mm off fan + 2× Map Gimbals on manual switch)
+  [13.85, 2.45, 1.88, 0xFFB25A, 3.20, 7.4],   // BR-03 Gurudwara ~7m East+North 2700K Wash (sole 75W 24V IP67 driver) + 5× 12W 3000K COBs (East shifted E1750)
+  [10.77, 2.38, 3.18, 0xFFE2BA, 1.60, 4.4],   // Common Vanity Lobby 1× 12W 3000K COB + Arch Mirror Halo
+  [3.46, 2.38, 6.56, 0xFFE2BA, 1.65, 4.2],    // Puja Walk-In 1× 12W 3000K COB (centered in 820mm aisle, clear of W1 & W2) + Arch Mirror Halo
+  [15.05, 2.25, 9.84, 0xFFE4BE, 2.40, 5.8],   // Utility West-Wall 20W IP65 Fixture (Existing Builder Wall Point, Bare RCC Ceiling Untouched)
   [1.42, 2.35, 6.50, 0xFFE2BA, 1.85, 4.8],    // Master Bath Existing Builder Plastic Ceiling Lights
   [4.92, 2.35, 10.30, 0xFFE2BA, 1.70, 4.4],   // BR-01 Bath Existing Builder Plastic Ceiling Lights
   [4.92, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],    // BR-02 Bath Existing Builder Plastic Ceiling Lights
   [10.77, 2.35, 1.30, 0xFFE2BA, 1.70, 4.4],   // BR-03 Bath Existing Builder Plastic Ceiling Lights
-  [15.05, 2.20, 5.05, 0xFFE2BA, 1.45, 4.8],   // East Sit-Out 9W 3000K IP65 Surface Fixture
-  [2.10, 2.20, 12.25, 0xFFE2BA, 1.45, 4.8],   // MBR South Balcony 9W 3000K IP65 Surface Fixture
+  [15.15, 2.25, 5.03, 0xFFE2BA, 1.55, 5.2],   // East Sit-Out 2× 6W–9W 3000K IP65 Surface Ceiling Lights (electrical-b6)
+  [2.04, 2.25, 12.38, 0xFFE2BA, 1.55, 5.2],   // MBR South Balcony 2× 6W–9W 3000K IP65 Surface Ceiling Lights (electrical-b6)
 ];
 eveningPoints.forEach(([x, y, z, col, intensity, dist]) => {
   const pl = new THREE.PointLight(col, intensity, dist, 1.8);
   pl.position.set(x, y, z);
   nightLightsGroup.add(pl);
 });
-// Locked Hidden 2700K Indirect Architectural Wash Glow Strips (~7m BR-03 Gurudwara East+North ONLY on 1× ELG-75-24A)
-// Zero curtain pelmet LEDs; Living North 3.1m wash replaced by 2× 7W MODCOB 36D art gimbals in dekho review
-addBox(nightLightsGroup, 3.32, 0.025, 0.045, 13.94, 2.74, 0.16, MAT.coveGlow); // BR-03 North Wall Wash (3.4m)
-addBox(nightLightsGroup, 0.045, 0.025, 3.46, 15.60, 2.74, 1.89, MAT.coveGlow); // BR-03 East Palki Sheer Wash (3.6m)
 nightLightsGroup.visible = false;
 
 // Architectural Gypsum False Ceiling (Locked Zero-Track / Zero-Profile / Zero-Hatch Specification)
@@ -2463,14 +2486,45 @@ const cobBaffleMat = new THREE.MeshStandardMaterial({ color: 0x20232A, roughness
 const cobWhiteBaffleMat = new THREE.MeshStandardMaterial({ color: 0xEFECE6, roughness: 0.72, metalness: 0.05, side: THREE.DoubleSide });
 const cobCore2700Mat = new THREE.MeshStandardMaterial({ color: 0xFFF0CC, emissive: 0xFFC56B, emissiveIntensity: 0.08, roughness: 0.3, side: THREE.DoubleSide });
 const cobCore3000Mat = new THREE.MeshStandardMaterial({ color: 0xFFF9EC, emissive: 0xFFF1D6, emissiveIntensity: 0.08, roughness: 0.3, side: THREE.DoubleSide });
-const washLipMat = new THREE.MeshStandardMaterial({ color: 0xEFEAE0, emissive: 0xFFCA70, emissiveIntensity: 0.06, roughness: 0.5 });
+const underCabGlowMat = new THREE.MeshStandardMaterial({ color: 0xFFF9EC, emissive: 0xFFEDD0, emissiveIntensity: 0.12, roughness: 0.25 });
+const rcpTopBezelMat = new THREE.MeshBasicMaterial({ color: 0x1E293B });
+const rcpGimbalRingMat = new THREE.MeshBasicMaterial({ color: 0xF59E0B });
+const rcpSurfRingMat = new THREE.MeshBasicMaterial({ color: 0x38BDF8 });
+const washLipMat = new THREE.MeshStandardMaterial({ color: 0xEFEAE0, emissive: 0xFFCA70, emissiveIntensity: 0.06, roughness: 0.45, side: THREE.DoubleSide });
 const cassetteMat = new THREE.MeshStandardMaterial({ color: 0xF3F4F6, roughness: 0.65, metalness: 0.05 });
 const cassetteLouverMat = new THREE.MeshStandardMaterial({ color: 0x9CA3AF, roughness: 0.7 });
 const pelmetRecessMat = new THREE.MeshStandardMaterial({ color: 0xDDD8CE, roughness: 0.95 });
 
+// Confirmed 3000K CRI >=90 Kitchen Under-Cabinet Task Strips (Recessed Flush Underneath Actual Upper Cabinets — Zero Floating Bars!)
+const underCabMeta = {
+  tag: 'KITCHEN · 3000K UNDER-CABINET TASK LIGHTING (2D PP. 10–11)',
+  title: 'Recessed 3000K CRI >=90 Under-Cabinet Linear Task Lighting / Panels',
+  desc: 'Confirmed per Homz 2D pp. 10–11 strictly in 3000K CRI >=90 (matching ceiling COBs; 4000K/6000K banned) recessed flush underneath West SW, South sink/prep, SE fluted-glass, and East hob-flanking overhead cabinets for shadow-free 350–450+ lux counter lighting. Serviceable 24V driver housed inside upper cabinet.',
+  meta: '3000K CRI >=90 · Matches 47 Ceiling COBs · Brand Selection Separate'
+};
+[
+  [0.036, 0.012, 1.04, 10.28, 1.464, 10.34], // West SW overhead underside (bottom y=1.47)
+  [0.60,  0.012, 0.036, 11.01, 1.454, 11.30], // South SW overhead underside (bottom y=1.46)
+  [0.46,  0.012, 0.036, 12.20, 1.394, 11.30], // South center sink overhead underside (bottom y=1.40)
+  [0.98,  0.012, 0.036, 13.55, 1.262, 11.32], // South SE fluted-glass cabinet underside (bottom y=1.28)
+  [0.036, 0.012, 0.66,  14.10, 1.474, 9.20],  // East overhead underside North of chimney (bottom y=1.48)
+  [0.036, 0.012, 0.36,  14.10, 1.474, 10.68], // East overhead underside South of chimney (bottom y=1.48)
+].forEach(([w, h, d, cx, cy, cz]) => {
+  addBox(furnGroup, w, h, d, cx, cy, cz, underCabGlowMat, underCabMeta);
+});
+
+// Utility West-Wall 20W IP65 Linear Batten / Bulkhead (Mounted Flush on Utility West Wall Above Folding Counter — Zero Exposed RCC Ceiling Conduit)
+const utilWallLightMeta = {
+  tag: 'UTILITY WEST-WALL IP65 · 20W 3000K',
+  title: 'West-Wall 20W IP65 Linear LED Batten / Bulkhead (3000K; 4000K optional here only)',
+  desc: 'Utility has a bare RCC slab and 1 existing builder West wall light point on electrical-b6. Mounting 1× 20W IP65 linear batten (or 2× 15W chained along West wall above the Bosch laundry folding counter) illuminates laundry & scrub sink cleanly with zero surface conduit across the bare concrete ceiling.',
+  meta: 'Existing Builder West Wall Point · Bare RCC Ceiling Untouched'
+};
+addBox(decorGroup, 0.055, 0.065, 0.64, 14.50, 2.20, 9.84, cassetteMat, utilWallLightMeta);
+addBox(decorGroup, 0.018, 0.044, 0.60, 14.532, 2.20, 9.84, underCabGlowMat, utilWallLightMeta);
+
+// Overhead Ceiling Slabs (Walk Mode) — includes Floor 43 balcony RCC soffits so Balcony IP65 ceiling lights mount solidly overhead
 floorRects.forEach(r => {
-  const isOpenBalcony = r.isBalcony && !(r.x1 >= 14.3 && r.z1 >= 7.5);
-  if (isOpenBalcony) return;
   const w = r.x2 - r.x1, d = r.z2 - r.z1;
   const slab = new THREE.Mesh(new THREE.PlaneGeometry(w, d), ceilingMat);
   slab.rotation.x = Math.PI / 2;
@@ -2480,9 +2534,11 @@ floorRects.forEach(r => {
   ceilingSlabsGroup.add(slab);
 });
 
-// 1. Exact 51 Unified 3000K 12W Wide-Beam Ambient COBs + 4× Surface IP54/IP65 (2× 15W Utility + 2× 9W Balconies); Washrooms retain builder plastic false ceiling untouched
-const cobTrimGeo = new THREE.RingGeometry(0.036, 0.056, 16);
-const cobCoreGeo = new THREE.CircleGeometry(0.035, 16);
+// 1. Exact 47 Unified 3000K 12W Wide-Beam Ambient COBs + 4× Balcony IP65 Ceiling (Washrooms retain builder PVC grid untouched)
+const cobTrimGeo = new THREE.RingGeometry(0.036, 0.056, 18);
+const cobCoreGeo = new THREE.CircleGeometry(0.035, 18);
+const cobTopBezelGeo = new THREE.RingGeometry(0.052, 0.078, 18);
+const cobTopCoreGeo = new THREE.CircleGeometry(0.052, 18);
 function addCeilingCob(cx, cz, is3000K) {
   const trim = new THREE.Mesh(cobTrimGeo, cobWhiteBaffleMat);
   trim.rotation.x = Math.PI / 2;
@@ -2490,113 +2546,153 @@ function addCeilingCob(cx, cz, is3000K) {
   const core = new THREE.Mesh(cobCoreGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
   core.rotation.x = Math.PI / 2;
   core.position.set(cx, WALL_FULL_H - 0.004, cz);
-  core.userData.meta = {
+  // Top-only crisp RCP architectural dot (visible from above in 2D Blueprint & Dollhouse RCP; invisible from below in Walk Mode)
+  const topBezel = new THREE.Mesh(cobTopBezelGeo, rcpTopBezelMat);
+  topBezel.rotation.x = -Math.PI / 2;
+  topBezel.position.set(cx, WALL_FULL_H + 0.003, cz);
+  const topCore = new THREE.Mesh(cobTopCoreGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
+  topCore.rotation.x = -Math.PI / 2;
+  topCore.position.set(cx, WALL_FULL_H + 0.004, cz);
+  const meta = {
     tag: 'UNIFIED AMBIENT COB · 12W 3000K (50°–60°)',
-    title: '12W Deep-Baffle Ambient COB (Hybec Elite/Pro Default · Signify B2B Conditional)',
-    desc: 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (51 installed + 4 spares = 55 pcs: 1-piece Hybec Elite/Pro <=₹2,000 default, or Signify B2B Philips GreenSpace Flex <=₹2,350 / wholesale MODCOB <=₹2,200). Ø75–76mm cutout, <=75mm height (+100mm default bedroom drops), 50°–60° wide flood (>=920–1,000 lm), CRI >=90, loft-swing & fan-strobe verified, zero Kitchen under-cabinet strips, Front-In/Front-Out via 300mm whip slack + WAGO 221 + 40 kA DB SPD.',
-    meta: '51 Unified 3000K 12W Deep COBs + 4 Surface IP54/IP65'
+    title: '12W Deep-Baffle Wide-Beam Ambient COB (Brand-Agnostic Optical Spec)',
+    desc: 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (47 installed + 4 spares = 51 pcs; brand selection kept separate in procurement). True 50°–60° wide flood (>=920–1,000 lm), CRI >=90, matte-white deep baffle, <=60–65mm body height verified on physical sample for +100mm default bedroom drops, loft-swing & fan-strobe verified, paired with confirmed 3000K Kitchen under-cabinet lighting, Front-In/Front-Out via 300mm whip slack + spring-lever connectors + 40 kA DB SPD.',
+    meta: '47 Unified 3000K 12W Wide-Beam COBs · Brand Selection Separate'
   };
-  inspectables.push(core);
-  ceilingFixturesGroup.add(trim, core);
+  core.userData.meta = meta;
+  topCore.userData.meta = meta;
+  inspectables.push(core, topCore);
+  ceilingFixturesGroup.add(trim, core, topBezel, topCore);
 }
 const surfHousingGeo = new THREE.CylinderGeometry(0.088, 0.088, 0.036, 18);
 const surfLensGeo = new THREE.CircleGeometry(0.072, 18);
+const surfTopRingGeo = new THREE.RingGeometry(0.086, 0.112, 18);
 function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   const body = new THREE.Mesh(surfHousingGeo, cassetteMat);
   body.position.set(cx, WALL_FULL_H - 0.018, cz);
   const lens = new THREE.Mesh(surfLensGeo, is3000K ? cobCore3000Mat : cobCore2700Mat);
   lens.rotation.x = Math.PI / 2;
   lens.position.set(cx, WALL_FULL_H - 0.037, cz);
-  const meta = { tag, title, desc, meta: 'Bare RCC Slab Surface Mount · Zero False Ceiling Cut' };
+  const topRing = new THREE.Mesh(surfTopRingGeo, rcpSurfRingMat);
+  topRing.rotation.x = -Math.PI / 2;
+  topRing.position.set(cx, WALL_FULL_H + 0.004, cz);
+  const meta = { tag, title, desc, meta: 'Bare RCC Surface Mount · Zero False Ceiling Cut' };
   body.userData.meta = meta;
   lens.userData.meta = meta;
-  inspectables.push(body, lens);
-  ceilingFixturesGroup.add(body, lens);
+  topRing.userData.meta = meta;
+  inspectables.push(body, lens, topRing);
+  ceilingFixturesGroup.add(body, lens, topRing);
 }
-// 51× Unified 3000K 12W Wide-Beam Ambient COBs (Drawing 6, Living 6, Dining 6, Lobby 1, Puja 1, Kitchen 8, MBR+Alcove 7, BR-01 6, BR-02 5, BR-03 5)
+// 47× Unified 3000K 12W Wide-Beam Ambient COBs — All Verified Against Interior Wall Faces (±0.07m), Open Loft Swings (0 Hits), Fan 1,200mm Keep-Outs & Cassette Fascias
 [
-  // Drawing + Foyer (6× 12W 3000K: E1050 off sofa headrests, S1550 clear of Carpet gimbals, >=475mm off 950mm cassette)
-  [1.00, 0.80], [3.03, 0.80], [1.00, 2.45], [3.03, 2.45], [1.00, 3.93], [3.03, 3.93],
-  // Living Spine (6× 12W 3000K: W2550 clears 950mm cassette & South VRV copper stub by 475mm)
-  [4.73, 4.45], [6.63, 4.45], [9.35, 4.45], [4.73, 6.45], [6.63, 6.45], [9.35, 6.45],
-  // Dining (6× 12W 3000K symmetric 3×2 grid, 655mm off 1.32 TR cassette + >=2,000 lm 2700K chandelier)
-  [10.70, 4.45], [12.28, 4.45], [13.70, 4.45], [10.70, 6.85], [12.28, 6.85], [13.70, 6.85],
-  // Lobby Vanity (1× 12W 3000K + arch mirror halo)
-  [10.82, 3.15],
-  // Puja Walk-In (1× 12W 3000K centered in 820mm aisle, 410mm clear of W1 580D & W2 450D)
-  [3.46, 6.50],
-  // Kitchen (8× 12W 3000K symmetric 3-2-3 ring clearing ALL open lofts [W1150/S850/E850] & center Heat Detector H; zero under-cabinet strips)
-  [11.15, 8.32], [12.28, 8.32], [13.55, 8.32], [11.15, 9.48], [13.55, 9.48], [11.15, 10.75], [12.28, 10.75], [13.55, 10.75],
-  // MBR + Alcove (6× symmetric 3×2 main COBs clearing 1,005mm South lofts [S1050], >=1,307mm off fan, 0 over pillows + 1× NE alcove)
-  [0.75, 8.17], [2.25, 8.17], [3.43, 8.17], [0.75, 10.55], [2.25, 10.55], [3.43, 10.55], [4.90, 8.24],
-  // BR-01 Study/Guest (6× 12W 3000K: South row S1100 clears 1,100mm wardrobe lofts & >=1,238mm off E1500/S2000 fan hook)
-  [6.83, 8.20], [8.25, 8.20], [9.35, 8.42], [6.53, 10.50], [7.43, 10.50], [9.30, 10.65],
-  // BR-02 Kabir (5× 12W 3000K: clears West AC over D2, East E1100 lofts & >=1,320mm off W1515/S1500 fan hook)
-  [6.78, 0.60], [7.83, 0.60], [8.82, 0.85], [6.33, 3.18], [8.82, 2.93],
-  // BR-03 Home Gurudwara (5× 12W 3000K: W1100 clears 1,070mm driver loft + center-West Paath reading COB; no BR-03 fan)
-  [12.72, 0.75], [12.72, 1.82], [12.72, 3.03], [14.32, 0.65], [14.32, 3.03],
+  // Drawing + Foyer (6× 12W 3000K: interior W1000=1.07, E1050=2.96 × N1050=1.12, N2450=2.52, S1550=3.86; clears 3+2 sofas & 2.08 TR cassette)
+  [1.07, 1.12], [2.96, 1.12], [1.07, 2.52], [2.96, 2.52], [1.07, 3.86], [2.96, 3.86],
+  // Living Spine (6× 12W 3000K symmetric 3×2: W650=4.80, W3000=7.15, E650=9.50 × N750=4.60, S1070=6.38; exact 2.35m equal spacing, clears South sofa & cassette)
+  [4.80, 4.60], [7.15, 4.60], [9.50, 4.60], [4.80, 6.38], [7.15, 6.38], [9.50, 6.38],
+  // Dining (4× 12W 3000K clean 2×2 grid: W1050=11.20, E850=13.48 × N670=4.52, S670=6.78; clears 1.32 TR cassette by 655mm & NE bookshelf by 400mm)
+  [11.20, 4.52], [13.48, 4.52], [11.20, 6.78], [13.48, 6.78],
+  // Lobby Vanity (1× 12W 3000K centered in front of vanity & mirror)
+  [10.77, 3.18],
+  // Puja Walk-In (1× 12W 3000K centered in 820mm clear aisle between W1 580D & W2 450D shelves)
+  [3.46, 6.56],
+  // Kitchen (6× 12W 3000K loft-clear 3×2: W1150=11.22, center=12.35, E850=13.48 × N850=8.44, S850=10.68; 0 loft-swing hits + confirmed 3000K under-cabinet task strips)
+  [11.22, 8.44], [12.35, 8.44], [13.48, 8.44], [11.22, 10.68], [12.35, 10.68], [13.48, 10.68],
+  // MBR + Alcove (6× symmetric 3×2 main COBs: W750=0.82, W2250=2.32, E650=3.36 × N650=8.24, S1090=10.44 clearing South wardrobe loft & >=1,270mm off fan + 1× NE alcove)
+  [0.82, 8.24], [2.32, 8.24], [3.36, 8.24], [0.82, 10.44], [2.32, 10.44], [3.36, 10.44], [4.90, 8.24],
+  // BR-01 Study/Guest (6× 12W 3000K aligned 3×2: W750=6.60, W1700=7.55, E650=9.28 × N700=8.29, S1110=10.42 clearing South wardrobe loft & >=1,230mm off fan)
+  [6.60, 8.29], [7.55, 8.29], [9.28, 8.29], [6.60, 10.42], [7.55, 10.42], [9.28, 10.42],
+  // BR-02 Kabir (5× 12W 3000K: interior W1000=6.85, W2050=7.90, E1100=8.75 clearing East wardrobe loft, SW W550=6.40; all >=1,320mm off fan)
+  [6.85, 0.67], [7.90, 0.67], [8.75, 0.92], [6.40, 3.11], [8.75, 2.86],
+  // BR-03 Home Gurudwara (5× 12W 3000K: West column W1100=12.79 clearing West wardrobe loft + East pair shifted West to E1750=13.96 clearing SD & Chandoya)
+  [12.79, 0.82], [12.79, 1.89], [12.79, 2.96], [13.96, 0.77], [13.96, 2.96],
 ].forEach(([x, z]) => addCeilingCob(x, z, true));
 // Washrooms (4×) retain existing builder plastic/PVC false ceilings untouched — zero new ceiling lights or ceiling fans (150mm wall exhausts only)
-// 2× Utility 15W 3000K IP54/IP65 Surface Fixtures (Bare RCC Balcony Soffit — No False Ceiling)
-[
-  [15.10, 8.65], [15.10, 10.55],
-].forEach(([x, z]) => addSurfaceIPFixture(
-  x, z, true,
-  'UTILITY SURFACE IP54/IP65 · 15W 3000K',
-  'Surface-Mounted 15W IP54/IP65 LED Bulkhead / Slim Cylinder (3000K; 4000K optional here only)',
-  'Utility has no gypsum false ceiling (bare RCC slab); recessed COBs cannot mount here. Two 15W surface fixtures deliver ~260–280 lux for stain-checking, laundry folding, and ironing.'
-));
-// 2× Balcony 9W 3000K IP65 Surface Fixtures (East Sit-Out & MBR South Balcony)
-addSurfaceIPFixture(15.05, 5.05, true, 'EAST SIT-OUT BALCONY · 9W 3000K IP65', '9W 3000K IP65 Surface Balcony Fixture (East Sit-Out)', 'Warm 3000K exterior surface light on existing builder point matching interior ceilings without 6500K glare.');
-addSurfaceIPFixture(2.10, 12.25, true, 'MBR SOUTH BALCONY · 9W 3000K IP65', '9W 3000K IP65 Surface Balcony Fixture (MBR South)', 'Warm 3000K exterior surface light on existing builder point so evening MBR slider views stay glare-free.');
+// 4× Balcony 6W–9W 3000K IP65 Surface Ceiling Lights (2 each on East Sit-Out & MBR South Balcony per electrical-b6, mounted on Floor 43 soffit)
+addSurfaceIPFixture(15.15, 4.42, true, 'EAST SIT-OUT BALCONY · 6W–9W 3000K IP65', '6W–9W 3000K IP65 Surface Balcony Ceiling Light (North Point)', 'Warm 3000K exterior ceiling light on builder RCC point 1 of 2 (flanking balcony FH per electrical-b6).');
+addSurfaceIPFixture(15.15, 5.64, true, 'EAST SIT-OUT BALCONY · 6W–9W 3000K IP65', '6W–9W 3000K IP65 Surface Balcony Ceiling Light (South Point)', 'Warm 3000K exterior ceiling light on builder RCC point 2 of 2 (flanking balcony FH per electrical-b6).');
+addSurfaceIPFixture(1.05, 12.38, true, 'MBR SOUTH BALCONY · 6W–9W 3000K IP65', '6W–9W 3000K IP65 Surface Balcony Ceiling Light (West Point)', 'Warm 3000K exterior ceiling light on builder RCC point 1 of 2 (flanking balcony FH per electrical-b6).');
+addSurfaceIPFixture(3.03, 12.38, true, 'MBR SOUTH BALCONY · 6W–9W 3000K IP65', '6W–9W 3000K IP65 Surface Balcony Ceiling Light (East Point)', 'Warm 3000K exterior ceiling light on builder RCC point 2 of 2 (flanking balcony FH per electrical-b6).');
 
-// 2. Exact 6× Matching 7W 36D Recessed Art Gimbals (BR-03 24D Palki gimbal killed 25-Dec) (Ø75mm cutout, White Trim + Black Anti-Glare Baffle, Aqara T1 ON/OFF)
+// 2. Exact 6× Matching 7W 36° Black-Baffle Recessed Art Gimbals (Flush Recessed Housing — Zero Protruding Can Below Ceiling; Amber Top RCP Ring + Aim Arrow)
+const gimbalOuterGeo = new THREE.RingGeometry(0.042, 0.064, 18);
+const gimbalInnerGeo = new THREE.RingGeometry(0.026, 0.042, 18);
+const gimbalTopRingGeo = new THREE.RingGeometry(0.056, 0.088, 18);
+const gimbalTopCoreGeo = new THREE.CircleGeometry(0.056, 18);
+const gimbalArrowShape = new THREE.Shape();
+gimbalArrowShape.moveTo(0, 0.145); gimbalArrowShape.lineTo(-0.045, 0.088); gimbalArrowShape.lineTo(0.045, 0.088); gimbalArrowShape.closePath();
+const gimbalArrowGeo = new THREE.ShapeGeometry(gimbalArrowShape);
+
 function addRecessedGimbal(gx, gz, aimDir, specLabel, wattLabel) {
-  const outer = new THREE.Mesh(new THREE.RingGeometry(0.042, 0.064, 18), cobWhiteBaffleMat);
+  const outer = new THREE.Mesh(gimbalOuterGeo, cobWhiteBaffleMat);
   outer.rotation.x = Math.PI / 2;
-  outer.position.set(gx, WALL_FULL_H - 0.006, gz);
+  outer.position.set(gx, WALL_FULL_H - 0.004, gz);
+  const inner = new THREE.Mesh(gimbalInnerGeo, cobBaffleMat);
+  inner.rotation.x = Math.PI / 2;
+  inner.position.set(gx, WALL_FULL_H - 0.003, gz);
+  // Recessed barrel tucked UP inside ceiling cavity so only the flush tilted lens shows from below
   const pivot = new THREE.Group();
-  pivot.position.set(gx, WALL_FULL_H - 0.012, gz);
+  pivot.position.set(gx, WALL_FULL_H + 0.008, gz);
   const tilt = Math.PI / 6; // 30° art aim
   if (aimDir === 'S') pivot.rotation.x = -tilt;
   else if (aimDir === 'N') pivot.rotation.x = tilt;
   else if (aimDir === 'W') pivot.rotation.z = -tilt;
-  const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.032, 0.030, 0.042, 14), cobBaffleMat);
-  const lens = new THREE.Mesh(new THREE.CircleGeometry(0.026, 14), cobCore2700Mat);
+  const barrel = new THREE.Mesh(new THREE.CylinderGeometry(0.030, 0.028, 0.022, 14), cobBaffleMat);
+  const lens = new THREE.Mesh(new THREE.CircleGeometry(0.025, 14), cobCore2700Mat);
   lens.rotation.x = Math.PI / 2;
-  lens.position.set(0, -0.022, 0);
-  lens.userData.meta = {
+  lens.position.set(0, -0.012, 0);
+  // Top-only amber RCP badge + directional aim chevron for crisp 2D Blueprint / Dollhouse RCP readability
+  const topRing = new THREE.Mesh(gimbalTopRingGeo, rcpGimbalRingMat);
+  topRing.rotation.x = -Math.PI / 2;
+  topRing.position.set(gx, WALL_FULL_H + 0.004, gz);
+  const topCore = new THREE.Mesh(gimbalTopCoreGeo, cobCore2700Mat);
+  topCore.rotation.x = -Math.PI / 2;
+  topCore.position.set(gx, WALL_FULL_H + 0.005, gz);
+  const arrow = new THREE.Mesh(gimbalArrowGeo, rcpGimbalRingMat);
+  arrow.rotation.x = -Math.PI / 2; // shape +Y points North (-Z)
+  if (aimDir === 'S') arrow.rotation.z = Math.PI;
+  else if (aimDir === 'E') arrow.rotation.z = -Math.PI / 2;
+  else if (aimDir === 'W') arrow.rotation.z = Math.PI / 2;
+  arrow.position.set(gx, WALL_FULL_H + 0.005, gz);
+  const meta = {
     tag: `RECESSED ART GIMBAL · ${wattLabel}`,
-    title: `7W 36° Black-Baffle Art Gimbal (${wattLabel} · Hybec Default / Signify B2B Conditional)`,
-    desc: `${specLabel}. Matching single-brand Ø75–76mm cutout with 12W ambient COBs, <=65–75mm assembled depth, white outer bezel + black anti-glare inner baffle, CRI >=90, fixed wattage on dedicated Aqara T1 ON/OFF leg (zero Triac buzz).`,
-    meta: '6 Single-Brand 36° Gimbals Flat-Wide · ~₹1,450 trade ea'
+    title: `7W 36° Black-Baffle Art Gimbal (${wattLabel} · Brand-Agnostic Optical Spec)`,
+    desc: `${specLabel}. Matching single-brand cutout with 12W ambient COBs, <=60–65mm depth verified on sample, white outer bezel + black anti-glare inner baffle, CRI >=90, non-dimmable ON/OFF.`,
+    meta: '6 Single-Brand 36° Gimbals Flat-Wide · Brand Selection Separate'
   };
-  inspectables.push(lens);
+  lens.userData.meta = meta;
+  topCore.userData.meta = meta;
+  inspectables.push(lens, topCore);
   pivot.add(barrel, lens);
-  ceilingFixturesGroup.add(outer, pivot);
+  ceilingFixturesGroup.add(outer, inner, pivot, topRing, topCore, arrow);
 }
-addRecessedGimbal(1.38, 4.76, 'S',   'Drawing South (720mm off wall, 36° + ₹150 honeycomb) grazing framed Persian Wall Carpet (torch-test glass glare first)', '36D Honeycomb');
-addRecessedGimbal(2.22, 4.76, 'S',   'Drawing South (720mm off wall, 36° + ₹150 honeycomb) grazing framed Persian Wall Carpet (torch-test glass glare first)', '36D Honeycomb');
-addRecessedGimbal(7.43, 4.45, 'N',   'Living North (W3350,N670, 36° aim) highlighting North feature wall art (replaces deleted 3.1m wash & Linen loft driver)', '36D');
-addRecessedGimbal(8.33, 4.45, 'N',   'Living North (W4250,N670, 36° aim) highlighting North feature wall art (replaces deleted 3.1m wash & Linen loft driver)', '36D');
-addRecessedGimbal(7.18, 3.18, 'S',  'BR-02 Kabir South West (W1400,S600, 750mm spacing, 30° South aim away from fan blades; 850mm off SW COB)','36D 2700K');
-addRecessedGimbal(7.93, 3.18, 'S',  'BR-02 Kabir South East (W2150,S600, 750mm spacing, 30° South aim away from fan blades)','36D 2700K');
+addRecessedGimbal(1.38, 4.69, 'S',  'Drawing South (720mm off interior wall, 36° + honeycomb) centered on framed Persian Wall Carpet (torch-test glass glare first)', '36D Honeycomb');
+addRecessedGimbal(2.22, 4.69, 'S',  'Drawing South (720mm off interior wall, 36° + honeycomb) centered on framed Persian Wall Carpet (torch-test glass glare first)', '36D Honeycomb');
+addRecessedGimbal(6.60, 4.40, 'N',  'Living North (W2450, N550 dedicated art-wash line, 36° aim) centered symmetrically on 3,125mm feature wall (W3088)', '36D');
+addRecessedGimbal(7.88, 4.40, 'N',  'Living North (W3725, N550 dedicated art-wash line, 36° aim) centered symmetrically on 3,125mm feature wall (W3088)', '36D');
+addRecessedGimbal(6.98, 3.11, 'S',  'BR-02 Kabir South West (600mm off interior South wall, 750mm spacing, centered over 3D World Map, 30° South aim away from fan blades; plain manual switch leg)','36D 2700K');
+addRecessedGimbal(7.73, 3.11, 'S',  'BR-02 Kabir South East (600mm off interior South wall, 750mm spacing, centered over 3D World Map, 30° South aim away from fan blades; plain manual switch leg)','36D 2700K');
 
-// 3. Concealed Architectural Wash Lips (BR-03 ~7m East Palki Sheer & North Wall ONLY on 1× ELG-75-24A; Living 3.1m wash cut in dekho)
+// 3. Concealed Architectural Wash Lips (BR-03 ~7m East Palki Sheer & North Wall ONLY on single 75W 24V IP67 metal driver; Living 3.1m wash cut in dekho)
+const br03WashMeta = {
+  tag: 'BR-03 · ~7m CONCEALED EAST + NORTH WASH (2700K CRI >=90)',
+  title: '~7m 24V 2700K East Palki Sheer + North Wall Wash (16×16mm Aluminum Channel + Single 75W 24V IP67 Driver)',
+  desc: 'Concealed 2-wall wash on East full-wall sheer behind Palki (3.6m) + clean North wall (3.4m) ONLY (skips South-wall AC shadow & West wardrobe lofts). Single <5m 2.5 sq mm DC feed to the flat’s sole earth-bonded 75W 24V IP67 metal driver (~56% load) inside vented West loft. Zero hatches, zero loose floor lamps.',
+  meta: 'Primary Sacred Lighting · Sole 75W 24V IP67 Driver · Brand Selection Separate'
+};
 [
-  [3.32, 0.06, 13.94, 0.16], // BR-03 North masonry wall wash (3.4m)
-  [0.06, 3.46, 15.60, 1.89], // BR-03 East full-wall Palki sheer wash (3.6m; skips South AC & West wardrobe lofts)
+  [3.30, 0.055, 13.99, 0.16], // BR-03 North masonry wall wash (x: 12.34..15.64, clears West wardrobe 12.29)
+  [0.055, 3.48, 15.56, 1.90], // BR-03 East full-wall Palki sheer wash (z: 0.16..3.64)
 ].forEach(([w, d, cx, cz]) => {
-  addBox(ceilingFixturesGroup, w, 0.03, d, cx, WALL_FULL_H - 0.016, cz, washLipMat);
+  addBox(ceilingFixturesGroup, w, 0.026, d, cx, WALL_FULL_H - 0.015, cz, washLipMat, br03WashMeta);
 });
 
 // 4. Exact 3× Flush Daikin 4-Way Ceiling Cassettes (Drawing 2.08 TR, Living 2.08 TR, Dining 1.32 TR at exact hvac-b6 E2770)
 [
   [2.04, 2.85, 'Drawing Room', 'FSFXQ63ARV16 (2.08 TR)'],
   [5.60, 5.65, 'Living Spine', 'FSFXQ63ARV16 (2.08 TR)'],
-  [11.55, 5.65, 'Dining Room', 'FSFXQ40ARV16 (1.32 TR)'],
+  [11.56, 5.65, 'Dining Room', 'FSFXQ40ARV16 (1.32 TR)'],
 ].forEach(([cx, cz, room, model]) => {
-  const fascia = addBox(ceilingFixturesGroup, 0.95, 0.024, 0.95, cx, WALL_FULL_H - 0.014, cz, cassetteMat, {
+  addBox(ceilingFixturesGroup, 0.95, 0.024, 0.95, cx, WALL_FULL_H - 0.014, cz, cassetteMat, {
     tag: `DAIKIN VRV · 4-WAY CASSETTE (${room.toUpperCase()})`,
     title: `Daikin 4-Way Ceiling Cassette ${model}`,
     desc: 'Builder-installed centralized 10 HP Daikin VRV indoor unit flush in +300mm social false ceiling. Zero LED drivers sited near condensate drain pans.',
@@ -2608,11 +2704,11 @@ addRecessedGimbal(7.93, 3.18, 'S',  'BR-02 Kabir South East (W2150,S600, 750mm s
   });
 });
 
-// 5. Exact 3× BLDC Ceiling Fans at Real Off-Center Builder RCC Hooks (Verified on hvac-b6 & electrical-b6; Kitchen, Drawing, Living, Dining & BR-03 OMITTED)
+// 5. Exact 3× BLDC Ceiling Fans at Real Off-Center Builder RCC Hooks (Interior-Face Exact per hvac-b6 & electrical-b6; Kitchen, Drawing, Living, Dining & BR-03 OMITTED)
 [
-  [1.50, 9.48, 'Master Bedroom (Hook: W1500, S2120)'],
-  [8.50, 9.60, 'BR-01 Study / Guest (Hook: E1500, S2000)'],
-  [7.30, 2.28, 'BR-02 Kabir (Hook: W1515, S1500)'],
+  [1.57, 9.41, 'Master Bedroom (Hook: W1500, S2120)'],
+  [8.43, 9.53, 'BR-01 Study / Guest (Hook: E1500, S2000)'],
+  [7.365, 2.21, 'BR-02 Kabir (Hook: W1515, S1500)'],
 ].forEach(([fx, fz, room]) => {
   const hub = new THREE.Mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.14, 14), MAT.beigeWool);
   hub.position.set(fx, WALL_FULL_H - 0.08, fz);
@@ -2633,15 +2729,15 @@ addRecessedGimbal(7.93, 3.18, 'S',  'BR-02 Kabir South East (W2150,S600, 750mm s
   }
 });
 
-// 6. Drapery-Only Recessed Curtain Pelmets (Zero Pelmet LEDs; +100 mm Default Bedrooms Bare RCC; Zero BR-01 Overlap)
+// 6. Drapery-Only Recessed Curtain Pelmets (Zero Pelmet LEDs; Flush Inside Interior Wall Faces; Zero BR-01 Overlap)
 [
-  [2.10, 0.25, 2.50, 0.14, 'Drawing North W (250 mm Widened Drapery-Only Pelmet, 140 mm Batten, 2D p. 23)'],
-  [0.22, 2.75, 14.27, 5.25, 'Dining East SD (200–220 × 2,750 mm Extended South Drapery-Only Pelmet)'],
-  [1.90, 0.25, 2.95, 11.45, 'MBR South SD2 (250 × 100 mm Bare-RCC Manual Forest KS Pelmet; Paid East 6A C.P. Blank-Plated; Check SE AC)'],
-  [0.20, 0.80, 0.12, 7.97, 'MBR West W3 (200 × 800 mm Cutout; Inside-Reveal Cordless Blackout Roller)'],
-  [1.40, 0.20, 9.18, 11.48, 'BR-01 South W2 (200 × 1,400 mm Bare-RCC Pelmet; Flush w/ 2,585 mm Wardrobe = 3,985 mm, 0 mm Overlap)'],
-  [2.10, 0.22, 7.00, 0.12, 'BR-02 Kabir North W1 (+NEW 200–220 mm Bare-RCC Pelmet, +350–400 mm East Stack)'],
-  [0.25, 3.61, 15.64, 1.89, 'BR-03 East W1 (250 × 3,610 mm Full-Wall Bare-RCC Double-Track Sheer + 2700K Wash Pelmet)'],
+  [2.20, 0.25, 2.25, 0.195, 'Drawing North W (250 mm Widened Drapery-Only Pelmet, 140 mm Batten, 2D p. 23)'],
+  [0.22, 2.75, 14.22, 5.25, 'Dining East SD (200–220 × 2,750 mm Extended South Drapery-Only Pelmet)'],
+  [1.90, 0.25, 2.95, 11.405, 'MBR South SD2 (250 × 100 mm Bare-RCC Manual Forest KS Pelmet; Paid East 6A C.P. Blank-Plated; Check SE AC)'],
+  [0.20, 0.80, 0.17, 7.97, 'MBR West W3 (200 × 800 mm Cutout; Inside-Reveal Cordless Blackout Roller)'],
+  [1.40, 0.20, 9.18, 11.43, 'BR-01 South W2 (200 × 1,400 mm Bare-RCC Pelmet; Flush w/ 2,585 mm Wardrobe = 3,985 mm, 0 mm Overlap)'],
+  [2.10, 0.22, 6.98, 0.18, 'BR-02 Kabir North W1 (+NEW 200–220 mm Bare-RCC Pelmet, +350–400 mm East Stack)'],
+  [0.25, 3.60, 15.585, 1.89, 'BR-03 East W1 (250 × 3,600 mm Full-Wall Bare-RCC Double-Track Sheer + 2700K Wash Pelmet)'],
 ].forEach(([w, d, cx, cz, desc]) => {
   addBox(ceilingFixturesGroup, w, 0.04, d, cx, WALL_FULL_H - 0.02, cz, pelmetRecessMat, {
     tag: 'RECESSED CURTAIN PELMET · DRAPERY ONLY',
@@ -2651,14 +2747,14 @@ addRecessedGimbal(7.93, 3.18, 'S',  'BR-02 Kabir South East (W2150,S600, 750mm s
   });
 });
 
-// 7. 4× 150mm RCC Chandoya Hooks (4 ft × 4 ft / 1.22 × 1.22 m) above BR-03 Palki Sahib
-[[14.24, 1.24], [15.46, 1.24], [14.24, 2.46], [15.46, 2.46]].forEach(([hx, hz]) => {
+// 7. 4× 150mm RCC Chandoya Hooks (4 ft × 4 ft / 1.22 × 1.22 m) Centered Symmetrically Above BR-03 Palki Sahib (pkX=14.74, pkZ=1.85)
+[[14.13, 1.24], [15.35, 1.24], [14.13, 2.46], [15.35, 2.46]].forEach(([hx, hz]) => {
   const hook = new THREE.Mesh(new THREE.TorusGeometry(0.026, 0.006, 8, 14), MAT.brass);
   hook.position.set(hx, WALL_FULL_H - 0.03, hz);
   hook.userData.meta = {
     tag: 'BR-03 · SACRED CHANDOYA ANCHORS',
     title: '4× 150mm RCC Slab Chandoya Hooks (4 ft × 4 ft Square)',
-    desc: 'Anchored directly into RCC structural slab around Palki Sahib footprint, short ties (4–6 in) recommended so total hem drop stays <=400mm (no Palki ceiling gimbal). Verify Day-1 clearance against ceiling smoke detector (SD at ~E1425, N1180 per hvac-b6); fire sprinkler sits safely on South wall.',
+    desc: 'Anchored directly into RCC structural slab centered above Palki Sahib footprint, short ties (4–6 in) recommended so total hem drop stays <=400mm (no Palki ceiling gimbal). Verify Day-1 clearance against ceiling smoke detector (SD at ~E1425, N1160 per hvac-b6); fire sprinkler sits safely on South wall.',
     meta: 'Included in Homz ₹37k Ceiling Swap'
   };
   inspectables.push(hook);
@@ -3723,12 +3819,14 @@ function enterWalkMode(startPos = null, lookAtPos = null) {
   const wasWalking = walkMode;
   if (!wasWalking) preWalkWallMode = currentWallMode;
   walkMode = true;
+  if (isOrtho2D) setOrtho2D(false);
   camAnim = null;
   walkGlide = null;
   walkScrollVel = 0;
   walkVel.set(0, 0, 0);
   stopAutoTour();
   controls.enabled = false;
+  orthoControls.enabled = false;
   setWallMode('full');
   ceilingSlabsGroup.visible = true;
   ceilingFixturesGroup.visible = true;
@@ -3835,6 +3933,20 @@ function exitWalkMode(returnToOverview = false) {
   }
 }
 
+function setOrtho2D(enable) {
+  isOrtho2D = enable;
+  controls.enabled = !walkMode && !enable;
+  orthoControls.enabled = !walkMode && enable;
+  if (enable) {
+    camAnim = null;
+    orthoCam.position.set(7.95, 26.0, 6.55);
+    orthoControls.target.set(7.95, 0.0, 6.55);
+    orthoCam.zoom = 1.05;
+    orthoCam.updateProjectionMatrix();
+    orthoControls.update();
+  }
+}
+
 function animateCamera(p1, t1) {
   camAnim = {
     t: 0,
@@ -3852,7 +3964,8 @@ function flyTo(preset) {
       if (preset.id === 'plan2d') {
         currentPreset = preset;
         setWallMode('low');
-        animateCamera(new THREE.Vector3(...preset.cam), new THREE.Vector3(...preset.tgt));
+        setOrtho2D(true);
+        document.querySelectorAll('.room-btn').forEach(b => b.classList.toggle('active', b.dataset.id === preset.id));
       }
       return;
     }
@@ -3864,10 +3977,16 @@ function flyTo(preset) {
     return;
   }
   currentPreset = preset;
-  animateCamera(new THREE.Vector3(...preset.cam), new THREE.Vector3(...preset.tgt));
   document.querySelectorAll('.room-btn').forEach(b => b.classList.toggle('active', b.dataset.id === preset.id));
-  if (preset.id === 'plan2d') setWallMode('low');
-  else if (currentWallMode === 'low') setWallMode('cut');
+  if (preset.id === 'plan2d') {
+    setWallMode('low');
+    setOrtho2D(true);
+  } else {
+    if (isOrtho2D) setOrtho2D(false);
+    const wantRcpWalls = document.getElementById('chk-ceiling').checked ? 'full' : 'cut';
+    if (currentWallMode === 'low' || (wantRcpWalls === 'full' && currentWallMode !== 'full')) setWallMode(wantRcpWalls);
+    animateCamera(new THREE.Vector3(...preset.cam), new THREE.Vector3(...preset.tgt));
+  }
 }
 
 const roomBtnsEl = document.getElementById('room-buttons');
@@ -3911,6 +4030,12 @@ const zoomReadout = document.getElementById('zoom-readout');
 
 function zoomToDistance(newDist) {
   if (walkMode) return;
+  if (isOrtho2D) {
+    const z = Math.min(4.5, Math.max(0.65, 22 / Math.max(1.4, newDist)));
+    orthoCam.zoom = z;
+    orthoCam.updateProjectionMatrix();
+    return;
+  }
   const clamped = Math.min(26, Math.max(1.4, newDist));
   const dir = camera.position.clone().sub(controls.target);
   if (dir.lengthSq() < 0.0001) dir.set(0, 1, 1);
@@ -3918,10 +4043,21 @@ function zoomToDistance(newDist) {
   animateCamera(controls.target.clone().add(dir), controls.target);
 }
 
-document.getElementById('btn-zoom-in').onclick = () => zoomToDistance(camera.position.distanceTo(controls.target) * 0.72);
-document.getElementById('btn-zoom-out').onclick = () => zoomToDistance(camera.position.distanceTo(controls.target) * 1.38);
+document.getElementById('btn-zoom-in').onclick = () => {
+  if (isOrtho2D) { orthoCam.zoom = Math.min(4.5, orthoCam.zoom * 1.32); orthoCam.updateProjectionMatrix(); return; }
+  zoomToDistance(camera.position.distanceTo(controls.target) * 0.72);
+};
+document.getElementById('btn-zoom-out').onclick = () => {
+  if (isOrtho2D) { orthoCam.zoom = Math.max(0.65, orthoCam.zoom / 1.32); orthoCam.updateProjectionMatrix(); return; }
+  zoomToDistance(camera.position.distanceTo(controls.target) * 1.38);
+};
 zoomSlider.addEventListener('input', () => {
   if (walkMode) return;
+  if (isOrtho2D) {
+    orthoCam.zoom = Math.min(4.5, Math.max(0.65, 22 / parseFloat(zoomSlider.value)));
+    orthoCam.updateProjectionMatrix();
+    return;
+  }
   camAnim = null;
   const dist = parseFloat(zoomSlider.value);
   const dir = camera.position.clone().sub(controls.target).normalize();
@@ -4255,6 +4391,7 @@ function setLighting(isNight) {
   skyDomeMat.needsUpdate = true;
   cobCore2700Mat.emissiveIntensity = isNight ? 2.25 : 0.08;
   cobCore3000Mat.emissiveIntensity = isNight ? 2.15 : 0.08;
+  underCabGlowMat.emissiveIntensity = isNight ? 1.95 : 0.12;
   washLipMat.emissiveIntensity = isNight ? 1.85 : 0.06;
   MAT.lampShade.emissiveIntensity = isNight ? 1.35 : 0.0;
   applyLightingIntensities();
@@ -4263,12 +4400,22 @@ setLighting(true);
 document.getElementById('mode-day').onclick = () => setLighting(false);
 document.getElementById('mode-night').onclick = () => setLighting(true);
 
+let preRcpWallMode = 'cut';
 document.getElementById('chk-furn').onchange = e => furnGroup.visible = e.target.checked;
 document.getElementById('chk-decor').onchange = e => decorGroup.visible = e.target.checked;
 document.getElementById('chk-curtains').onchange = e => curtainGroup.visible = e.target.checked;
 document.getElementById('chk-labels').onchange = e => { if (!walkMode) labelsLayer.style.display = e.target.checked ? 'block' : 'none'; };
 document.getElementById('chk-paths').onchange = e => pathGroup.visible = e.target.checked;
-document.getElementById('chk-ceiling').onchange = e => { if (!walkMode) ceilingFixturesGroup.visible = e.target.checked; };
+document.getElementById('chk-ceiling').onchange = e => {
+  if (!walkMode) {
+    const show = e.target.checked;
+    ceilingFixturesGroup.visible = show;
+    if (!isOrtho2D) {
+      if (show && currentWallMode === 'cut') { preRcpWallMode = currentWallMode; setWallMode('full'); }
+      else if (!show && currentWallMode === 'full' && preRcpWallMode === 'cut') setWallMode('cut');
+    }
+  }
+};
 document.getElementById('chk-grilles').onchange = e => grilleGroup.visible = e.target.checked;
 
 const hud = document.getElementById('hud');
@@ -4358,7 +4505,7 @@ renderer.domElement.addEventListener('pointermove', e => {
   if (e.pointerType === 'touch') return;
   mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
   mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
-  raycaster.setFromCamera(mouse, camera);
+  raycaster.setFromCamera(mouse, getActiveCamera());
 
   // Wall occlusion (solid walls always block; non-slider glass blocks)
   const wHits = raycaster.intersectObjects(wallMeshes, false).filter(h => !h.object.userData.isGlass);
@@ -4418,7 +4565,7 @@ renderer.domElement.addEventListener('pointerup', e => {
   if (Math.hypot(e.clientX - pointerDown.x, e.clientY - pointerDown.y) > 7) return;
   mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
   mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
-  raycaster.setFromCamera(mouse, camera);
+  raycaster.setFromCamera(mouse, getActiveCamera());
 
   if (walkMode) {
     const wHits = raycaster.intersectObjects(wallMeshes, false).filter(h => !h.object.userData.isGlass);
@@ -4463,7 +4610,7 @@ renderer.domElement.addEventListener('pointerup', e => {
 renderer.domElement.addEventListener('dblclick', e => {
   mouse.x = (e.clientX / window.innerWidth) * 2 - 1;
   mouse.y = -(e.clientY / window.innerHeight) * 2 + 1;
-  raycaster.setFromCamera(mouse, camera);
+  raycaster.setFromCamera(mouse, getActiveCamera());
 
   if (!walkMode) {
     const fHits = raycaster.intersectObjects(floorMeshes, false);
@@ -4735,6 +4882,12 @@ function animate() {
     needle.style.transform = `rotate(${(walkYaw * 180 / Math.PI).toFixed(1)}deg)`;
     updatePortals();
     if (mmVisible) drawMinimap();
+  } else if (isOrtho2D) {
+    orthoControls.update();
+    const effDist = Math.min(26, Math.max(1.4, 22 / orthoCam.zoom));
+    if (document.activeElement !== zoomSlider) zoomSlider.value = effDist.toFixed(1);
+    zoomReadout.textContent = `2D ${orthoCam.zoom.toFixed(1)}×`;
+    needle.style.transform = 'rotate(0deg)';
   } else {
     if (camAnim) {
       camAnim.t = Math.min(1, camAnim.t + 0.055);
@@ -4753,9 +4906,10 @@ function animate() {
     needle.style.transform = `rotate(${(az * 180 / Math.PI).toFixed(1)}deg)`;
   }
 
+  const activeCam = getActiveCamera();
   if (!walkMode && labelsLayer.style.display !== 'none') {
     labelEls.forEach(({ el, pos }) => {
-      const v = pos.clone().project(camera);
+      const v = pos.clone().project(activeCam);
       if (v.z > 1) { el.style.opacity = '0'; el.style.pointerEvents = 'none'; return; }
       const x = (v.x * 0.5 + 0.5) * window.innerWidth;
       const y = (-v.y * 0.5 + 0.5) * window.innerHeight;
@@ -4765,13 +4919,14 @@ function animate() {
       el.style.pointerEvents = 'auto';
     });
   }
-  renderer.render(scene, camera);
+  renderer.render(scene, activeCam);
 }
 animate();
 
 window.addEventListener('resize', () => {
   camera.aspect = window.innerWidth / window.innerHeight;
   camera.updateProjectionMatrix();
+  syncOrthoFrustum();
   renderer.setSize(window.innerWidth, window.innerHeight);
 });
 </script>
