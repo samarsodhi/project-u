@@ -4,12 +4,12 @@ aliases: [rooms-br02, br-02, kabirs-room, u-br02]
 tags: [u-setup, rooms, kids-room, study]
 status: evergreen
 created: 2026-10-10
-updated: 2026-12-08
+updated: 2026-12-25
 ---
 
 [[index|← Back to Home Overview]]
 
-# Kabir's Room (Study & Play — 13'0" × 11'11")
+# Kabir's Room (Study & Play — 13'1" × 12'0")
 
 Dedicated study, reading, and creative play space for Kabir (age 6, Grade 1 at Keystone). Features ergonomic growth furniture (manual crank desk, non-rolling study chair), child-safe low daybed with guest trundle, and the South wall 3D wooden world map above the daybed.
 

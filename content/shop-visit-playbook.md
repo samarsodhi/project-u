@@ -97,7 +97,7 @@ Note: Will buy 1x 12W + 1x 7W physical sample first to verify cutout, height & 3
 * **Checks:** Mechanical rotary oven dials, written **free Floor-42 delivery** + B3 fridge uncrating (`720 mm` doors-off clears `800 mm` lift), `18–21 mbar` Piped Natural Gas (PNG) jets. Skip store warranties (Bosch Care only) & LG RO AMC.
 
 ### 2C. [[cabinetry-woodwork|Wardrobe & Foyer Solid Hardware]] (`Online Direct` · **`~₹39k`** · Order Before Homz Fit-Out)
-* **Spruce & Pop (`~₹35k`):** `Claro` solid brass in Satin Brass / Smoked Bronze / Warm Gold physical vapor deposition (PVD) (`11×` 256 mm door pulls, `4×` 128 mm drawer pulls, `5×` 28 mm MBR/vanity knobs across MBR, BR-01, BR-03 & Lobby Vanity) + `4× Skye Sparrow` foyer hooks.
+* **Spruce & Pop (`~₹35k`):** `Claro` solid brass in Satin Brass / Smoked Bronze / Warm Gold physical vapor deposition (PVD) (`12×` 256 mm door pulls [`MBR 4 + BR-01 4 + BR-03 4`], `5×` 28 mm MBR/vanity knobs; `128 mm` drawer pulls optional since MBR & BR-01 use included BG G-profile drawers) + `4× Skye Sparrow` foyer hooks.
 * **Mantara (`~₹3.9k`):** `6×` `W-0024` solid beech elephant knobs for Kabir's room (`BR-02`).
 
 ### 2D. Long-Lead Loose Furniture, Rugs & Direct-to-Consumer (D2C) Orders (`8–12 wk` Lead · Jan–Feb Booking)
@@ -120,7 +120,7 @@ Note: Will buy 1x 12W + 1x 7W physical sample first to verify cutout, height & 3
 * **15%** [San Marco / Novacolor (Banjara Hills)](https://maps.google.com/?q=Novacolor+San+Marco+Banjara+Hills+Hyderabad): Unconstrained Italian `CalceCruda` tier (`₹62k–₹78k` Tier 2).
 * **Checks:** Run a `2 m` straightedge under torchlight across Living North before opting into limewash; approve a **`2 ft × 2 ft` cured (`12–24 hr`), dead-flat sealed sample board** first. Never say "texture paint"; mandate quartz-grip mineral primer (not `Decoprime`).
 
-### 3B. [[curtains-paint-finishes|Curtains, Cordless Rollers & Continuous Tracks]] (`7` Habitable Openings · **`₹1.00L–₹1.30L`** Tier 1 / **`₹2.3L–₹2.8L`** Tier 2)
+### 3B. [[curtains-paint-finishes|Curtains, Cordless Rollers & Continuous Tracks]] (`9` Glazed Openings: `7` Habitable + Kitchen + Utility · **`₹1.00L–₹1.30L`** Tier 1 / **`₹2.3L–₹2.8L`** Tier 2)
 * **Scope:** `5×` double-layer `2.0×–2.2×` 2-finger Euro-pleat drapery sets (`D'Décor`/`Sarom` Blue Wool 6+ dim-out/blackout + weighted voile sheers) + `2×` cordless blackout cassette rollers (`MBR W3`, `BR-02 W1`) + continuous `MAC`/`Marvel` or `Forest KS` tracks (`+₹6k` on `SD`/`SD2`).
 * **45%** [Darpan Furnishings (Gachibowli ORR, 10m)](https://maps.google.com/?q=Darpan+Furnishings+Gachibowli+Hyderabad) / [Rd 12](https://maps.google.com/?q=Darpan+Furnishings+Rd+12+Banjara+Hills+Hyderabad): Closest flagship, curated swatch wall, doorstep measure & install.
 * **40%** [Bhavani Furnishings (Domalguda)](https://maps.google.com/?q=Bhavani+Furnishings+Domalguda+Hyderabad): Designer-trade wholesale (15%–25% sharper on `D'Décor`/`Sarom` + tracks); pit against Darpan.

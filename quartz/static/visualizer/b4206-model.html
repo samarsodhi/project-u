@@ -1611,7 +1611,7 @@ ct2Base.position.set(1.74, 0.15, 2.82); furnGroup.add(ct2Base);
 // Recessed cleanly inside CP Teak frame (zero side-edge texture smearing!)
 const carpetMeta = {
   tag: 'DRAWING · SOUTH WALL ART (EXACT 1.52:1)', title: 'Owned Framed Persian Pictorial Wall Carpet (184×121cm)',
-  desc: 'Mounted on Drawing South wall above the entry bench, flanked by the SW floor vase and South-East foyer hooks (exact 1.52:1 aspect). 5mm archival breathing spacer + Z-bar aluminum French cleat + 2× 7W MODCOB 36D recessed honeycomb gimbals (720mm off South wall, 30° aim, zero track).',
+  desc: 'Mounted on Drawing South wall above the entry bench, flanked by the SW floor vase and South-East foyer hooks (exact 1.52:1 aspect). 5mm archival breathing spacer + Z-bar aluminum French cleat + 2× 7W 36° recessed honeycomb gimbals (Hybec Pro / Philips MODCOB) (720mm off South wall, 30° aim, zero track).',
   meta: 'Drawing Room South Wall · Protected from UV'
 };
 addBox(decorGroup, 1.96, 1.33, 0.048, 1.80, 1.52, 5.385, MAT.cpTeak, carpetMeta);
@@ -1625,7 +1625,7 @@ inspectables.push(carpetPlane); decorGroup.add(carpetPlane);
 addBox(furnGroup, 1.54, 0.56, 0.45, 4.93, 2.16, 2.78, MAT.beigeWool, {
   tag: 'LINEN STORE · HOMZ OVERHEAD LOFT (DOCKET P. 5)', title: 'Homz Linen Store Overhead Storage Loft (3163 SI Beige Wool)',
   desc: 'Full-width overhead storage loft in 3163 SI Beige Wool with Essential 5133 SD linen interior behind the geometric-grooved hidden door.',
-  meta: 'Linen Store: 1550 × 1300 mm · Homz ₹18L Scope'
+  meta: 'Linen Store: 1550 × 1300 mm · Homz ₹20.89L Scope'
 });
 const netShelfMeta = {
   tag: 'LINEN STORE · WHOLE-HOME WI-FI & DC-UPS', title: 'Owned GL.iNet Flint 2 (GL-MT6000) + Mean Well DRC-100A DC-UPS',
@@ -1760,7 +1760,7 @@ addBox(furnGroup, 0.40, 0.22, 0.40, 10.24, 0.12, 3.45, MAT.offWhite, {
 addDomeMirror(10.03, 1.62, 3.15, 0.66, 1.08, 'x', {
   tag: 'LOBBY · DOME MIRROR', title: 'Saint-Gobain SGG Mirasafe 5mm Copper-Free Arch Mirror + 24V COB Halo',
   desc: '3000K dot-free CRI 95+ COB halo in aluminum channel powered by potted Mean Well LPV-60-24 Class-II driver on neutral-cure alkoxy silicone.',
-  meta: 'Mirror in Homz ₹18L scope + ₹3,600 24V COB Halo'
+  meta: 'Mirror in Homz ₹20.89L scope + ₹3,600 24V COB Halo'
 });
 
 // East Sit-Out Balcony (Seating + Wind-Ballasted Planter + Sonos Move 2 Portable Stereo Speaker)
@@ -1872,7 +1872,7 @@ addBox(furnGroup, 1.05, 0.64, 0.32, 13.55, 1.60, 11.35, MAT.flutedGlass);
 [13.025, 13.55, 14.075].forEach(fx => addBox(furnGroup, 0.03, 0.66, 0.35, fx, 1.60, 11.35, MAT.goldProfile));
 [1.49, 1.71].forEach(sy => addBox(furnGroup, 1.00, 0.022, 0.28, 13.55, sy, 11.36, MAT.internalLinen));
 
-// East Wall (Kitchen-A, Docket p. 12): 2× 300mm Domino Hobs + 60mm Granite Bridge (660mm total) + Faber 90cm BLDC Chimney
+// East Wall (Kitchen-A, Docket p. 10): 2× 300mm Domino Hobs + 150mm Quartz Bridge (750mm total) + Bosch 90cm BLDC Chimney
 addBox(furnGroup, 0.64, 0.76, 1.75, 13.98, 0.46, 10.05, MAT.brownSugar);
 addBox(furnGroup, 0.04, 0.08, 1.75, 13.67, 0.04, 10.05, MAT.goldProfile); // East Gold PVC skirting
 addBox(furnGroup, 0.02, 0.026, 1.75, 13.655, 0.81, 10.05, MAT.goldProfile); // East Gold Gola top rail
@@ -1880,8 +1880,8 @@ addBox(furnGroup, 0.02, 0.024, 1.75, 13.655, 0.46, 10.05, MAT.goldProfile); // E
 addBox(furnGroup, 0.66, 0.04, 1.78, 13.98, 0.86, 10.05, MAT.graniteIvory);
 addBox(decorGroup, 0.02, 0.62, 1.75, 14.31, 1.19, 10.05, MAT.kitchenBacksplash);
 const dominoMeta = {
-  tag: 'KITCHEN EAST · LOCKED HOB EXCEPTION (660–670mm SPAN)', title: 'Häfele Domino Pair: Altius FS 230 (30cm Gas) + Bella/Nero 30 (30cm Induction)',
-  desc: 'Two 300×520mm domino hobs separated by a 60mm solid granite structural bridge (660mm total span; 115mm overhang per side under 900mm chimney). Dedicated 16A induction line + 50mm BGL PNG ventilation grommets.',
+  tag: 'KITCHEN EAST · LOCKED HOB EXCEPTION (750mm SPAN)', title: 'Häfele Domino Pair: Altius FS 230 (30cm Gas) + Bella/Nero 30 (30cm Induction)',
+  desc: 'Two 300×520mm domino hobs separated by a 150mm continuous 20mm quartz structural bridge (750mm total span per 2D p. 10; 75mm overhang per side under 900mm chimney). Dedicated 16A induction line + 50mm BGL PNG ventilation grommets.',
   meta: 'Locked Owner Exception · ₹53,000 Pair · 2× Tandem Drawers Below'
 };
 addBox(furnGroup, 0.52, 0.03, 0.30, 13.96, 0.89, 9.87, MAT.darkMetal, dominoMeta);  // 30cm Gas Domino
@@ -1902,9 +1902,9 @@ addBox(decorGroup, 0.06, 0.065, 0.24, 14.35, 2.24, 8.64, MAT.steel, {
 });
 
 // Utility + Service Balcony (Docket p. 15 + Side-by-Side Bosch Laundry + Over-Sink Cabinet)
-addBox(furnGroup, 0.56, 1.64, 0.52, 15.05, 0.90, 9.65, MAT.taupeGloss, {
-  tag: 'UTILITY · DOCKET P. 15', title: 'Utility Janitor Tall Unit (158 LU) + Side-by-Side Bosch Laundry',
-  desc: 'Tall janitor storage cabinet with Gold PVC skirting beside Kitchen door + open West wall above side-by-side Bosch Serie 6 10kg washer & Serie 4 10kg heat-pump dryer + South service sink with over-sink wall cabinet.',
+addBox(furnGroup, 0.50, 2.16, 0.48, 15.05, 1.08, 9.65, MAT.taupeGloss, {
+  tag: 'UTILITY · JANITOR 500×2,160mm (24-DEC)', title: 'Utility Janitor Tall Unit (500×450–480×2,160mm, 158 LU)',
+  desc: 'Tall janitor storage cabinet (reduced to 500mm wide on 24-Dec for plumbing clearance) with Gold PVC skirting beside Kitchen door + open West wall above side-by-side Bosch Serie 6 10kg washer & Serie 4 10kg heat-pump dryer + South service sink (open wall above; over-sink cabinet dropped 17-Dec).',
   meta: 'Utility Width: 1500 mm · White uPVC Enclosure'
 });
 addBox(furnGroup, 0.56, 0.08, 0.52, 15.05, 0.04, 9.65, MAT.goldProfile); // Utility Tall Cabinet Gold PVC skirting
@@ -1926,11 +1926,7 @@ addBox(furnGroup, 0.55, 0.05, 0.62, 15.05, 0.84, 11.50, MAT.graniteBlack, {
   desc: 'Heavy-duty utility scrub sink beside side-by-side Bosch laundry; P-SHAFT-74 metered feed tested for Zoloto Art. 1040B forged brass PRV if line pressure >4.5 bar.',
   meta: '3–5mm underside capillary drip groove · DZR brass stopcocks'
 });
-addBox(furnGroup, 0.35, 0.58, 0.62, 15.15, 1.89, 11.50, MAT.taupeGloss, {
-  tag: 'UTILITY · OVER-SINK CABINET (158 LU)', title: 'Utility Over-Sink Wall Cabinet (1,600–2,180 mm AFF)',
-  desc: '18mm Century Club Prime BWP + 158 LU Taupe glossy laminate + SS 304 soft-close hinges mounted directly above the South service scrub sink (top flush at 2,180 mm AFF; clears high-arch swivel tap).',
-  meta: 'Over-Sink Storage · Zero Wall Cabinets Above Washer/Dryer'
-});
+// Over-sink wall cabinet dropped 17-Dec-2026 (open-to-sky + shaft door above Utility South scrub sink)
 addBox(furnGroup, 0.50, 1.45, 0.92, 15.25, 0.72, 6.92, MAT.steel, {
   tag: 'SERVICE BALCONY · HVAC', title: 'Daikin 10 HP VRV Outdoor Unit (ODU)',
   desc: 'Drives 10.76 TR across 7 indoor units.',
@@ -1995,7 +1991,7 @@ addBox(furnGroup, 1.96, 0.03, 0.03, 1.12, 0.46, 10.93, MAT.goldProfile); // Gold
 addBox(furnGroup, 1.96, 0.012, 0.012, 1.12, 1.90, 10.935, MAT.seamDark); // Loft horizontal datum seam
 [0.63, 1.12, 1.61].forEach(sx => addBox(furnGroup, 0.012, 2.45, 0.012, sx, 1.225, 10.935, MAT.seamDark));
 [0.57, 0.69, 1.55, 1.67].forEach(px => addBox(furnGroup, 0.016, 0.28, 0.025, px, 1.08, 10.925, MAT.brass)); // 4× 256mm CC Claro Satin Brass mid pulls
-[0.63, 1.61].forEach(px => addBox(furnGroup, 0.165, 0.016, 0.025, px, 0.24, 10.925, MAT.brass)); // 2× 128mm CC Claro Satin Brass bottom drawer pulls
+// MBR bottom drawers use included Homz Brushed Gold G-profile rail (line above); no 128mm Claro pulls
 
 // MOVED PER OWNER: NE DRESSING NOOK BEHIND DOOR (x: 4.08..5.78, z: 7.52..8.95)
 // Dresser console (3 drawers) + Backlit Dome Mirror + Brushed-Gold Brown-Tinted Glass Cabinet on East wall of NE Nook!
@@ -2216,7 +2212,7 @@ addBox(decorGroup, 0.04, 0.035, 0.22, pkX - 0.18, 0.76, pkZ + 0.04, MAT.bedLinen
 // 24V CRI 90+ 2700K ~7m Concealed East Palki Sheer + North Wall Wash (Mean Well ELG-75-24A in West Loft, zero hatches)
 addBox(decorGroup, 3.32, 0.028, 0.045, 13.94, 2.66, 0.16, MAT.goldProfile, {
   tag: 'BR-03 · ~7m CONCEALED EAST + NORTH WASH (2700K CRI 90+)', title: '~7m 24V 2700K East Palki Sheer + North Wall Wash + Mean Well ELG-75-24A (West Loft)',
-  desc: 'Concealed 2-wall wash on East full-wall sheer behind Palki (3.6m) + clean North wall (3.4m) ONLY (skips South-wall Daikin AC shadow & West wardrobe lofts; Philips LS170S LED8 927 or shelf-stocked Hybec 24V 2700K CRI 90+ COB in 16×16mm anodized channel). Single <5m 2.5 sq mm DC feed to the flat’s sole earth-bonded ELG-75-24A (56% load) inside vented West loft. Paired with 4× 12W MODCOB 55D 3000K COBs (~220–245 lux Paath reading) + 7W MODCOB 24D Palki gimbal; zero loose/floor lamps.',
+  desc: 'Concealed 2-wall wash on East full-wall sheer behind Palki (3.6m) + clean North wall (3.4m) ONLY (skips South-wall Daikin AC shadow & West wardrobe lofts; Philips LS170S LED8 927 or shelf-stocked Hybec 24V 2700K CRI 90+ COB in 16×16mm anodized channel). Single <5m 2.5 sq mm DC feed to the flat’s sole earth-bonded ELG-75-24A (56% load) inside vented West loft. Paired with 4× 12W 50°–60° 3000K COBs (~220–245 lux Paath reading) + 7W 24° Palki gimbal (Hybec Pro / Philips MODCOB); zero loose/floor lamps.',
   meta: 'Primary Sacred Lighting · Sole ELG-75-24A · Zero Hatches'
 });
 // 18" (457mm Ø) Circular Handcrafted Solid Brass Ik Onkar Medallion on North sacred wall (Upright CircleGeometry UV fix!)
@@ -2292,7 +2288,7 @@ function addBathSet(cx, cz, isMaster, bathName, winPos) {
     tag: `${bathName} · FALSE CEILING GEYSER (15L HORIZONTAL LHS)`,
     title: 'A. O. Smith Elegance Slim 15L Horizontal LHS (HAS-X1-015)',
     desc: 'Locked Horizontal + Left-Hand Side (LHS) piping orientation above false ceiling (338–355mm slim profile), Blue Diamond glass-lined tank, mechanical thermostat capped at 50°C, factory MFV with clamped 10mm vinyl drain tube.',
-    meta: 'Budget: ₹11,999–₹12,600 · BEE 5★ · 600×600mm Access Hatch'
+    meta: 'Budget: ₹11,999–₹12,600 · BEE 5★ · Removable PVC Grid Panel'
   } : {
     tag: `${bathName} · FALSE CEILING GEYSER (10L HORIZONTAL LHS)`,
     title: 'A. O. Smith Elegance Slim Neo 10L Horizontal LHS (HAS-X1-010)',
@@ -2380,7 +2376,7 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
 // Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (48× 12W Deep COBs)
 // Locked False Ceiling Spec (dekho): 48× Unified 3000K 12W Wide-Beam COBs (1-piece Hybec Pro / Philips MODCOB, 50°–60°, Ø75mm) · 7× 7W Gimbals · 2× 15W Surface Utility + 2× 9W 3000K Balcony · Washrooms Builder PVC Grid Untouched for Lighting (Removable for Overhead Geysers) · 3× BLDC Fans at Off-Center hvac-b6 Hooks (MBR, BR-01, BR-02; Kitchen, Drawing, Living, Dining & BR-03 Omitted) · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · +100mm Default Bedrooms · 3× Shelly Dimmer Gen3 (+1 Spare)
 const eveningPoints = [
-  [2.05, 2.45, 2.50, 0xFFE2BA, 2.75, 7.8],    // Drawing Room 6× 12W MODCOB 55D 3000K COBs (2 Legs) + 2700K Velar Arc
+  [2.05, 2.45, 2.50, 0xFFE2BA, 2.75, 7.8],    // Drawing Room 6× 12W 50°–60° 3000K COBs (2 Legs) + 2700K Velar Arc
   [1.80, 2.05, 4.76, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 7W MODCOB 36D Honeycomb Gimbals on Persian Carpet
   [0.60, 2.02, 4.90, 0xFFB460, 1.85, 4.8],    // Drawing SW Corner Pierced Brass Pendant (Aqara T1 ON/OFF, 4–5W 2700K filament)
   [7.38, 2.25, 4.35, 0xFFC278, 2.05, 5.4],    // Living North 2× 7W MODCOB 36D Art Gimbals (replaces deleted 3.1m wash)

@@ -4,7 +4,7 @@ aliases: [u-setup-audio, audio-setup, audio, u-audio]
 tags: [u-setup, audio, av, tv]
 status: evergreen
 created: 2026-10-10
-updated: 2026-11-07
+updated: 2026-12-25
 ---
 
 [[index|← Back to Home Overview]]
@@ -29,6 +29,6 @@ Master technical specification for whole-home wireless audio and entertainment: 
 ---
 
 ## Architectural & Site Integration Requirements
-* **Homz Drawing TV Unit Coordination (West Wall):** Drop the faux-marble `4929 LU` panel and black accent boxes. Finish West TV wall (left of Main Door `MD`) in `Morning Glory (0765)` mineral limewash to kill North window sidelight reflections. Mount monolithic floating credenza (`424 1D Cinnamon Hickory`, 18mm BWP marine ply) on M10 expansion French cleats at 200–220mm FFL. Run a 50mm smooth-bore internal PVC conduit from TV bracket to cabinet interior.
+* **Homz Drawing TV Unit Coordination (West Wall):** Drop the faux-marble `4929 LU` panel and black accent boxes. Finish West TV wall (left of Main Door `MD`) in `Royale Glitz Ultra Matt (0765)` (optional mineral limewash) to kill North window sidelight reflections. Mount monolithic floating credenza (`424 1D Cinnamon Hickory`, `2,300 mm` unbroken top) on M10 expansion French cleats at `345 mm` FFL (`220–250 mm` if `E.P.` clears). Run a 50mm smooth-bore internal PVC conduit from TV bracket to cabinet interior.
 * **Atmos Acoustic Envelope:** Mount the 65" Sony TV with $\ge 150\text{ mm}$ clear vertical gap above the console deck. Isolate the Sonos Arc Ultra ($1,178\text{ mm}$ wide) on the front deck with zero decorative clutter so upward Sound Motion Atmos channels stay 100% unobstructed.
 * **Sacred Room Silence (BR-03 Gurudwara):** Strictly zero speakers, microphones, or audio electronics in BR-03. Reverent acoustic silence maintained throughout.

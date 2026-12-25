@@ -4,7 +4,7 @@ aliases: [rooms-br01, br-01, study-guest, wfh-study, u-br01]
 tags: [u-setup, rooms, study, guest-room]
 status: evergreen
 created: 2026-10-10
-updated: 2026-12-20
+updated: 2026-12-25
 ---
 
 [[index|← Back to Home Overview]]
@@ -38,7 +38,7 @@ Configured layout: NE entrance door, SW washroom door, West wall sofa-bed, East 
 
 * **Executive Workspace (East Wall, Samar Sits Facing North):** Standing desk positioned against the East wall with Samar seated south of it facing North toward the entrance door. This command orientation provides direct visual control over entry without camera exposure to bed areas. Dual-layer drapery (sheer + blackout) on the South window stops midday screen reflection.
 * **Guest Sleeping Zone (West Wall):** Custom Seasoned CP Teak Pull-Out Sofa-Bed (or Gulmohar Lane Berlin Sofa Cum Bed, 188 cm wide) placed flush along the solid West wall north of the SW washroom doorway. Fits cleanly within the 261 cm stretch from the NW corner to the bath opening. Expanding to 193 cm bed mode leaves 215 cm of walk clearance to the East wall.
-* **Bookshelf Library (South Wall, Left / Next to Window):** Fluted `424 1D Cinnamon Hickory` open bookshelf (35 cm return) positioned on the left adjacent to the South window reveal. Eliminates a flat laminate gable end next to glazing while housing 80+ books in direct natural daylight.
+* **Bookshelf Library (South Wall, Left / Next to Window):** Fluted `424 1D Cinnamon Hickory` open bookshelf (`530 mm` wide × `600 mm` deep per signed `2D pp. 19–20`) positioned on the left adjacent to the South window reveal. Eliminates a flat laminate gable end next to glazing while housing 80+ books in direct natural daylight.
 * **Wardrobe Run (South Wall, Right):** Homz 4-door wardrobe finished in `3163 SI Beige Wool` extending West from the East-side Cinnamon Hickory bookshelf toward the SW toilet wall.
 * **Window Reading Nook (South Wall Alcove):** Lounge armchair placed by the South window and bookshelf library. Natural South daylight for reading, direct arm-reach access to books, and 110 cm clearance from the desk chair.
 * **Bathroom Circulation (Central-West Spine):** Unencumbered walking path runs from the NE entrance across the open center straight into the SW ensuite washroom, clearing the West-wall sofa-bed.
@@ -64,8 +64,8 @@ Configured layout: NE entrance door, SW washroom door, West wall sofa-bed, East 
 |                                                                                   |
 |                                                                [ SE Reading Nook ]|
 | [ SW Bathroom Door ]                                           Lounge Armchair    |
-| (Ensuite 5'0" × 7'11")   [ Book Shelf ]        [ South Wardrobe ] (IKEA POÄNG + Ott.)
-| Door swings West         35cm Oak Return       Homz 3163 Beige |  Natural light   |
+| (Ensuite 5'1" × 8'0")    [ Book Shelf ]        [ South Wardrobe ] (IKEA POÄNG + Ott.)
+| Door swings West         53×60cm Hickory       Homz 3163 Beige |  Natural light   |
 +--------------------------+---------------+======================+------------------+
                            [ South Window (3'11" Glazing) ]
                                       [ SOUTH ]

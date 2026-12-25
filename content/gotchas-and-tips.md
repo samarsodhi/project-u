@@ -4,7 +4,7 @@ aliases: [ high-rise-engineering-gotchas, engineering-gotchas, u-setup-gotchas, 
 tags: [u-setup, engineering, gotchas, failure-modes, protips]
 status: evergreen
 created: 2026-10-15
-updated: 2026-12-21
+updated: 2026-12-25
 ---
 
 [[index|← Back to Home Overview]]
@@ -57,9 +57,9 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
 * **Slab Mechanical Anchoring (Vibration Isolation) [Score: 9.1/10]:**
   * *Failure Mode:* Hanging ceiling fans from false ceiling gypsum framing causes joint cracking and converts the ceiling plenum into an acoustic drum.
   * *Mitigation:* Bolt downrods directly into the RCC (Reinforced Cement Concrete) slab J-hook using heavy MS (Mild Steel) extension rods with dense rubber isolation bushings at the hook shackle.
-* **Ducted VRF Access Trapdoors [Score: 8.8/10]:**
-  * *Failure Mode:* Plastering over or boxing in VRF units prevents cleaning nylon filters and servicing secondary condensate drain pumps.
-  * *Mitigation:* Require a clean, unobstructed $600 \times 600\text{ mm}$ magnetic-latch access panel directly beneath each unit's service bay.
+* **Ducted VRF Access Trapdoors *(N/A to B4206 Cassettes)* [Score: 8.8/10]:**
+  * *Failure Mode:* Plastering over or boxing in *ducted* VRF units prevents filter and condensate-pump access.
+  * *Mitigation:* On ducted units, fit a $600 \times 600\text{ mm}$ access panel. **B4206 uses 4-way ceiling cassettes** with built-in drop-down return grilles (so **zero ceiling hatches** are cut in B4206 per [[false-ceiling-lighting]]).
 
 ---
 
