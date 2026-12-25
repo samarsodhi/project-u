@@ -9,7 +9,7 @@ updated: 2026-12-20
 
 [[index|← Back to Home Overview]]
 
-# Study & Guest Room (13'0" × 13'0")
+# Study & Guest Room (13'1" × 13'1" · `4,000 × 4,000 mm`)
 
 Primary workspace for Samar (SDM at Amazon) and flexible guest suite. Houses the owned standing desk, Steelcase Amia ergonomic chair, integrated wardrobe end-shelf library, monitor task lighting, and a solid-wood guest sofa-bed (Custom CP Teak pull-out or Gulmohar Lane Berlin).
 
@@ -74,6 +74,6 @@ Configured layout: NE entrance door, SW washroom door, West wall sofa-bed, East 
 ---
 
 ### BR-01 Wardrobe & Study Hardware Specification
-* **Mid Swing Shutters (×3):** [Spruce & Pop Claro Solid Brass Pull](https://spruceandpop.com/products/claro-antique-brass-knurled-cabinet-drawer-knob-and-handle) in **Antique Smoked Bronze** (256mm CC / 295mm Total Length, ₹2,275 ea). Warm deep tone bridges `3163 SI Beige Wool` wardrobe doors with the `424 1D Cinnamon Hickory` fluted library return.
-* **Bottom Drawers (×2):** [Spruce & Pop Claro Pull](https://spruceandpop.com/products/claro-antique-brass-knurled-cabinet-drawer-knob-and-handle) in **Antique Smoked Bronze** (128mm CC / 165mm Total Length, ₹1,275 ea).
-* **Top Lofts (×3):** Concealed push-to-open Tip-On mechanical latches (strictly zero surface handles across all rooms).
+* **Mid Swing Shutters (×4, per signed 20-Dec `2D pp. 19–20`):** [Spruce & Pop Claro Solid Brass Pull](https://spruceandpop.com/products/claro-antique-brass-knurled-cabinet-drawer-knob-and-handle) in **Antique Smoked Bronze** (256mm CC / 295mm Total Length, ₹2,275 ea). Warm deep tone bridges `3163 SI Beige Wool` wardrobe doors with the `424 1D Cinnamon Hickory` fluted library return.
+* **Bottom Drawers (×2):** Homz Brushed Gold G-profile base tandems (`275 H`, per `2D p. 19`; or optional Spruce & Pop Claro 128mm CC if switching to surface pulls).
+* **Top Lofts (×4):** Concealed push-to-open Tip-On mechanical latches (strictly zero surface handles across all rooms).

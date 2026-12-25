@@ -51,9 +51,9 @@ Definitive Good-For-Construction (GFC) engineering records for Unit B-6 (B4206, 
 | Space | Dimensions (mm) | Dimensions (ft / in) | Shutter / Window Schedule | Attached Features |
 | :--- | :--- | :--- | :--- | :--- |
 | **Drawing Room** | 4000 × 5400 | 13'1" × 17'8" | Main Door (MD) West, FG, W | Foyer transition, 2.08 TR concealed AC |
-| **Living Room** | 6000 × 3600 | 19'8" × 11'10" | Open central family lounge | 1.32 TR concealed AC, between Drawing & Dining |
-| **Dining Room** | 4250 × 3600 | 13'11" × 11'10" | Sliding Door (SD) to East Sit-out | 1500 mm wide Sit-out balcony, 2.08 TR AC, vanity |
-| **Kitchen** | 4250 × 3980 | 13'11" × 13'1" | Corner Window (CW), KFG, D2 | 1500 mm Utility, P-SHAFT-61 |
+| **Living Room** | 6000 × 3600 | 19'8" × 11'10" | Open central family lounge | 2.08 TR concealed AC (`hvac-b6`), between Drawing & Dining |
+| **Dining Room** | 4250 × 3600 | 13'11" × 11'10" | Sliding Door (SD) to East Sit-out | 1500 mm wide Sit-out balcony, 1.32 TR AC (`hvac-b6`), vanity |
+| **Kitchen** | 4250 × 3980 | 13'11" × 13'1" | Corner Window (CW), KFG, D2 | 1500 mm Utility, P-SHAFT-61 *(verify N–S on Day 1: `3,980` GFC vs `4,000` `hvac-b6` vs `4,200` Homz 2D p. 25)* |
 | **Puja Room** | 1850 × 1220 | 6'1" × 4'0" | D1 flush shutter | North of Master Bedroom |
 | **Master Bedroom** | 4000 × 4000 | 13'1" × 13'1" | SD2 to South balcony, Window W3 (West), D1 | 1500 mm private balcony, dressing nook |
 | **Master Toilet** | 2780 × 1850 | 9'1" × 6'1" | D2, Ventilator (V) | P-SHAFT-63, shower zone, 20A geyser |
@@ -75,9 +75,9 @@ System driven by a single **10 HP Daikin VRV Outdoor Unit (ODU)** on the Service
 | Zone | IDU Model Number | Capacity | Unit Type | Copper Line (Gas/Liq) | Drain Header |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **Drawing Room** | `FSFXQ63ARV16` | 2.08 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 15.9 mm / 9.5 mm (4.5 RMT) | 40 mm Ø PVC |
-| **Living Room** | `FSFXQ40ARV16` | 1.32 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 12.7 mm / 6.4 mm (3.2 RMT) | 40 mm Ø PVC |
-| **Dining Room** | `FSFXQ63ARV16` | 2.08 TR | 4-Way Ceiling Cassette (Verified on site & `hvac-b6`) | 15.9 mm / 9.5 mm (5.0 RMT) | 40 mm Ø PVC |
-| **Master Bedroom** | `FXAQ40ARVE6` | 1.32 TR | Wall Mounted / Concealed | 12.7 mm / 6.4 mm (3.9 RMT) | 32 mm Ø PVC |
+| **Living Room** | `FSFXQ63ARV16` | 2.08 TR | 4-Way Ceiling Cassette (Verified on `hvac-b6`) | 15.9 mm / 9.5 mm (3.0 RMT) | 40 mm Ø PVC |
+| **Dining Room** | `FSFXQ40ARV16` | 1.32 TR | 4-Way Ceiling Cassette (Verified on `hvac-b6`; `1,500 mm` W of fan hook) | 12.7 mm / 6.4 mm (2.8 RMT) | 40 mm Ø PVC |
+| **Master Bedroom** | `FXAQ40ARVE6` | 1.32 TR | Wall Mounted (East SE corner, `~150–300 mm` off S wall; `1,843 mm` is copper sleeve) | 12.7 mm / 6.4 mm (3.9 RMT) | 32 mm Ø PVC |
 | **Bedroom-01 (Study)** | `FSAQ40ARVE6` | 1.32 TR | Wall Mounted Unit | 12.7 mm / 6.4 mm (3.4 RMT) | 25 mm Ø PVC |
 | **Bedroom-02 (Kabir)** | `FSAQ40ARVE6` | 1.32 TR | Wall Mounted Unit | 12.7 mm / 6.4 mm (2.2 RMT) | 25 mm Ø PVC |
 | **Bedroom-03 (Gurudwara)**| `FSAQ40ARVE6` | 1.32 TR | Wall Mounted Unit | 12.7 mm / 6.4 mm (2.6 RMT) | 25 mm Ø PVC |
@@ -103,4 +103,4 @@ System driven by a single **10 HP Daikin VRV Outdoor Unit (ODU)** on the Service
 * **Communication Junction Box (CJB):** Recessed next to DB. Terminates Cat6 internet drops, TV coax, and building intercom lines.
 * **Geyser Circuits:** Dedicated 20A isolator switches wired to 20A 3-pin sockets in Master Toilet, BR-01 Toilet, BR-02 Toilet, and BR-03 Toilet.
 * **Power Outlets (15A/16A):** Kitchen counter loop (hob, chimney, oven, microwave), Utility side-by-side laundry (washer/dryer), and refrigerator niche.
-* **Lighting & Fans:** 1200 mm sweep fan hooks centered in all bedrooms and living zones; 150 mm exhaust fan cutouts in all 4 washrooms.
+* **Lighting, Fans & Fire Safety (`hvac-b6` SSOT):** Builder RCC fan hooks in bedrooms are **off-center** (`MBR`: `W1,500 × S2,120 mm`; `BR-01`: `E1,500 × S2,000 mm`; `BR-02`: `W1,515 × S1,500 mm`; Kitchen has zero builder fan hook on `electrical-b6`); 150 mm exhaust fan cutouts in all 4 washrooms. In `BR-03`, the `25 mm` fire sprinkler sits on the **South wall** (`1,440 mm` off East, above AC) while the ceiling **smoke detector (`SD`)** sits at `~E1,425 × N1,180 mm` near the `4 ft × 4 ft` Chandoya footprint.

@@ -2377,8 +2377,8 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
   dayWindowLightsGroup.add(wl);
 });
 
-// Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (49× Philips 12W MODCOB 55D)
-// Locked False Ceiling Spec (dekho): 49× Unified 3000K 12W Wide-Beam COBs (1-piece Hybec Pro / Philips MODCOB, 50°–60°, Ø75mm) · 7× 7W Gimbals · 2× 15W Surface Utility + 2× 9W 3000K Balcony · Washrooms Builder PVC Grid Untouched for Lighting (Removable for Overhead Geysers) · 3× BLDC Fans (MBR, BR-01, BR-02; Kitchen, Drawing, Living, Dining & BR-03 Omitted) · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · +100mm Default Bedrooms · 3× Shelly Dimmer Gen3 (+1 Spare)
+// Practical 2700K Mood Layer (Lamps, Pendants, Sconces, Gimbals, BR-03 Wash) + Unified 3000K Ambient Ceilings (48× 12W Deep COBs)
+// Locked False Ceiling Spec (dekho): 48× Unified 3000K 12W Wide-Beam COBs (1-piece Hybec Pro / Philips MODCOB, 50°–60°, Ø75mm) · 7× 7W Gimbals · 2× 15W Surface Utility + 2× 9W 3000K Balcony · Washrooms Builder PVC Grid Untouched for Lighting (Removable for Overhead Geysers) · 3× BLDC Fans at Off-Center hvac-b6 Hooks (MBR, BR-01, BR-02; Kitchen, Drawing, Living, Dining & BR-03 Omitted) · BR-03 ~7m 2700K Wash (1× ELG-75-24A) · +100mm Default Bedrooms · 3× Shelly Dimmer Gen3 (+1 Spare)
 const eveningPoints = [
   [2.05, 2.45, 2.50, 0xFFE2BA, 2.75, 7.8],    // Drawing Room 6× 12W MODCOB 55D 3000K COBs (2 Legs) + 2700K Velar Arc
   [1.80, 2.05, 4.76, 0xFFC278, 1.85, 3.8],    // Drawing South 2× 7W MODCOB 36D Honeycomb Gimbals on Persian Carpet
@@ -2450,8 +2450,8 @@ function addCeilingCob(cx, cz, is3000K) {
   core.userData.meta = {
     tag: 'UNIFIED AMBIENT COB · 12W 3000K (55°)',
     title: 'Philips 12W MODCOB LED 55D (3000K WW, CRI > 90, 55° Matte-White Deep Baffle)',
-    desc: 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (49 pcs: 1-piece Hybec Pro default / Philips MODCOB conditional). Ø75mm cutout, <=75mm height (+100mm default bedroom drops matching signed Homz wardrobes), 50°–60° wide flood (~900 lm), Front-In/Front-Out driver swap via 300mm whip slack + WAGO 221 (zero hatches). Split Aqara T1/T2 ON/OFF legs.',
-    meta: '46 Unified 3000K 12W MODCOB 55D + 4 Surface IP54/IP65'
+    desc: 'Unified single-brand, single-Kelvin 3000K ambient COB flat-wide (48 pcs: 1-piece Hybec Pro default / Philips MODCOB conditional). Ø75mm cutout, <=75mm height (+100mm default bedroom drops matching signed Homz wardrobes), 50°–60° wide flood (~900 lm), Front-In/Front-Out driver swap via 300mm whip slack + WAGO 221 (zero hatches). Split Aqara T1/T2 ON/OFF legs.',
+    meta: '48 Unified 3000K 12W Deep COBs + 4 Surface IP54/IP65'
   };
   inspectables.push(core);
   ceilingFixturesGroup.add(trim, core);
@@ -2470,11 +2470,11 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   inspectables.push(body, lens);
   ceilingFixturesGroup.add(body, lens);
 }
-// 49× Unified 3000K Philips 12W MODCOB 55D Ambient COBs (Drawing 6, Living 6, Dining 4, Lobby 1, Puja 2, Kitchen 9, MBR+Alcove 5, BR-01 6, BR-02 6, BR-03 4)
+// 48× Unified 3000K 12W Wide-Beam Ambient COBs (Drawing 6, Living 6, Dining 4, Lobby 1, Puja 2, Kitchen 8, MBR+Alcove 5, BR-01 6, BR-02 6, BR-03 4)
 [
   // Drawing + Foyer (6× 12W 3000K, zero Drawing fan, 0 over TV or sofa headrests; ~140 lux COBs / ~185 lux full)
   [1.00, 0.80], [3.25, 0.80], [1.00, 2.65], [2.90, 2.75], [1.00, 4.10], [3.25, 4.10],
-  // Living Spine (6× 12W 3000K, symmetric 3×2 grid straddling center fan [7.35, 5.65] >=1.40m radially; ~140 lux COBs / ~190 lux full)
+  // Living Spine (6× 12W 3000K, symmetric 3×2 grid; ~140 lux COBs / ~190 lux full)
   [4.65, 4.45], [6.20, 4.45], [9.15, 4.45], [4.65, 6.45], [6.20, 6.45], [9.15, 6.45],
   // Dining (4× 12W 3000K perimeter + >=2,000 lm 2700K chandelier at 750–850mm above tabletop; ~200–240 lux table)
   [10.70, 4.45], [13.65, 4.45], [10.70, 6.85], [13.65, 6.85],
@@ -2482,14 +2482,14 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   [10.82, 3.15],
   // Puja Walk-In (2× 12W 3000K; ~395 lux crisp closet clarity)
   [3.46, 6.10], [3.46, 6.90],
-  // Kitchen (9× 12W 3000K — 3 South sink/prep, 2 East hob, 3 West tall/fridge at 950mm setback, 1 North entry; ~245 lux ambient, no under-cabinet LEDs)
-  [11.20, 10.90], [12.35, 10.90], [13.50, 10.90], [13.70, 8.40], [13.70, 9.75], [10.95, 8.40], [10.95, 9.55], [10.95, 10.70], [12.35, 8.15],
-  // MBR + Alcove (4× symmetric 12W 3000K main COBs at 900mm South wardrobe setback, clear of pillows + 1× NE alcove; ~135–150 lux COBs / ~185 lux full; +100mm default drop)
+  // Kitchen (8× 12W 3000K — 3 South sink/prep, 2 East hob, 2 West tall/fridge at 950mm setback, 1 North entry; ~220–230 lux ambient, zero SW 320mm double-COB)
+  [11.20, 10.90], [12.35, 10.90], [13.50, 10.90], [13.70, 8.40], [13.70, 9.75], [10.95, 8.55], [10.95, 9.95], [12.35, 8.15],
+  // MBR + Alcove (4× symmetric 12W 3000K main COBs at 900mm South wardrobe setback, clear of off-center W1500/S2120 fan hook + 1× NE alcove; +100mm default drop)
   [1.15, 10.70], [3.35, 10.70], [1.15, 8.20], [3.35, 8.20], [4.90, 8.24],
-  // BR-01 Study/Guest (6× 12W 3000K: 2 East desk flank, 2 South wardrobe at 850mm, 2 North lane at 680mm, 0 over sofa-bed; ~185–210 lux; +100mm default drop)
-  [9.25, 8.90], [9.25, 10.75], [6.55, 10.75], [7.85, 10.75], [7.30, 8.20], [8.60, 8.20],
-  // BR-02 Kabir (6× 12W 3000K study/play ceiling; East wardrobe 900mm setback; ~200–230 lux; +100mm default drop; 2700K bedtime lamps & 2× Map gimbals)
-  [9.02, 0.85], [9.02, 2.85], [7.70, 0.65], [6.35, 0.85], [6.35, 1.90], [6.35, 2.90],
+  // BR-01 Study/Guest (6× 12W 3000K kept >=1,250mm outside off-center E1500/S2000 fan hook; +100mm default drop)
+  [9.35, 8.40], [9.25, 10.75], [6.55, 10.75], [7.85, 10.75], [6.85, 8.20], [8.15, 8.20],
+  // BR-02 Kabir (6× 12W 3000K kept >=1,200mm outside off-center W1515/S1500 fan hook; East wardrobe 900mm setback; +100mm default drop)
+  [9.02, 0.85], [9.02, 2.85], [7.70, 0.65], [6.35, 0.70], [6.35, 1.45], [8.00, 3.05],
   // BR-03 Home Gurudwara (4× 12W 3000K 4-corner perimeter for crisp Paath/cleaning ~220–245 lux w/ wash; +100mm default drop; no BR-03 fan)
   [12.60, 0.95], [12.60, 2.75], [14.32, 0.65], [14.32, 3.13],
 ].forEach(([x, z]) => addCeilingCob(x, z, true));
