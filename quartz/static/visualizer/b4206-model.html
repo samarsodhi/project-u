@@ -2583,9 +2583,9 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   inspectables.push(body, lens, topRing);
   ceilingFixturesGroup.add(body, lens, topRing);
 }
-// 47× Unified 3000K 12W Wide-Beam Ambient COBs — All Verified Against Interior Wall Faces (±0.07m), Open Loft Swings (0 Hits), Fan 1,200mm Keep-Outs & Cassette Fascias
+// 47× Unified 3000K 12W Wide-Beam Ambient COBs — All Verified Against Interior Wall Faces (±0.07m), 90°-Open Loft Shutters (>= +54–124mm Bezel Clearance!), Fan >=1,206mm Keep-Outs & Cassette Fascias
 [
-  // Drawing + Foyer (6× 12W 3000K: interior W1000=1.07, E1050=2.96 × N1050=1.12, N2450=2.52, S1550=3.86; clears 3+2 sofas & 2.08 TR cassette)
+  // Drawing + Foyer (6× 12W 3000K: interior W1000=1.07, E1050=2.96 × N1050=1.12, N2450=2.52, S1550=3.86; clears 3+2 sofas & West-shifted 2.08 TR cassette)
   [1.07, 1.12], [2.96, 1.12], [1.07, 2.52], [2.96, 2.52], [1.07, 3.86], [2.96, 3.86],
   // Living Spine (6× 12W 3000K symmetric 3×2: W650=4.80, W3000=7.15, E650=9.50 × N750=4.60, S1070=6.38; exact 2.35m equal spacing, clears South sofa & cassette)
   [4.80, 4.60], [7.15, 4.60], [9.50, 4.60], [4.80, 6.38], [7.15, 6.38], [9.50, 6.38],
@@ -2595,16 +2595,16 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   [10.77, 3.18],
   // Puja Walk-In (1× 12W 3000K centered in 820mm clear aisle between W1 580D & W2 450D shelves)
   [3.46, 6.56],
-  // Kitchen (6× 12W 3000K loft-clear 3×2: W1150=11.22, center=12.35, E850=13.48 × N850=8.44, S850=10.68; 0 loft-swing hits + confirmed 3000K under-cabinet task strips)
-  [11.22, 8.44], [12.35, 8.44], [13.48, 8.44], [11.22, 10.68], [12.35, 10.68], [13.48, 10.68],
-  // MBR + Alcove (6× symmetric 3×2 main COBs: W750=0.82, W2250=2.32, E650=3.36 × N650=8.24, S1090=10.44 clearing South wardrobe loft & >=1,270mm off fan + 1× NE alcove)
-  [0.82, 8.24], [2.32, 8.24], [3.36, 8.24], [0.82, 10.44], [2.32, 10.44], [3.36, 10.44], [4.90, 8.24],
-  // BR-01 Study/Guest (6× 12W 3000K aligned 3×2: W750=6.60, W1700=7.55, E650=9.28 × N700=8.29, S1110=10.42 clearing South wardrobe loft & >=1,230mm off fan)
-  [6.60, 8.29], [7.55, 8.29], [9.28, 8.29], [6.60, 10.42], [7.55, 10.42], [9.28, 10.42],
-  // BR-02 Kabir (5× 12W 3000K: interior W1000=6.85, W2050=7.90, E1100=8.75 clearing East wardrobe loft, SW W550=6.40; all >=1,320mm off fan)
-  [6.85, 0.67], [7.90, 0.67], [8.75, 0.92], [6.40, 3.11], [8.75, 2.86],
-  // BR-03 Home Gurudwara (5× 12W 3000K: West column W1100=12.79 clearing West wardrobe loft + East pair shifted West to E1750=13.96 clearing SD & Chandoya)
-  [12.79, 0.82], [12.79, 1.89], [12.79, 2.96], [13.96, 0.77], [13.96, 2.96],
+  // Kitchen (6× 12W 3000K bezel-clear 3×2: W1300=11.37, W2290=12.36, E980=13.35 × N850=8.44, S980=10.55; +94–124mm bezel clear of all open loft shutters & >=974mm off H + 3000K under-cabinet strips)
+  [11.37, 8.44], [12.36, 8.44], [13.35, 8.44], [11.37, 10.55], [12.36, 10.55], [13.35, 10.55],
+  // MBR + Alcove (6× 3×2 main COBs: W700=0.77, W2300=2.37, E650=3.36 × N650=8.24, S1150=10.38 [+89mm bezel clear of South wardrobe lofts, >=1,257mm off fan] + 1× NE alcove E990=4.72 [+114mm bezel clear of glass door])
+  [0.77, 8.24], [2.37, 8.24], [3.36, 8.24], [0.77, 10.38], [2.37, 10.38], [3.36, 10.38], [4.72, 8.24],
+  // BR-01 Study/Guest (6× 12W 3000K aligned 3×2: W700=6.55, W1600=7.45, E580=9.35 × N700=8.29, S1220=10.31 [+64mm bezel clear of South wardrobe lofts, >=1,206mm off fan])
+  [6.55, 8.29], [7.45, 8.29], [9.35, 8.29], [6.55, 10.31], [7.45, 10.31], [9.35, 10.31],
+  // BR-02 Kabir (5× 12W 3000K: W1000=6.85, W2000=7.85, E1200=8.65 [+104mm/+54mm bezel clear of East wardrobe lofts], SW W550=6.40; all >=1,320mm off fan)
+  [6.85, 0.67], [7.85, 0.67], [8.65, 0.92], [6.40, 3.11], [8.65, 2.86],
+  // BR-03 Home Gurudwara (5× 12W 3000K: West column W1200=12.89 [+74mm bezel clear of West wardrobe lofts] + East pair E1750=13.96 clearing SD 563mm & Chandoya 170mm)
+  [12.89, 0.82], [12.89, 1.89], [12.89, 2.96], [13.96, 0.77], [13.96, 2.96],
 ].forEach(([x, z]) => addCeilingCob(x, z, true));
 // Washrooms (4×) retain existing builder plastic/PVC false ceilings untouched — zero new ceiling lights or ceiling fans (150mm wall exhausts only)
 // 4× Balcony 6W–9W 3000K IP65 Surface Ceiling Lights (2 each on East Sit-Out & MBR South Balcony per electrical-b6, mounted on Floor 43 soffit)
@@ -2686,9 +2686,9 @@ const br03WashMeta = {
   addBox(ceilingFixturesGroup, w, 0.026, d, cx, WALL_FULL_H - 0.015, cz, washLipMat, br03WashMeta);
 });
 
-// 4. Exact 3× Flush Daikin 4-Way Ceiling Cassettes (Drawing 2.08 TR, Living 2.08 TR, Dining 1.32 TR at exact hvac-b6 E2770)
+// 4. Exact 3× Flush Daikin 4-Way Ceiling Cassettes (Drawing 2.08 TR at hvac-b6 W1750, Living 2.08 TR, Dining 1.32 TR at exact hvac-b6 E2770)
 [
-  [2.04, 2.85, 'Drawing Room', 'FSFXQ63ARV16 (2.08 TR)'],
+  [1.82, 2.85, 'Drawing Room', 'FSFXQ63ARV16 (2.08 TR)'],
   [5.60, 5.65, 'Living Spine', 'FSFXQ63ARV16 (2.08 TR)'],
   [11.56, 5.65, 'Dining Room', 'FSFXQ40ARV16 (1.32 TR)'],
 ].forEach(([cx, cz, room, model]) => {
