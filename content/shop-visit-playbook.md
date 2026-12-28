@@ -30,13 +30,15 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 
 ## Phase 1: Pre-Ceiling, Stone and Wet Services (Dec-Jan)
 
-### 1A. Pre-Framing Rough-In & Slab Hardware ([[false-ceiling-lighting|Wires, HMS, Channel, Downrods]], [[smart-home-automation|Plates]], [[gotchas-and-tips|SPD]])
+### 1A. Pre-Framing Rough-In & Slab Hardware
+*Scope: [[false-ceiling-lighting|Wires, HMS, Channel, Downrods]], [[smart-home-automation|Plates]], [[gotchas-and-tips|DB SPD]].*
 * **60%** [Laxmi Electricals (North Gate, 300 m)](https://maps.google.com/?q=Laxmi+Electricals+Nanakramguda+Hyderabad): Gate drop for `Polycab FR-LSH`, `20 mm` HMS rigid pipes, `3×` Panasonic bell-push/blanks, `1× 425–450 mm` (`18"`) MS Kitchen fan downrod (through `+300 mm` plenum; check `3×` bedroom BLDC factory box rods [`225–260 mm`] first before buying extras), `4× 150 mm` SS304/brass Chandoya eye-bolts & `8 m` `16×16 mm` anodized channel (BR-03 only).
 * **25%** [Polycab / Havells (Gachibowli)](https://maps.google.com/?q=Polycab+dealer+Gachibowli+Hyderabad): Quote check vs. Laxmi (skip wire-only Troop Bazaar unless saving `>= ₹4k`).
 * **15%** [Troop Bazaar – Standard Electricals](https://maps.google.com/?q=Standard+Electricals+Troop+Bazar+Hyderabad): Only if bundling wires + **Type 2 `40 kA` Surge Protection Device (SPD)** (`~₹3.5k–₹4.5k`, recommended DB protection for all `57` ceiling drivers).
 * **Checks:** Order `WAGO 221` (`120× 413` + `40× 415`) & `1× Mean Well ELG-75-24A` (`element14`/`robu.in`). Scan **QR holograms**; fit a **Type 2 `40 kA` DB SPD**; pull neutrals to all boxes & `L + N + SW` + recessed wall backboxes to `3× Shelly` points (`+1` spare carried); **hold `+100 mm` default bedroom drop (matching signed Homz wardrobes) & lock `₹15k–₹20k` net credit on WhatsApp `₹37k` track/profile deletion**; **chalk COB grid BEFORE GI framing**. Zero tape above gypsum; skip analog regulators.
 
-### 1B-i. [[kitchen-laundry/|Kitchen]], [[rooms/utility|Utility]] & Lobby Vanity Tops (`20 mm` Quartz · `2` Regular Slabs `~93–95 sq ft` Gross / `64.7 sq ft` Net · **`₹52k–₹78k`** Tier 1 Est. vs. **`₹85k–₹1.68L`** Designer Jumbo)
+### 1B-i. Countertops: Kitchen, Utility & Lobby Vanity
+*Scope: 20 mm quartz, 2 Regular slabs (~93–95 sq ft gross / 64.7 sq ft net) for [[kitchen-laundry/|Kitchen]], [[rooms/utility|Utility]] folding & Lobby Vanity. Est. **₹52k–₹78k** Tier 1 vs. **₹85k–₹1.68L** Designer Jumbo.*
 
 ![B4206 Kitchen & Utility Stone + Backsplash 2D Layout](assets/decor/b4206-kitchen-utility-stone-layout.png)
 
@@ -46,7 +48,8 @@ All Project U procurement, Hyderabad showrooms, tap-to-Maps/call links, quantiti
 * **10%** [Om Marmo World (Kokapet, Outer Ring Road (ORR))](https://maps.google.com/?q=Om+Marmo+World+Kokapet+Hyderabad) + [Sri Shantinath (Gachibowli)](https://maps.google.com/?q=Sri+Shantinath+Granites+Gachibowli+Hyderabad) ([+91 799 799 4321](tel:+917997994321)): Closest belt for `Ivory Fantasy` granite (`₹140–₹210/sq ft` → `₹30k–₹42k`). *(Scouted `25-Dec`: **GL Stone Expo Kokapet** quoted `₹580/sq ft` for `Advantis Maple White` and `₹756/sq ft` for Calacatta `Taj Mahal` → `₹1.01L–₹1.17L`, rejected as over budget.)*
 * **Checks:** (1) **Regular-Size & Composite Invoice Gate:** Demand **`3,050–3,100 × 1,400–1,450 mm`**, **`20 mm`** thickness, and **"Composite Quartz (`90%+`)"** (never engineered marble) in writing. (2) **Trivet & 4-Hr *Haldi* Gate:** Run a 4-hr *haldi* + oil + lemon + tea test on a cut offcut under a bowl + check `3174 LU`/`158 LU`/`0765` under `3000K` (if Tier 1 quartz ghosts yellow, step up to Bretonstone or pivot to `Ivory Fantasy` granite). (3) **Utility Scope:** Slab 2 covers Utility folding + Lobby Vanity (tape-verify Vanity width first); **retain builder granite** on Utility South sink; add East uPVC UV film/blind (`₹4k–₹6k`). (4) **All-In Quote:** GST, polish, `>= 5 mm` radii, `<= 2.4–2.8 m` pre-cut (`2.1 m` lift), **zero upstand**, **zero in-flat cutting** ([[gotchas-and-tips|BREPL NOC]]).
 
-### 1B-ii. [[kitchen-laundry/|Kitchen]] (`~72 sq ft`) & [[bathrooms|Lobby Vanity]] (`~24 sq ft`) Backsplash (`~96 sq ft` · **`₹16k–₹32k`** Installed)
+### 1B-ii. Kitchen & Lobby Vanity Backsplash
+*Scope: ~96 sq ft (~72 sq ft [[kitchen-laundry/|Kitchen]] + ~24 sq ft [[bathrooms|Lobby Vanity]]) of 9 mm `600×1200 mm` satin-matte GVT. Est. **₹16k–₹32k** installed.*
 * **55%** [Kajaria Experience Centre (Rd 36 Ext)](https://maps.google.com/?q=Kajaria+Experience+Centre+Rd+36+Jubilee+Hills+Hyderabad) + [Nexion (Rd 36)](https://maps.google.com/?q=Nexion+Tiles+Road+36+Jubilee+Hills+Hyderabad) ([+91 40 4585 1113](tel:+914045851113)): **`9 mm` `600×1200 mm` smooth satin-matte GVT** (`~12–13` tiles / `6–7` single-batch boxes, zero upstand, `MYK Laticrete SP-100` epoxy vertical joints + **`2 mm` neutral-cure silicone** at counter per TCNA EJ171; see [[kitchen-laundry/kitchen-countertop-backsplash-guide|Countertop & Backsplash Guide]]). **Warm Alabaster SKUs:** Nexion *Satinato* (`Endless Avorio`, `Botticino Satinato`, Tier 2 `₹22k–₹29k`) vs. Kajaria (`Cardiff / Bristol Ivory`, `Oslo Marfil` Matt, Tier 1 `₹12k–₹16k`).
 * **30%** [Sri Venkata Sai Ceramic Art (Madhapur)](https://maps.google.com/?q=Sri+Venkata+Sai+Ceramic+Art+Madhapur+Hyderabad): Sharp dealer pricing & ready Kajaria/Simpolo stock (Alabaster: `Cardiff/Bristol Ivory`, `Satin Ivory`, `Italus Ivory`; Travertine: `Travenstone Cream`).
 * **15%** [Hari Hara Enterprises (Gachibowli)](https://maps.google.com/?q=Hari+Hara+Enterprises+Gachibowli+Hyderabad) / [Home 360 Degree (Rd 40)](https://maps.google.com/?q=Home+360+Degree+Road+40+Jubilee+Hills+Hyderabad): West-Hyd & Nexion display backup.
@@ -59,13 +62,15 @@ Hi, checking ready Hyderabad stock for 7 boxes (~100 sq ft, single batch/shade) 
 Please confirm ready stock and per-sq-ft rate incl. 18% GST.
 ```
 
-### 1C. [[bathrooms|Wet Services]] (`1× 15L + 3× 10L LHS` Geysers `₹52k–₹58k`, `150 mm` Exhausts, Valves) · [[kitchen-laundry/|16G SS304 Sink]]
+### 1C. Wet Services & Kitchen Sink
+*Scope: [[bathrooms|Geysers]] (1× 15L + 3× 10L horizontal LHS, ₹52k–₹58k), 150 mm exhausts, DZR valves, and [[kitchen-laundry/|16G SS304 sink]].*
 * **50%** [Ganesh Plywood & Sanitary (Nanakramguda Rd 2, Opp. Ratnadeep)](https://maps.app.goo.gl/nFrW2Q8LW2R6Z4ey8): Resident-verified **Horizontal Left-Hand-Side (`LHS`)** Havells (`G/LHS`) & A. O. Smith (`HAS-X1-LHS`) stockist; also check **Laxmi Electricals & Sanitary, Manikonda** (`9571136133`, 30% off Carysil, Atomberg, A. O. Smith). Verify `8-bar` box rating and live `10L LHS` stock.
 * **30%** [Kohler Depod (Jubilee Hills Rd 9)](https://maps.google.com/?q=Kohler+Showroom+Park+View+Enclave+Jubilee+Hills+Hyderabad) / [Kohler Gachibowli](https://maps.google.com/?q=Kohler+Showroom+Gachibowli+Hyderabad): `Kohler July` mixer, `Cuff` faucets & forged dezincification-resistant (DZR) brass valves.
 * **20%** [Croma (Khajaguda)](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) + [Carysil / Nirali Dealers (Madhapur)](https://maps.google.com/?q=Carysil+sink+dealer+Madhapur+Hyderabad): Geyser price match & 16G SS304 sink (`Cata 150 mm` exhausts dealer/online).
 * **Checks:** Carton must read **`LHS`** (`G`) & **mechanical thermostat** (no `RHS`/vertical/digital PCB). Magnet must not grip SS304 sink. Confirm `148 mm` spigot + backdraft shutter.
 
-### 1D. [[false-ceiling-lighting|Whole-Flat Ceiling Lighting]] (`56` Recessed + `5–6` Surface + `10 m` Tape · **`₹1.06L–₹1.32L`** Tier 1 Est. vs. **`₹1.40L–₹1.51L`** Signify B2B Target vs. **`~₹1.67L`** Rejected Philips Retail)
+### 1D. Whole-Flat Ceiling Lighting
+*Scope: [[false-ceiling-lighting|56 recessed fixtures (51 COBs + 5 gimbals) + 5–6 surface IP65 + 10 m BR-03 tape]]. Est. **₹1.06L–₹1.32L** Tier 1 vs. **₹1.40L–₹1.51L** Signify B2B vs. **~₹1.67L** rejected Philips retail.*
 * **Qty Breakdown & `dekho` Price-Flip Rule (reference/lighting-procurement-quotes):** `51×` `12W` `3000K` true `50°–60°` wide-beam `CRI >= 90` (`>= 920–1,000 lm`) matte-white deep COBs (`47 + 4` spares; physical flat COB sample cutout & `<= 60–65 mm` body height verified before cutting for `+100 mm` bedrooms; zero tilted bedroom gimbals) + `5×` `7W` `36°` `CRI >= 90` black-baffle art gimbals (`4 + 1` spare, `+300 mm` social ceilings only), `1–2×` West-wall Utility IP65 (`15W–20W`) + `4×` Balcony `6W–9W` `3000K` IP65 ceiling lights (`~₹8k–₹10k`), and `2× 5 m` `24V 2700K CRI >= 90` COB strip + `8 m` `16×16 mm` profile + `1× 75W 24V IP67` metal driver (`Mean Well ELG-75-24A`, `~₹9.5k–₹11.5k`). Washrooms retain builder plastic false ceilings untouched; confirm Homz `2D pp. 10–11` Kitchen under-cabinet lighting strictly in **`3000K CRI >= 90`**. **Price-Flip Rule:** Brand selection stays separate from the design spec — lock **Tier 1 1-piece wide-beam `Hybec`** (verify true `50°–60°` SKU; reject `38°`/`Ø 65 mm` `HLR-2506`/`HLR-2517`) if live quote lands **`<= ₹2,000`** + passes tape (`<= 60–65 mm` H) & 7:30 PM test; flip to **Tier 2 Signify B2B** if `Hybec > ₹2,100` OR **`Philips GreenSpace Flex RS378B/Z` hits `<= ₹2,350`** (`<= 2 wk` stock + matching `7W 36°` black gimbal) / wholesale **`MODCOB 55D` hits `<= ₹2,200`**. *(Cut from active stops in `dekho`: `Philips` retail studios `₹2,690–₹2,705`, `Jaquar Epito` `80°` diffused glare, `Ledlum`/`Tisva` `80–93 mm` height, `Wipro`/`Havells`/`LEDVANCE` CRI 80, and EU imports `₹5.9L+`.)*
 * **Top 5 Hyderabad Vendors (Prioritized on Cost + Quality, Not Distance):**
 
@@ -82,7 +87,7 @@ Please confirm ready stock and per-sq-ft rate incl. 18% GST.
 ```text
 Need project quote (prices inclusive of 18% GST, with branded drivers & frames, exact cutout mm, assembled height mm, stock lead time, and deferred delivery after putty):
 1. 51 units: 12W Recessed Deep-Baffle COB, 3000K Warm White, CRI >= 90, >= 920-1,000 lm, TRUE 50-60 deg wide beam (NO 36-38 deg spot), Matte White trim & inner baffle (NO chrome reflector, NO diffused panel), <= 60-65 mm assembled height for +100 mm bedroom drop, non-dimmable (confirm exact cutout mm on printed datasheet before cutting).
-2. 7 units: 7W Recessed Adjustable Art Gimbal, CRI >= 90, 2700K preferred (or 3000K), all 36-deg (6 installed + 1 spare), White outer trim + Black anti-glare inner baffle, matching cutout to #1, non-dimmable (same single brand as #1; no COB Pro / Astra).
+2. 5 units: 7W Recessed Adjustable Art Gimbal, CRI >= 90, 2700K preferred (or 3000K), all 36-deg (4 installed + 1 spare), White outer trim + Black anti-glare inner baffle, matching cutout to #1, non-dimmable (same single brand as #1; no COB Pro / Astra).
 3. 2x 5 m reels: 24V DC, 2700K, CRI >= 90 dot-free COB LED strip (6-8 W/m, ready stock, NO 12V) + 8 m anodized 16x16 mm aluminum profile (>= 10 mm inner PCB width, milky polycarbonate diffuser, clips & end caps).
 Note: Will buy 1x 12W + 1x 7W physical sample first to tape-verify cutout, assembled height & 3000K tone at 7:30 PM on site before locking bulk order.
 ```
@@ -92,23 +97,27 @@ Note: Will buy 1x 12W + 1x 7W physical sample first to tape-verify cutout, assem
 
 ## Phase 2: Pre-Cabinet Trades, Appliances and Long-Lead Bookings (Jan-Feb)
 
-### 2A. [[curtains-paint-finishes|Solar Film]] (`3M Prestige 70` on `4` Unshaded Windows · `~75–90 sq ft` · **`₹42k–₹52k`**)
+### 2A. Solar Film (`3M Prestige 70`)
+*Scope: [[curtains-paint-finishes|4 unshaded windows]] (~75–90 sq ft, **₹42k–₹52k**) + Utility East uPVC UV film/blind (₹4k–₹6k).*
 * **70%** [3M India Architectural Film Dispatch](https://www.3mindia.in/3M/en_IN/building-window-solutions-in/) *(Site Visit)*: Genuine roll + written thermal-stress breakage warranty + e-warranty.
 * **20%** [Auto-R-Tist (Kollur)](https://maps.google.com/?q=Auto-R-Tist+Kollur+Hyderabad): Closest West-Hyd studio; demand written **architectural** 3M warranty.
 * **10%** [3M Architectural Dealers (JH / Madhapur)](https://maps.google.com/?q=3M+Architectural+Window+Film+Jubilee+Hills+Hyderabad): Competing `₹550–₹580/sq ft` quote.
 * **Checks:** **Never use 3M Car Care.** Defer shaded `Dining SD` & `MBR SD2` 1 summer (`₹60k–₹75k` saved). **Film Kitchen `CW`/`KFG` BEFORE Kitchen 2 cabinets / RO box hang.** Add UV film/sunscreen blind (`₹4k–₹6k`) on Utility East uPVC glazing (shields Slab-2 quartz & Bosch panels). Reject mirrored films.
 
-### 2B. [[finalized-purchases|Major Appliances]] (`5× Bosch` + `Häfele Domino` `₹52k–₹54k` + `LG RO` `₹28,990` + `Planet FT` Door Seal `₹7.1k` · `₹3.75L` Net New)
+### 2B. Major Appliances
+*Scope: [[finalized-purchases|5× Bosch + Häfele Domino (₹52k–₹54k) + LG RO (₹28,990) + Planet FT door seal (₹7.1k)]] = **₹3.75L** net new.*
 * **55%** [Elitehaus (Vinayak Nagar, Gachibowli)](https://maps.google.com/?q=Elitehaus+Gachibowli+Hyderabad): 33%–37% trade-bundle discounts (`WGA254ZSIN`, `WQG2520XIN`, `HBF113BR0I`, `KDN86AID0I`, `DWB91CJ60I` target `<= ₹26.5k`, else `Faber Coral BLDC 90`).
 * **30%** [Kitchen Stories – Bosch Partner (JH)](https://maps.google.com/?q=Kitchen+Stories+Bosch+Jubilee+Hills+Hyderabad) + [Häfele Design Centre (Rd 12, BH)](https://maps.google.com/?q=Hafele+Design+Centre+Rd+12+Banjara+Hills+Hyderabad): Live `Domino Pair` (`Altius FS 230` Gas + `Bella/Nero 30` Induction) + Master Bedroom (MBR) `Planet FT` acoustic seal (`+ Raven RP120`) + 2nd Bosch quote.
 * **15%** [Bajaj Electronics](https://maps.google.com/?q=Bajaj+Electronics+Gachibowli+Hyderabad) / [Croma](https://maps.google.com/?q=Croma+Khajaguda+Hyderabad) / [Reliance Digital (Gachibowli)](https://maps.google.com/?q=Reliance+Digital+Gachibowli+Hyderabad): Best `LG WW184ETB` RO price & Bosch match.
 * **Checks:** Mechanical rotary oven dials, written **free Floor-42 delivery** + B3 fridge uncrating (`720 mm` doors-off clears `800 mm` lift), `18–21 mbar` Piped Natural Gas (PNG) jets. Skip store warranties (Bosch Care only), LG RO AMC, and **Built-in Kitchen Appliances (BKA), Gachibowli** (Olympus red flag: severe delivery/cancellation/install failures).
 
-### 2C. [[cabinetry-woodwork|Wardrobe & Foyer Solid Hardware]] (`Online Direct` · **`~₹39k`** · Order Before Homz Fit-Out)
+### 2C. Wardrobe & Foyer Solid Hardware
+*Scope: [[cabinetry-woodwork|Online direct solid brass & beech pulls/knobs]] (**~₹39k**; order before Homz fit-out).*
 * **Spruce & Pop (`~₹35k`):** `Claro` solid brass in Satin Brass / Smoked Bronze / Warm Gold physical vapor deposition (PVD) (`12×` 256 mm door pulls [`MBR 4 + BR-01 4 + BR-03 4`], `5×` 28 mm MBR/vanity knobs; `128 mm` drawer pulls optional since MBR & BR-01 use included BG G-profile drawers) + `4× Skye Sparrow` foyer hooks.
 * **Mantara (`~₹3.9k`):** `6×` `W-0024` solid beech elephant knobs for Kabir's room (`BR-02`).
 
-### 2D. Long-Lead Loose Furniture, Rugs & Direct-to-Consumer (D2C) Orders (`8–12 wk` Lead · Jan–Feb Booking)
+### 2D. Long-Lead Loose Furniture, Rugs & D2C Orders
+*Scope: 8–12 wk lead time; book Jan–Feb for April move-in.*
 * **Physical Showrooms:**
   * **45%** [Stanley Superlative Living (Rd 45, JH)](https://maps.google.com/?q=Stanley+Superlative+Living+Rd+45+Jubilee+Hills+Hyderabad): `1×` Drawing `Classic Leather 3+2` (`₹3.80L–₹4.50L`; top-grain hide, KD legs; vs. `Gulmohar Lane` Tier 1 `₹1.95L–₹2.45L`).
   * **35%** [Magari (Rd 41, JH)](https://maps.google.com/?q=Magari+Rd+41+Jubilee+Hills+Hyderabad): `3`-pc Kabir ash/teak suite (`1×` daybed+trundle `~₹95k`, `1×` growth desk `~₹45k`, `1×` slotted chair `~₹24k`; **`~₹1.64L`**; optional alts: `Porto` sofa, `Michigan` dining).

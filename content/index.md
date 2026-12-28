@@ -27,7 +27,7 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
-* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 48× 9W dual-mode 75 mm COB downlights (matte-white deep baffles, SDCM ≤ 3), 5× CRI 95+ art gimbals, ~10 m 2700K BR-03 & Living wash, and zero tracks, profiles, pelmet LEDs, or hatches.
+* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 47× 12W 3000K wide-beam deep COBs, 4× 7W 36° art gimbals, 3000K Kitchen under-cabinet lighting, 4× BLDC fans (3 bedrooms + 900 mm Kitchen), BR-03 ~7 m 2700K wash, and zero tracks, pelmet LEDs, or hatches.
 * **[[smart-home-automation|Smart Home & Automation]]** — In-wall Zigbee 3.0 relays, 50mm deep backboxes, neutral line runs, and BLDC fan regulator bypass.
 * **[[wifi-internet|Wi-Fi & Internet]]** — Owned GL.iNet Flint 2 + Beryl AX wired AP over in-wall Cat6, OpenWrt gateway, and DC UPS backup.
 

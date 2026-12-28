@@ -4,7 +4,7 @@ aliases: [u-setup-interiors, interiors-setup, soft-furnishings, u-soft-furnishin
 tags: [u-setup, interiors, soft-furnishings, paint]
 status: evergreen
 created: 2026-10-10
-updated: 2026-12-25
+updated: 2026-12-29
 ---
 
 [[index|← Back to Home Overview]]
@@ -76,4 +76,4 @@ Cohesive Japandi architectural palette calibrated for Floor 42 high-rise natural
 | 8 | **Kitchen `CW`+`KFG`** (S / **Unshaded**) | None (`RO` box straddles center mullion on `p. 11`) | Zero fabric above wet sink/hob; **install solar film BEFORE Kitchen 2 upper cabinets / RO box hang** | Solar film only | **`3M Prestige 70`** |
 | 9 | **Utility East uPVC** (E / **Unshaded**) | None (Sumadhura FM White 3-track uPVC enclosure) | Crack sash `>= 50 mm` on mesh track during dryer cycles & BGL ventilation | UV-rejection film or PVC sunscreen roller blind (`₹4k–₹6k`, shields Slab-2 quartz & Bosch ABS housings) | **UV Film / Blind** |
 
-* **Day-1 Execution Gates (Anjana / Bhavani / 3M):** Verify Drawing `W` jambs & MCB swing, MBR East SE-corner AC blower clear distance to South wall (`hvac-b6` `1,843 mm` is the copper pipe sleeve; mount `795 W × 258 D` `FXAQ40ARVE6` at `>= S350` to clear the `250 mm` curtain plane for a full `2,120 mm` wall-to-wardrobe pelmet, falling back to `1,820 mm` [`E300` stop] only if fixed builder drain locks AC inside `S0..S250`), builder 3-track uPVC mosquito mesh (`220 mm` pelmet buffer if surface-mounted), `W3` reveal depth (`>= 75 mm`), and builder glass type (single toughened vs. Low-E DGU for 3M written breakage warranty); flashlight-test `300–350 GSM` triple-weave vs. detachable 3-pass blackout at Bhavani. See setup/homz-communication-log.
+* **Day-1 Execution Gates (Ravi Reddy PM / Bhavani / 3M):** Verify Drawing `W` jambs & MCB swing, MBR East SE-corner AC blower clear distance to South wall (`hvac-b6` `1,843 mm` is the copper pipe sleeve; mount `795 W × 258 D` `FXAQ40ARVE6` at `>= S350` to clear the `250 mm` curtain plane for a full `2,120 mm` wall-to-wardrobe pelmet, falling back to `1,820 mm` [`E300` stop] only if fixed builder drain locks AC inside `S0..S250`), builder 3-track uPVC mosquito mesh (`220 mm` pelmet buffer if surface-mounted), `W3` reveal depth (`>= 75 mm`), and builder glass type (single toughened vs. Low-E DGU for 3M written breakage warranty); flashlight-test `300–350 GSM` triple-weave vs. detachable 3-pass blackout at Bhavani. See setup/homz-communication-log.
