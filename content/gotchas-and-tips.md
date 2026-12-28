@@ -4,7 +4,7 @@ aliases: [ high-rise-engineering-gotchas, engineering-gotchas, u-setup-gotchas, 
 tags: [u-setup, engineering, gotchas, failure-modes, protips]
 status: evergreen
 created: 2026-10-15
-updated: 2026-12-25
+updated: 2026-12-28
 ---
 
 [[index|← Back to Home Overview]]
@@ -110,7 +110,7 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
   * *Mitigation:* Audit every 6A/16A socket with an HT107 socket polarity tester during handover before releasing final contractor payouts.
 * **Basement 3 Matching Tile Stockpile (Pre-Demolition Sourcing) [Score: 8.4/10]:**
   * *Failure Mode:* Stripping builder granite and adjusting plumbing/electrical points damages wall dado and floor vitrified tiles; commercial retail tiles have mismatched dye lots resulting in visible, patchy repairs.
-  * *Mitigation:* Requisition 1–2 boxes of matching builder floor and wall tiles directly from the Sumadhura site maintenance stockpile in **Basement 3 (B3)** before Homz begins demolition.
+  * *Mitigation:* Check the **Basement 3 (B3)** maintenance store first, but Helpdesk reported zero spare tiles left in Dec 2026. Fallback OEM source (verified by residents): **Colortiles (Gujarat)** via **Vetta Surfaces, Kavuri Hills** (`800×800 mm` is discontinued; order `1600×800 mm` with a `10-day` lead time and cut to match).
 
 ---
 
@@ -122,5 +122,7 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
   * *Rule:* Unit B4206 (Tower B, Series 6) carries a mandatory **`₹15,000` non-refundable pre-NOC debris removal fee** payable to BREPL before NOC issuance (separate from Homz's `₹11,000` bagging/yard-shifting charge). Vendor must produce an active **Workmen Compensation (WC) Policy** upfront (owner holds sole liability for worker injuries). NOC validity is strictly **60 days with zero extensions**; time issuance to physical site mobilization rather than factory fabrication.
 * **Work Hours, Site Conduct & Cupboard PVC Sheet [Score: 9.1/10]:**
   * *Rule:* Strictly **09:00 AM–06:00 PM, Monday–Saturday** (zero work on Sundays/public holidays; post-06:00 PM presence causes permanent removal and gate pass cancellation). Mandatory floor protection sheet, **PVC sheet between wall and cupboard** (Vendor Clause 10), helmets gate-to-flat, stilt-level service lift only, zero flat toilet usage, outside vendor parking, and one authorized representative present during material deliveries.
+* **Material Truck Pre-Approval, Yard Theft & Fire Alarm Check (Dec 2026 Field Alerts) [Score: 9.2/10]:**
+  * *Rule:* Email `fm.sumadhuraolympus.hyd@gmail.com` before every interior material truck arrives (East Gate only) and pre-clear tool entry for external technicians, or security holds vehicles `1+ hour`. Label quartz slabs left at the East Gate cutting yard (stone thefts reported) and lock flat access tightly (~100 brass door-handle thefts + fitting theft reported). Verify B4206's ceiling fire alarm red blinking LED and raise a MyGate test ticket post-interiors (inactive detectors reported in Dec 2026).
 * **Corridor, Entrance & Balcony Fire Bans [Score: 9.0/10]:**
   * *Rule:* Wooden corridor shoe racks, external Mild Steel (MS) security doors, corridor wall panelling, balcony/utility MS grills, and corridor pots are strictly banned. Any corridor metal shoe rack must sit **`45 cm` above finished floor (AFF)** within **`70 × 135 × 18 cm`** (removable on fire audit; deferred by default in favor of interior foyer credenza). Secure written BREPL clearance before Utility White uPVC glazing or balcony SS316 invisible grilles (NOC Owner Clause 9).
