@@ -38,10 +38,10 @@ Master technical specification for the local-first automation layer: in-wall Zig
 * **Zero Analog Regulators:** Conventional rheostat wall regulators must be completely bypassed in the switchboard. BLDC electronics require constant 230V; feeding chopped voltage destroys the internal inverter PCB.
 * **Structural Anchoring & Vibration Isolation:** Never hang fans from false ceiling gypsum or GI framing. Anchor downrods directly to the RCC slab J-hook via heavy-duty MS extensions with dense rubber isolation grommets.
 * **False Ceiling Clearances & Anti-Strobe Rules:**
-  * **Height:** Maintain 2.45–2.60 m finished floor-to-blade clearance. Size downrods specifically to finished false ceiling drop.
+  * **Height:** Maintain **`Δz = 220–250 mm` finished blade-to-gypsum drop** (`~2,650–2,680 mm` AFF in `+100 mm` bedrooms; `~2,450–2,480 mm` AFF in `+300 mm` Kitchen on `3,000 mm` RCC slab) so downrod creep never extends white-baffle strobe spill while preserving quiet top airflow.
   * **Top Clearance:** Maintain $\ge 250\text{ mm}$ clearance between blades and false ceiling face.
   * **Anti-Strobe Lighting Gate (Deep-Baffle `50°–60°` COBs):** Maintain **`>= R_blade + 300 mm`** center-to-center (`>= 300 mm` outside fan blade tips): **`>= 900 mm`** for `1,200 mm` bedroom fans and **`>= 750 mm`** for the `900 mm` Kitchen fan (all `47` COBs pass with `+283–357 mm` margin; older `600 mm` off tips / `1,200 mm` center rule applied to wide `120°` flat panels).
-* **Active Ceiling Fans (`4×` BLDC at Verified Builder RCC Hooks):** **`3×` `1,200 mm`** (MBR, BR-01, BR-02) + **`1×` `900 mm`** compact Kitchen fan on the verified `electrical-b6` center `FH` (`~W2,125 × S2,000 mm`, short `~200 mm` downrod; zero slab drilling; tape-verify `~180 mm` clearance from Heat Detector `H` on Day 1 and run OFF/Speed 1 during open-flame cooking so chimney capture stays intact). Drawing, Living, Dining, and BR-03 exclude ceiling fans.
+* **Active Ceiling Fans (`4×` BLDC at Verified Builder RCC Hooks):** **`3×` `1,200 mm`** (MBR, BR-01, BR-02) + **`1×` `900 mm`** compact Kitchen fan on the verified `electrical-b6` center `FH` (`~W2,125 × S2,000 mm`, `425–450 mm` (`18"`) MS downrod anchored before Kitchen gypsum closes for `Δz = 220–250 mm` below gypsum; verify bedroom `225–260 mm` box rods before buying extras; zero slab drilling; tape-verify `~180 mm` clearance from Heat Detector `H` on Day 1 and run OFF/Speed 1 during open-flame cooking so chimney capture stays intact). Drawing, Living, Dining, and BR-03 exclude ceiling fans.
 
 ---
 

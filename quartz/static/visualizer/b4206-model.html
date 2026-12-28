@@ -2597,10 +2597,10 @@ function addSurfaceIPFixture(cx, cz, is3000K, tag, title, desc) {
   [3.46, 6.56],
   // Kitchen (6× 12W 3000K bezel-clear 3×2: W1300=11.37, W2290=12.36, E980=13.35 × N850=8.44, S980=10.55; +94–124mm bezel clear of all open loft shutters & >=974mm off H + 3000K under-cabinet strips)
   [11.37, 8.44], [12.36, 8.44], [13.35, 8.44], [11.37, 10.55], [12.36, 10.55], [13.35, 10.55],
-  // MBR + Alcove (6× 3×2 main COBs: W700=0.77, W2300=2.37, E650=3.36 × N650=8.24, S1150=10.38 [+89mm bezel clear of South wardrobe lofts, >=1,257mm off fan] + 1× NE alcove E990=4.72 [+114mm bezel clear of glass door])
-  [0.77, 8.24], [2.37, 8.24], [3.36, 8.24], [0.77, 10.38], [2.37, 10.38], [3.36, 10.38], [4.72, 8.24],
-  // BR-01 Study/Guest (6× 12W 3000K aligned 3×2: W700=6.55, W1550=7.40, E580=9.35 × N700=8.29, S1220=10.31 [+64mm bezel clear of South wardrobe lofts, >=1,206mm off fan])
-  [6.55, 8.29], [7.40, 8.29], [9.35, 8.29], [6.55, 10.31], [7.40, 10.31], [9.35, 10.31],
+  // MBR + Alcove (6× symmetric 3×2 main COBs: W700=0.77, W2000=2.07, E700=3.31 × N650=8.24, S1150=10.38 [+89mm bezel clear of South wardrobe lofts, >=1,091mm off fan & SD] + 1× NE alcove E990=4.72 [+114mm bezel clear of glass door])
+  [0.77, 8.24], [2.07, 8.24], [3.31, 8.24], [0.77, 10.38], [2.07, 10.38], [3.31, 10.38], [4.72, 8.24],
+  // BR-01 Study/Guest (6× 12W 3000K balanced 3×2: W700=6.55, W1900=7.75, E700=9.23 × N700=8.29, S1220=10.31 [+64mm bezel clear of South wardrobe lofts, >=984mm off fan & >=863mm off SD])
+  [6.55, 8.29], [7.75, 8.29], [9.23, 8.29], [6.55, 10.31], [7.75, 10.31], [9.23, 10.31],
   // BR-02 Kabir (5× 12W 3000K: 3 East E1200=8.65 [N650=0.72, N1825=1.89, S650=3.06] + 2 West W600=6.45 [N650=0.72, S650=3.06]; +54/+104mm bezel clear of East wardrobe lofts, >=1,249mm off fan [E1200,N1825=1,325mm], >=1,043mm off SD [E1200,N1825=1,451mm])
   [6.45, 0.72], [8.65, 0.72], [8.65, 1.89], [6.45, 3.06], [8.65, 3.06],
   // BR-03 Home Gurudwara (5× 12W 3000K: West column W1200=12.89 [+74mm bezel clear of West wardrobe lofts] + East pair E1750=13.96 clearing SD 563mm & Chandoya 170mm)
@@ -2714,7 +2714,7 @@ const br03WashMeta = {
   hub.userData.meta = {
     tag: `BLDC CEILING FAN · ${room.toUpperCase()}`,
     title: 'BLDC Ceiling Fan (Direct RCC J-Hook Mount)',
-    desc: 'Anchored directly to verified builder RCC slab J-hook with rubber isolation bushing (never GI framing). Every deep-baffle 50°–60° COB passes the true optical strobe-free gate >= R_blade + 300mm (>=900mm for 1,200mm bedroom fans; >=750mm for 900mm Kitchen fan — actual min 1,033mm Kitchen / 1,206mm bedrooms). Drawing, Living, Dining, and BR-03 Gurudwara fans intentionally omitted (washrooms have no ceiling fans).',
+    desc: 'Anchored directly to verified builder RCC slab J-hook with rubber isolation bushing (never GI framing). Every deep-baffle 50°–60° COB passes the true optical strobe-free gate >= R_blade + 300mm (>=900mm for 1,200mm bedroom fans; >=750mm for 900mm Kitchen fan — actual min 984mm BR-01 / 1,033mm Kitchen). Hold finished blade-to-gypsum drop at 220–250mm (pre-hang 425–450mm MS rod through +300mm Kitchen plenum before gypsum closes; verify 225–260mm bedroom box rods first). Drawing, Living, Dining, and BR-03 Gurudwara fans intentionally omitted (washrooms have no ceiling fans).',
     meta: '4 Fans Flat-Wide (3× 1,200mm Bedrooms + 1× 900mm Kitchen) · Drawing, Living, Dining & BR-03 Omitted'
   };
   inspectables.push(hub);
