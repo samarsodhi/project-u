@@ -53,7 +53,7 @@ A consolidated compilation of non-obvious engineering gotchas, resident communit
   * *Mitigation:* Frame false ceilings around existing sprinkler heads using certified two-piece escutcheon rings. Route height modifications strictly through the FM (Facility Management) fire engineering team.
 * **Anti-Strobe Lighting Geometry [Score: 9.3/10]:**
   * *Failure Mode:* Positioning recessed LED downlights above or within the sweep radius of ceiling fan blades creates severe, nauseating strobe flicker when the fan is spinning.
-  * *Mitigation:* Maintain a strict minimum **$\ge 600\text{ mm}$ horizontal clearance** between fan blade tips and any recessed downlight cone.
+  * *Mitigation:* For recessed deep-baffle `50°–60°` COBs, maintain **`>= 300 mm` horizontal clearance past fan blade tips** (`>= R_blade + 300 mm`: **`>= 900 mm`** center-to-center for `1,200 mm` fans, **`>= 750 mm`** for `900 mm` fans; wide `120°` flat panels require `~550–600 mm` past tips).
 * **Slab Mechanical Anchoring (Vibration Isolation) [Score: 9.1/10]:**
   * *Failure Mode:* Hanging ceiling fans from false ceiling gypsum framing causes joint cracking and converts the ceiling plenum into an acoustic drum.
   * *Mitigation:* Bolt downrods directly into the RCC (Reinforced Cement Concrete) slab J-hook using heavy MS (Mild Steel) extension rods with dense rubber isolation bushings at the hook shackle.
