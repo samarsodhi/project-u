@@ -162,6 +162,11 @@ Note: Will buy 1x 12W + 1x 7W physical sample first to tape-verify cutout, assem
 * **Plants (`20%`):** [Kokapet Nurseries](https://maps.google.com/?q=Plant+Nursery+Kokapet+Hyderabad) (*ZZ Raven* / *Sansevieria* + `5 kg` ballast pebbles).
 * **Direct Craft & Sacred Decor (`₹57k–₹72k`):** `1× GiTAGGED` 16"–20" Thanjavur Nataraja plate (`₹10k–₹16.5k`; `Devsabha` 27" fallback `₹44k`), `1×` SW terracotta floor urn + preserved stems (`₹7.5k–₹11k`), `1× Woodsify` Size L 3D World Map (`₹5.7k–₹9.5k`), `1× Rustle` wooden menu board (`₹7.5k–₹8.5k`), BR-03 `Ik Onkar` brass plaque + heritage print + Chaur/Rumala + `6×9 ft` Panja cotton dhurrie & khes (`~₹26k`).
 * **Online Tech & Appliances:** `in.modo.store` ([[smart-home-automation|Aqara]]), `robu.in` / `in.element14.com` (`WAGO`), Amazon/D2C ([[air-water-cleaning|Coway, Roborock]], [[audio-entertainment|Sonos]], [[wifi-internet|GL.iNet]]).
+* **Move-In Week Olympus Ops Check (Community Field Gates):**
+  1. **Daikin Post-Interior Deep Clean:** Book paid blower/coil deep cleaning (e.g., Arman via reference/olympus-community-intel) strictly after Wave 2 painting (Daikin's 3 free Year-1 visits wash filters only).
+  2. **Lock Swap on Handover:** Install `Aqara A100` (or swap builder lock cylinder) immediately when Homz returns keys to eliminate interior-crew key duplication risk.
+  3. **Utility & Prepaid Buffers:** Keep a `₹5,000+` MyGate prepaid electricity buffer (recharge servers frequently glitch) and visibly label B4206's shaft water isolation valve (prevents wrong-flat shutoffs).
+  4. **Basement Parking & Rodents:** Download and verify your Car Parking Allotment Letter in the Sumadhura App, and apply under-hood rodent repellent spray before parking in B1/cellars (rats actively chew car wiring harnesses).
 
 ---
 
