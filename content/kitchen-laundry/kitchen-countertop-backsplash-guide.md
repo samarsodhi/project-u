@@ -3,7 +3,7 @@ title: "Countertop & Backsplash Guide"
 aliases: [ kitchen-backsplash-guide, quartz-color-comparison, kitchen-countertop-colors, kitchen-quartz-color-guide]
 tags: [u-setup, kitchen, finishes, worktop]
 created: 2026-12-22
-updated: 2026-12-25
+updated: 2026-12-30
 status: evergreen
 ---
 
@@ -17,14 +17,14 @@ Open visual gallery, 2025–2026 directional `20 mm` pricing comparison, and sho
 
 ## 1. Fixed B4206 Palette & 2-Slab Cost Math
 
-Every option below is evaluated against these locked B4206 finishes under `3000K` LED lighting:
+Every option below is evaluated against these locked B4206 finishes under `4000K` CRI >= 90 LED lighting:
 
 * **Fixed Finishes:** Base/tall `3174 LU Brown Sugar` (`Rehau 110135`), wall/lofts/Utility/Vanity `158 LU Taupe` (`#9C9187`, `Rehau 112008`), Brushed Gold Gola (`EP-1819L-3M AB`) + `110 mm` Gold skirting, `0765 Morning Glory` (`#F0EFE8`, light reflectance value (LRV) 74), black Häfele Domino hob, and handmade 16-gauge stainless steel 304 (SS304) undermount sink.
 * **Why 2 Regular Slabs (`93–95 sq ft`) Save Money Over Jumbo (`113–117 sq ft`):** Kitchen (`49.62 sq ft`: two `605 mm` runs = `1,220 mm` paired), Utility folding (`9.3 sq ft`: `665 + 605 mm` = `1,280 mm`), and Lobby Vanity (`5.75 sq ft`; `64.7 sq ft` net) fit inside **2 Regular `3,050–3,100 × 1,400–1,450 mm` slabs** (`₹0` extra stone for Utility/Vanity; avoids paying for `20–24 sq ft` of jumbo offcuts). A quartz splash forces a 3rd slab and risks gas-hob scorching. Retain builder granite on the Utility South scrub sink (`5.39 sq ft`). *(Fabrication geometry: [[kitchen-laundry/|Kitchen & Laundry]].)*
 
 ## 2. Collated Visual Gallery (All 6 Open Looks + Swatch Board)
 
-All 6 renders lock B4206 cabinetry, Gold trim, `3000K` LEDs, zero upstand, and horizontal `600×1200 mm` satin-matte GVT, ordered from **Tier 1 value lean** down to **higher-cost designer veined options**:
+All 6 renders lock B4206 cabinetry, Gold trim, crisp `4000K` Kitchen LEDs (baseline warm-neutral renders retained as visual reference), zero upstand, and horizontal `600×1200 mm` satin-matte GVT, ordered from **Tier 1 value lean** down to **higher-cost designer veined options**:
 
 | **Look A (`Tier 1 Lean` · Calm Ivory + Linear Travertine)**<br>Plain/Fine-Grain Ivory Quartz (`AGL` / `JMQ` / `KalingaStone` Entry) | **Look B (`Tier 1 Thermal Floor` · No-Trivet Granite)**<br>Natural `Ivory Fantasy` Granite + Plain Warm-Ivory GVT |
 | :-: | :-: |
@@ -46,7 +46,7 @@ All 6 renders lock B4206 cabinetry, Gold trim, `3000K` LEDs, zero upstand, and h
 ## 3. Four Traps to Avoid
 
 1. **Unbranded Morbi quartz or engineered *marble*:** Local high-resin slabs (`₹200–₹280/sq ft`) yellow fast with *haldi* (`Dur < 7.0`), while composite *marble* (`JMQ Royal Marfil`, `KalingaStone Marble`) etches from lemon and tamarind. Mandate **Composite Quartz (`>= 90%`)** in writing.
-2. **Competing marble veins, glossy tiles, or 3D fluted/gritty matte tiles:** Gloss throws `3000K` LED glare, fluted grooves trap *tadka* oil (`r/Tile`), and chalky grit absorbs *haldi*. Stick to smooth satin-matte (`Satinato` / `Satin Matt`) only.
+2. **Competing marble veins, glossy tiles, or 3D fluted/gritty matte tiles:** Gloss throws `4000K` LED glare, fluted grooves trap *tadka* oil (`r/Tile`), and chalky grit absorbs *haldi*. Stick to smooth satin-matte (`Satinato` / `Satin Matt`) only.
 3. **Cool whites, dark quartz, or `75–100 mm` upstands:** Cool whites muddy `158 LU`, dark quartz vanishes into `3174 LU`, and upstands trap grease while forcing cuts into `600 mm` tiles.
 4. **Rigid grout at the 90° counter joint:** Per Tile Council of North America (`TCNA EJ171`), cabinet settlement (`1–2 mm`) cracks rigid grout. Use `MYK Laticrete SP-100` epoxy on vertical tile joints only, and `2 mm` 100% neutral-cure sanitary silicone (non-acetoxy) along the counter joint.
 
@@ -79,7 +79,7 @@ Kitchen installed costs cover `~72 sq ft` (`9–10` rectified tiles: `62.31 sq f
 
 ## 6. Showroom & Site Sign-Off Gates
 
-* [ ] **Live Quote & Stain Gate (Quartz):** Demand **Regular `3,050–3,100 × 1,400–1,450 mm`**, **`20 mm` thickness**, and **"Composite Quartz (`90%+`)"** (never marble) in writing. Inspect full slabs under `3000K` beside `3174 LU`/`158 LU`/`0765` and run a 4-hr *haldi*, oil, lemon, and tea test on a cut offcut (if Tier 1 quartz ghosts yellow, reconsider Bretonstone or pivot to Look B granite).
+* [ ] **Live Quote & Stain Gate (Quartz):** Demand **Regular `3,050–3,100 × 1,400–1,450 mm`**, **`20 mm` thickness**, and **"Composite Quartz (`90%+`)"** (never marble) in writing. Inspect full slabs under `4000K` CRI >= 90 LED beside `3174 LU`/`158 LU`/`0765` and run a 4-hr *haldi*, oil, lemon, and tea test on a cut offcut (if Tier 1 quartz ghosts yellow, reconsider Bretonstone or pivot to Look B granite).
 * [ ] **Oil-Wipe Gate (Tile):** Smear oil and *haldi* on the live satin-matte batch and confirm clean one-pass wiping before booking `6–7` single-batch boxes.
 * [ ] **Fabrication & Joint Spec:** Tape-verify Lobby Vanity width before Slab-2 nesting (`69%` utilization leaves zero room for miscuts). Pre-cut slabs to `<= 2.4–2.8 m` at the East Gate stone yard (clears `2.1 m` lift), enforce `>= 5 mm` hob radii and welded SS304 sink cradle, omit upstands, and seal the 90° counter joint with `2 mm` neutral-cure silicone (`TCNA EJ171`).
 * [ ] **Utility UV Protection:** Install `₹4k–₹6k` UV film or sunscreen blind on Utility East unplasticized polyvinyl chloride (uPVC) glazing to shield Slab-2 quartz and Bosch panels from Floor-42 morning UVA; retain builder granite on the South scrub sink ([[rooms/utility]]).
