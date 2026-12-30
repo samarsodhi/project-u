@@ -376,7 +376,7 @@
       <div class="seg">
         <button class="btn" id="mode-day">☀ Daylight</button>
         <button class="btn active" id="mode-active">💡 4000K</button>
-        <button class="btn" id="mode-night">🌙 3K/2.7K</button>
+        <button class="btn" id="mode-night">🌙 3000K</button>
       </div>
     </div>
 
@@ -436,7 +436,7 @@
 
 <div id="walk-dock">
   <button class="wd-btn" id="btn-auto-tour" title="Cinematic Guided Home Tour through Doorways (Space)">▶ Tour</button>
-  <button class="wd-btn" id="btn-walk-mood" title="Cycle Daylight / 4000K Active / 3000K+2700K Evening (L)">💡 4000K</button>
+  <button class="wd-btn" id="btn-walk-mood" title="Cycle Daylight / 4000K Active / 3000K Evening (L)">💡 4000K</button>
   <div class="wd-div"></div>
   <button class="wd-btn" id="btn-eye-height" title="Switch Standing (5'3&quot;) vs Seated Sofa/Desk (3'9&quot;) Eye Height (C)">🧍 5'3"</button>
   <button class="wd-btn active" id="btn-fov-toggle" title="Switch Wide 68° Architectural Lens vs 52° Natural Eye (F)">👁 68°</button>
@@ -521,7 +521,7 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.08;
 wrap.appendChild(renderer.domElement);
 
-// Subtle procedural PMREM reflections (Daylight only; disabled in 2700K Evening for authentic warm mood)
+// Subtle procedural PMREM reflections (Daylight only; disabled in indoor lighting scenes for authentic mood)
 let dayEnvTexture = null;
 try {
   const pmrem = new THREE.PMREMGenerator(renderer);
@@ -1209,7 +1209,7 @@ function addFloorLamp(x, z, title, desc, metaStr, isArc = false) {
   pole.position.set(x, isArc ? 0.88 : 0.66, z);
   const shade = new THREE.Mesh(new THREE.CylinderGeometry(0.11, 0.17, 0.22, 18), MAT.lampShade);
   shade.position.set(x + (isArc ? -0.25 : 0), isArc ? 1.66 : 1.26, z);
-  shade.userData.meta = { tag: 'LIGHTING · 2700K CRI 90+', title, desc, meta: metaStr };
+  shade.userData.meta = { tag: 'LIGHTING · 3000K CRI 90+', title, desc, meta: metaStr };
   inspectables.push(shade);
   g.add(base, pole, shade);
   decorGroup.add(g);
@@ -1497,8 +1497,8 @@ const lantern = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.18, 0.34, 12),
 lantern.position.set(0.67, 2.02, 4.83);
 lantern.userData.meta = {
   tag: 'DRAWING · SW CORNER AMBIENT LANTERN (RCC DROP)', title: 'Hand-Pierced Solid Brass Pendant Lantern (16")',
-  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop in Drawing SW corner (W600, S580 off interior faces; warming SW floor vase, West Nataraja & South carpet corner); 4W–5W warm 2700K filament bulb wired to plain ON/OFF relay (non-dimmable).',
-  meta: '2700K Filament · Direct RCC Drop · Plain ON/OFF'
+  desc: 'Suspended at 2,020mm AFF via direct RCC slab drop in Drawing SW corner (W600, S580 off interior faces; warming SW floor vase, West Nataraja & South carpet corner); 4W–5W warm 3000K filament bulb wired to plain ON/OFF relay (non-dimmable).',
+  meta: '3000K Filament · Direct RCC Drop · Plain ON/OFF'
 };
 inspectables.push(lantern); decorGroup.add(lantern);
 addBox(decorGroup, 0.012, 0.62, 0.012, 0.67, 2.49, 4.83, MAT.brass);
@@ -1551,7 +1551,7 @@ addBox(decorGroup, 0.105, 0.032, 0.105, 0.30, 0.586, 2.18, MAT.darkMetal, {
 // Exact 20" (508mm Ø = 0.254m radius) Thanjavur relief plate proportions per art-wall-decor.md
 const natMeta = {
   tag: 'DRAWING · WEST WALL NATARAJA (EXACT 20" Ø)', title: 'GiTAGGED 16"–20" Tri-Metal Thanjavur / Brass Nataraja Wall Relief',
-  desc: 'Mounted flush at 1.36m eye level on burnished Morning Glory 0765 West wall between TV console and SW corner vase via dual 8×50mm Fischer masonry plugs; warmed by the adjacent SW corner 2700K brass pendant lantern (dedicated ceiling gimbal removed).',
+  desc: 'Mounted flush at 1.36m eye level on burnished Morning Glory 0765 West wall between TV console and SW corner vase via dual 8×50mm Fischer masonry plugs; warmed by the adjacent SW corner 3000K brass pendant lantern (dedicated ceiling gimbal removed).',
   meta: 'West Wall (z=4.38m) · ₹9,925–₹16,500 (Tier 1 Recommended)'
 };
 const natBack = new THREE.Mesh(new THREE.CylinderGeometry(0.254, 0.254, 0.024, 32), MAT.bronze);
@@ -1629,7 +1629,7 @@ addBox(furnGroup, 0.04, 0.50, 0.04, 3.88, 0.25, 0.88, MAT.darkMetal);
 addBox(furnGroup, 0.04, 0.50, 0.04, 3.44, 0.25, 1.32, MAT.darkMetal);
 addBox(furnGroup, 0.04, 0.50, 0.04, 3.88, 0.25, 1.32, MAT.darkMetal);
 
-addFloorLamp(3.72, 0.42, 'Orange Tree Velar Marble & Brass Arc Floor Lamp', 'Heavy marble base tucked at NE corner arching over 3+2 leather suite with warm 2700K SOLHETTA E27 bulb.', 'Budget: ₹12k–₹13.3k', true);
+addFloorLamp(3.72, 0.42, 'Orange Tree Velar Marble & Brass Arc Floor Lamp', 'Heavy marble base tucked at NE corner arching over 3+2 leather suite with warm 3000K Philips CRI 90+ E27 bulb.', 'Budget: ₹12k–₹13.3k', true);
 addCowayPurifier(1.36, 0.28, 'DRAWING');
 // Orange Tree Toshi Solid Wood Nesting Coffee Table Pair centered inside 3+2 leather suite
 const toshiMeta = {
@@ -2027,12 +2027,12 @@ const serigraphMeta = {
 [8.46, 10.60].forEach(sz => {
   addBox(decorGroup, 0.14, 0.09, 0.09, 0.14, 1.30, sz, MAT.brass, {
     tag: 'MASTER SUITE · READING SCONCE', title: 'EGLO SERAS Brushed-Brass Wall Spotlight (×2)',
-    desc: '2-axis rotatable GU10 head with frosted 2700K dimmable bulb + anti-glare honeycomb ring on trailing-edge dimmer.',
+    desc: '2-axis rotatable GU10 head with frosted 3000K CRI 90+ dimmable GU10 bulb + anti-glare honeycomb ring on trailing-edge dimmer.',
     meta: '1,300mm AFF · ₹2,056 ea'
   });
 });
 // Master Ambient Corner Floor Lamp + Coway Purifier
-addFloorLamp(3.68, 11.12, 'Orange Tree Ayra Brass Corner Floor Lamp', 'Soft 2700K evening wind-down light for co-sleeping years on Aqara T1 outlet.', 'Budget: ₹12,399');
+addFloorLamp(3.68, 11.12, 'Orange Tree Ayra Brass Corner Floor Lamp', 'Soft 3000K evening wind-down light for co-sleeping years on Aqara T1 outlet.', 'Budget: ₹12,399');
 addCowayPurifier(3.68, 9.65, 'MASTER SUITE');
 
 // South Wall 4-Door Wardrobe (exact 1,880 mm flush West wall x=0.07..1.95, 20-Dec 2D pp. 14–15)
@@ -2152,7 +2152,7 @@ const poangMeta = {
 };
 addBox(furnGroup, 0.68, 0.42, 0.72, 7.12, 0.24, 9.95, MAT.fabricOat, poangMeta);
 addBox(furnGroup, 0.52, 0.34, 0.44, 7.50, 0.17, 10.38, MAT.fabricOat, poangMeta);
-addFloorLamp(7.72, 10.12, 'Orange Tree Ayra Reading Floor Lamp', '2700K CRI 90+ warm reading lamp beside open bookshelf and POÄNG reading nook.', 'Budget: ₹12,399');
+addFloorLamp(7.72, 10.12, 'Orange Tree Ayra Reading Floor Lamp', '3000K CRI 90+ warm reading lamp beside open bookshelf and POÄNG reading nook.', 'Budget: ₹12,399');
 
 // ---------- G. BR-02 KABIR'S ROOM (x: 5.78..9.92, z: 0..3.78) ----------
 // Exact 2,450 mm East Wall Wardrobe FLUSH TO NORTH WALL (z: 0.07..2.52 per 20-Dec 2D pp. 17–18 & 28, leaving 1,190 mm clear at SE for D1 door!)
@@ -2217,7 +2217,7 @@ addBox(furnGroup, 0.80, 0.36, 0.68, 6.55, 0.18, 0.52, MAT.fabricSand, {
   desc: 'Tri-fold 80×68 cm reading pouffe by North window; preserves 900mm clear walk to NW washroom.',
   meta: 'Budget: ₹12,990'
 });
-addFloorLamp(6.04, 0.34, 'IKEA RÖDFLIK Light-Beige Floor Reading Lamp', '25 cm Ø slim base + rotatable light-beige enameled shade with brass accents, 2700K CRI 90+ (Non-standing wall option: Whispering Homes Nordic Wall Light LA-WL-07-127, ₹3,399).', 'Leaves 650mm clear on NW path · ₹8,980');
+addFloorLamp(6.04, 0.34, 'IKEA RÖDFLIK Light-Beige Floor Reading Lamp', '25 cm Ø slim base + rotatable light-beige enameled shade with brass accents, 3000K CRI 90+ (Non-standing wall option: Whispering Homes Nordic Wall Light LA-WL-07-127, ₹3,399).', 'Leaves 650mm clear on NW path · ₹8,980');
 
 // South Daybed + Henka Wall Sconce + South Wall 3D World Map (Alpha-keyed wood continents direct on Misty Breeze paint!) + Coway
 addBox(furnGroup, 1.95, 0.40, 0.96, 7.55, 0.20, 3.18, MAT.oakLight, {
@@ -2228,7 +2228,7 @@ addBox(furnGroup, 1.95, 0.40, 0.96, 7.55, 0.20, 3.18, MAT.oakLight, {
 addBox(furnGroup, 1.88, 0.18, 0.90, 7.55, 0.46, 3.18, MAT.bedLinen);
 addBox(decorGroup, 0.16, 0.22, 0.14, 8.38, 1.35, 3.65, MAT.oakLight, {
   tag: 'BR-02 KABIR · BEDTIME SCONCE', title: 'Orange Tree Henka Cane & Wood Wall Sconce',
-  desc: 'Mounted at 1,350mm AFF at East head-end of South daybed with 2700K CRI 90+ bulb.',
+  desc: 'Mounted at 1,350mm AFF at East head-end of South daybed with 3000K CRI 90+ bulb.',
   meta: 'Budget: ₹4,599'
 });
 // South Wall 3D World Map (1500×900mm) centered above daybed at x=7.35, y=1.52, z=3.695 facing North (-Z), 20cm clear of East Henka sconce
@@ -2236,7 +2236,7 @@ const mapPlane = new THREE.Mesh(new THREE.PlaneGeometry(1.50, 0.90), MAT.worldMa
 mapPlane.position.set(7.35, 1.52, 3.695); mapPlane.rotation.y = Math.PI;
 mapPlane.userData.meta = {
   tag: 'BR-02 KABIR · SOUTH WALL (EXACT 150×90cm)', title: 'Woodsify 3D Multilayer Birch World Map (Size L)',
-  desc: 'Exact 1500×900mm wood continents mounted directly on cured South wall Morning Glory 0765 Royale paint above daybed (20cm clear of East Henka sconce, no BWP backer); naturally illuminated by the 5-COB 4000K ambient wash (day/active) and 2700K East Henka sconce (evening) (BR-02 map gimbals cut in dekho review to eliminate daybed glare, FS-1 sprinkler crowding & +100mm tilted-gimbal ceiling depth bottleneck).',
+  desc: 'Exact 1500×900mm wood continents mounted directly on cured South wall Morning Glory 0765 Royale paint above daybed (20cm clear of East Henka sconce, no BWP backer); naturally illuminated by the 5-COB 4000K ambient wash (day/active) and 3000K East Henka sconce (evening) (BR-02 map gimbals cut in dekho review to eliminate daybed glare, FS-1 sprinkler crowding & +100mm tilted-gimbal ceiling depth bottleneck).',
   meta: 'South Wall Above Daybed · ₹5,689–₹9,540'
 };
 inspectables.push(mapPlane); decorGroup.add(mapPlane);
@@ -2265,7 +2265,7 @@ const rumalaMeta = {
 addBox(decorGroup, 0.56, 0.05, 0.72, pkX - 0.02, 0.725, pkZ, MAT.goldProfile, rumalaMeta); // Silk Rumala Sahib drape
 addBox(decorGroup, 0.025, 0.025, 0.34, pkX - 0.18, 0.76, pkZ + 0.32, MAT.brass, rumalaMeta); // Turned brass Chaur Sahib handle
 addBox(decorGroup, 0.04, 0.035, 0.22, pkX - 0.18, 0.76, pkZ + 0.04, MAT.bedLinen, rumalaMeta); // White Chaur Sahib plume
-// Concealed ~7m 2700K East+North wash is modeled flush inside the ceiling cove in ceilingFixturesGroup (Section 8) so it never floats above cut walls in Dollhouse.
+// Concealed ~7m 3000K East+North wash is modeled flush inside the ceiling cove in ceilingFixturesGroup (Section 8) so it never floats above cut walls in Dollhouse.
 // 18" (457mm Ø) Circular Handcrafted Solid Brass Ik Onkar Medallion on North sacred wall (Upright CircleGeometry UV fix!)
 const ikMeta = {
   tag: 'BR-03 · SACRED CALLIGRAPHY (EXACT 18" Ø)', title: '18" (457 mm Ø) Handcrafted Solid Brass Ik Onkar Medallion',
@@ -2450,7 +2450,7 @@ dayWindowBays.forEach(([x, y, z, col, intensity, dist]) => {
   dayWindowLightsGroup.add(wl);
 });
 
-// Color Law: "4000K Active & Task, 3000K Accent & Sacred, 2700K Bedtime" (Two Clean Aqara Scenes — Never Mix 4000K Ceilings with 2700K Lamps)
+// Two-Kelvin Color Law: "4000K Active & Task · 3000K Mood & Accent" (Zero 2700K; Two Clean Aqara Scenes)
 // SCENE 1 (4000K ACTIVE): 47× Unified 4000K 12W Wide-Beam COBs + 4000K Kitchen Under-Cabinet Strips + 4000K MBR/Puja Mirrors + 4000K Utility
 const activePoints = [
   [2.05, 2.45, 2.50, 0xF6F9FF, 3.15, 8.2],    // Drawing Room 6× 12W 4000K COBs
@@ -2477,17 +2477,17 @@ activePoints.forEach(([x, y, z, col, intensity, dist]) => {
 });
 activeLightsGroup.visible = false;
 
-// SCENE 2 (EVENING 3000K ACCENT + 2700K BEDTIME — 4000K COBs OFF): Art Gimbals, BR-03 3000K Wash, 3000K Dining Pendant & Lobby Mirror, 3000K Balconies, 2700K Lamps/Sconces
+// SCENE 2 (EVENING 3000K MOOD & ACCENT — 4000K COBs OFF): Art Gimbals, BR-03 3000K Wash, 3000K Dining Pendant & Lobby Mirror, 3000K Balconies & All 3000K Lamps/Sconces
 const eveningPoints = [
-  [3.40, 1.72, 0.72, 0xFFC272, 2.05, 6.4],    // Drawing 2700K Velar Arc Floor Lamp (COBs OFF)
+  [3.40, 1.72, 0.72, 0xFFDEA8, 2.10, 6.6],    // Drawing 3000K Velar Arc Floor Lamp
   [1.80, 2.05, 4.69, 0xFFDBA4, 2.15, 4.4],    // Drawing South 2× 7W 36D 3000K Honeycomb Gimbals on Persian Carpet
-  [0.67, 2.02, 4.83, 0xFFB866, 2.05, 5.2],    // Drawing SW Corner Pierced Brass Pendant (4–5W 2700K filament)
+  [0.67, 2.02, 4.83, 0xFFD99E, 2.05, 5.2],    // Drawing SW Corner Pierced Brass Pendant (4–5W 3000K filament)
   [7.24, 2.25, 4.40, 0xFFDBA4, 2.35, 5.8],    // Living North 2× 7W 36D 3000K Art Gimbals on N550 line (W2450 & W3725)
-  [5.20, 1.45, 6.50, 0xFFC272, 1.95, 6.4],    // Living 2700K Ayra Floor Lamp (COBs OFF)
+  [5.20, 1.45, 6.50, 0xFFDEA8, 2.00, 6.4],    // Living 3000K Ayra Floor Lamp
   [12.44, 1.65, 5.65, 0xFFDCA6, 3.05, 7.6],   // Dining Rigid-Rod 3000K Pendant (dimmed, 850–950mm above table)
-  [2.15, 1.45, 9.55, 0xFFBE6C, 2.15, 6.2],    // MBR 2× 2700K Dimmed Sconces + 2700K Corner Floor Lamp (COBs OFF bedtime)
-  [8.15, 1.55, 9.95, 0xFFC476, 1.95, 5.8],    // BR-01 3000K Bookshelf LED + 2700K Ayra Reading Floor Lamp
-  [7.40, 1.50, 2.10, 0xFFC476, 1.90, 5.8],    // BR-02 3000K Niche LED + 2700K Henka / RÖDFLIK Lamps
+  [2.15, 1.45, 9.55, 0xFFDEA8, 2.20, 6.2],    // MBR 2× 3000K Dimmed Sconces + 3000K Corner Floor Lamp
+  [8.15, 1.55, 9.95, 0xFFDEA8, 2.00, 5.8],    // BR-01 3000K Bookshelf LED + 3000K Ayra Reading Floor Lamp
+  [7.40, 1.50, 2.10, 0xFFDEA8, 1.95, 5.8],    // BR-02 3000K Niche LED + 3000K Henka / RÖDFLIK Lamps
   [13.85, 2.45, 1.88, 0xFFD9A0, 2.85, 7.4],   // BR-03 Gurudwara ~7m East+North 3000K Wash (sole 75W 24V IP67 driver) + 3000K Glass Bay
   [10.77, 1.85, 3.18, 0xFFDEA8, 1.75, 4.6],   // Common Vanity Lobby 3000K CRI 95+ Arch Mirror Halo (Evening Feature)
   [15.15, 2.25, 5.03, 0xFFDEA8, 1.65, 5.2],   // East Sit-Out 2× 6W–9W 3000K IP65 Surface Ceiling Lights
@@ -2757,7 +2757,7 @@ const br03WashMeta = {
   [0.20, 0.80, 0.17, 7.97, 'MBR West W3 (200 × 800 mm Cutout; Inside-Reveal Cordless Blackout Roller)'],
   [1.40, 0.20, 9.18, 11.43, 'BR-01 South W2 (200 × 1,400 mm Bare-RCC Pelmet; Flush w/ 2,585 mm Wardrobe = 3,985 mm, 0 mm Overlap)'],
   [2.10, 0.22, 6.98, 0.18, 'BR-02 Kabir North W1 (+NEW 200–220 mm Bare-RCC Pelmet, +350–400 mm East Stack)'],
-  [0.25, 3.60, 15.585, 1.89, 'BR-03 East W1 (250 × 3,600 mm Full-Wall Bare-RCC Double-Track Sheer + 2700K Wash Pelmet)'],
+  [0.25, 3.60, 15.585, 1.89, 'BR-03 East W1 (250 × 3,600 mm Full-Wall Bare-RCC Double-Track Sheer + 3000K Wash Pelmet)'],
 ].forEach(([w, d, cx, cz, desc]) => {
   addBox(ceilingFixturesGroup, w, 0.04, d, cx, WALL_FULL_H - 0.02, cz, pelmetRecessMat, {
     tag: 'RECESSED CURTAIN PELMET · DRAPERY ONLY',
@@ -2781,7 +2781,7 @@ const br03WashMeta = {
   ceilingFixturesGroup.add(hook);
 });
 
-// Walk-Mode Floor 42 Hyderabad Skyline Sky Dome (Daylight & Twilight 2700K)
+// Walk-Mode Floor 42 Hyderabad Skyline Sky Dome (Daylight & Evening)
 function makeSkyDomeTex(isNight) {
   const c = document.createElement('canvas'); c.width = 1024; c.height = 512;
   const g = c.getContext('2d');
@@ -3515,7 +3515,7 @@ function drawMinimap() {
 let currentPreset = PRESETS[0];
 let camAnim = null;
 let walkMode = false;
-let lightMode = 'active'; // 'day' | 'active' (4000K) | 'evening' (3000K/2700K COBs-OFF)
+let lightMode = 'active'; // 'day' | 'active' (4000K) | 'evening' (3000K COBs-OFF)
 let preWalkWallMode = 'cut';
 let walkYaw = 0, walkYawTarget = 0;
 let walkPitch = 0, walkPitchTarget = 0;
@@ -4389,7 +4389,7 @@ function applyLightingIntensities() {
     sunLight.intensity = 0.02;
     renderer.toneMappingExposure = walkMode ? 0.94 : 0.98;
   } else if (lightMode === 'evening') {
-    scene.environment = null; // COBs-OFF warm 3000K accent + 2700K bedtime sanctuary
+    scene.environment = null; // COBs-OFF unified 3000K warm evening mood
     dayWindowLightsGroup.visible = false;
     hemiLight.color.setHex(0xFFE0B5);
     hemiLight.groundColor.setHex(0x423326);
@@ -4418,13 +4418,13 @@ function setLighting(mode) {
   document.getElementById('mode-active').classList.toggle('active', isActive);
   document.getElementById('mode-night').classList.toggle('active', isEvening);
   btnWalkMood.classList.toggle('active', isIndoor);
-  btnWalkMood.textContent = isActive ? '💡 4000K' : (isEvening ? '🌙 3K/2.7K' : '☀ Day');
+  btnWalkMood.textContent = isActive ? '💡 4000K' : (isEvening ? '🌙 3000K' : '☀ Day');
   activeLightsGroup.visible = isActive;
   nightLightsGroup.visible = isEvening;
   scene.background.set(isIndoor ? 0x0B0D12 : 0x1A202C);
   skyDomeMat.map = isIndoor ? skyNightTex : skyDayTex;
   skyDomeMat.needsUpdate = true;
-  // Clean Aqara Scene Separation: 4000K COBs & Kitchen under-cab ON in Active; 3000K Accents + 2700K Lamps ON in Evening (COBs OFF)
+  // Two-Kelvin Aqara Scenes: 4000K Active & Task ON in Active; Unified 3000K Mood & Accents ON in Evening (COBs OFF)
   cobCore4000Mat.emissiveIntensity = isActive ? 2.35 : 0.08;
   underCabGlowMat.emissiveIntensity = isActive ? 2.10 : 0.12;
   cobCore3000Mat.emissiveIntensity = isEvening ? 2.20 : 0.10;
