@@ -182,6 +182,26 @@
     box-shadow: 0 14px 36px rgba(0,0,0,0.55); user-select: none;
   }
   #walk-dock.show { display: flex; }
+  .mood-hint { font-size: 9.5px; color: var(--muted); margin-top: 4px; letter-spacing: 0.2px; }
+  #walk-pad {
+    position: fixed; left: 16px; bottom: 20px; z-index: 26;
+    display: none; grid-template-columns: repeat(3, 36px); grid-template-rows: repeat(2, 36px); gap: 5px;
+    padding: 7px; border-radius: 14px;
+    background: var(--panel); backdrop-filter: blur(14px);
+    border: 1px solid var(--border); box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+    user-select: none; touch-action: none;
+  }
+  #walk-pad.show { display: grid; }
+  .wp-ctl {
+    appearance: none; border: 1px solid rgba(255,255,255,0.10);
+    background: rgba(255,255,255,0.06); color: var(--text);
+    border-radius: 9px; font-size: 13px; font-weight: 700; cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.12s, border-color 0.12s, transform 0.08s;
+  }
+  .wp-ctl:hover { background: rgba(255,255,255,0.14); border-color: rgba(212,168,83,0.45); }
+  .wp-ctl.pressed { background: rgba(212,168,83,0.28); border-color: var(--accent); color: #fff; transform: scale(0.95); }
+  @media (max-width: 767px) { #walk-pad { left: 10px; bottom: 64px; grid-template-columns: repeat(3, 34px); grid-template-rows: repeat(2, 34px); } }
   #tour-progress {
     position: absolute; left: 0; bottom: 0; height: 2.5px; width: 0%;
     background: linear-gradient(90deg, #d4a853, #f8dfa0);
@@ -372,12 +392,13 @@
   </div>
   <div class="hud-body">
     <div>
-      <div class="sec-label">Lighting Mood</div>
+      <div class="sec-label">Lighting Circuits</div>
       <div class="seg">
-        <button class="btn" id="mode-day">☀ Daylight</button>
-        <button class="btn active" id="mode-active">💡 4000K</button>
-        <button class="btn" id="mode-night">🌙 3000K</button>
+        <button class="btn" id="mode-day" title="Floor 42 Natural Daylight (Indoor Lights OFF)">☀ Daylight</button>
+        <button class="btn active" id="mode-active" title="Toggle 4000K Ceilings & Task (Can combine with 3000K)">💡 4000K</button>
+        <button class="btn" id="mode-night" title="Toggle 3000K Lamps, Gimbals & Accents (Can combine with 4000K)">✨ 3000K</button>
       </div>
+      <div class="mood-hint" id="lighting-status">4000K Active · click 3000K to combine both</div>
     </div>
 
     <div>
@@ -434,9 +455,20 @@
 </div>
 <div id="room-picker"></div>
 
+<div id="walk-pad" aria-label="Walkthrough Controls">
+  <button class="wp-ctl" data-wkey="turnL" title="Turn Left (Q / ←)">↺</button>
+  <button class="wp-ctl" data-wkey="fwd"   title="Walk Forward (W / ↑)">▲</button>
+  <button class="wp-ctl" data-wkey="turnR" title="Turn Right (E / →)">↻</button>
+  <button class="wp-ctl" data-wkey="left"  title="Step Left (A)">◄</button>
+  <button class="wp-ctl" data-wkey="back"  title="Walk Back (S / ↓)">▼</button>
+  <button class="wp-ctl" data-wkey="right" title="Step Right (D)">►</button>
+</div>
+
 <div id="walk-dock">
   <button class="wd-btn" id="btn-auto-tour" title="Cinematic Guided Home Tour through Doorways (Space)">▶ Tour</button>
-  <button class="wd-btn" id="btn-walk-mood" title="Cycle Daylight / 4000K Active / 3000K Evening (L)">💡 4000K</button>
+  <button class="wd-btn active" id="btn-walk-4k" title="Toggle 4000K Ceilings & Task (4)">💡 4K</button>
+  <button class="wd-btn" id="btn-walk-3k" title="Toggle 3000K Lamps & Accents (3)">✨ 3K</button>
+  <button class="wd-btn" id="btn-walk-day" title="Floor 42 Daylight (Both Circuits OFF)">☀ Day</button>
   <div class="wd-div"></div>
   <button class="wd-btn" id="btn-eye-height" title="Switch Standing (5'3&quot;) vs Seated Sofa/Desk (3'9&quot;) Eye Height (C)">🧍 5'3"</button>
   <button class="wd-btn active" id="btn-fov-toggle" title="Switch Wide 68° Architectural Lens vs 52° Natural Eye (F)">👁 68°</button>
@@ -2472,6 +2504,7 @@ const activePoints = [
 ];
 activePoints.forEach(([x, y, z, col, intensity, dist]) => {
   const pl = new THREE.PointLight(col, intensity, dist, 1.8);
+  pl.userData.baseIntensity = intensity;
   pl.position.set(x, y, z);
   activeLightsGroup.add(pl);
 });
@@ -2495,6 +2528,7 @@ const eveningPoints = [
 ];
 eveningPoints.forEach(([x, y, z, col, intensity, dist]) => {
   const pl = new THREE.PointLight(col, intensity, dist, 1.8);
+  pl.userData.baseIntensity = intensity;
   pl.position.set(x, y, z);
   nightLightsGroup.add(pl);
 });
@@ -3515,7 +3549,8 @@ function drawMinimap() {
 let currentPreset = PRESETS[0];
 let camAnim = null;
 let walkMode = false;
-let lightMode = 'active'; // 'day' | 'active' (4000K) | 'evening' (3000K COBs-OFF)
+let light4kOn = true;
+let light3kOn = false;
 let preWalkWallMode = 'cut';
 let walkYaw = 0, walkYawTarget = 0;
 let walkPitch = 0, walkPitchTarget = 0;
@@ -3554,7 +3589,11 @@ const walkToastEl = document.getElementById('walk-toast');
 const portalLayerEl = document.getElementById('portal-layer');
 const wpTooltipEl = document.getElementById('wp-tooltip');
 const btnAutoTour = document.getElementById('btn-auto-tour');
-const btnWalkMood = document.getElementById('btn-walk-mood');
+const btnWalk4k = document.getElementById('btn-walk-4k');
+const btnWalk3k = document.getElementById('btn-walk-3k');
+const btnWalkDay = document.getElementById('btn-walk-day');
+const walkPadEl = document.getElementById('walk-pad');
+const lightingStatusEl = document.getElementById('lighting-status');
 const btnEyeHeight = document.getElementById('btn-eye-height');
 const btnFovToggle = document.getElementById('btn-fov-toggle');
 const btnMmToggle = document.getElementById('btn-mm-toggle');
@@ -3753,10 +3792,33 @@ btnAutoTour.onclick = e => {
   if (autoTour.active) stopAutoTour();
   else startAutoTour();
 };
-btnWalkMood.onclick = e => {
-  e.stopPropagation();
-  setLighting(lightMode === 'active' ? 'evening' : (lightMode === 'evening' ? 'day' : 'active'));
-};
+btnWalk4k.onclick = e => { e.stopPropagation(); e.currentTarget.blur(); setLightingState(!light4kOn, light3kOn); };
+btnWalk3k.onclick = e => { e.stopPropagation(); e.currentTarget.blur(); setLightingState(light4kOn, !light3kOn); };
+btnWalkDay.onclick = e => { e.stopPropagation(); e.currentTarget.blur(); setLightingState(false, false); };
+
+// On-screen press-and-hold Walk Pad (mouse, trackpad & touch)
+walkPadEl.querySelectorAll('.wp-ctl').forEach(btn => {
+  const keyName = btn.dataset.wkey;
+  const press = e => {
+    e.preventDefault();
+    e.stopPropagation();
+    stopAutoTour();
+    dismissWalkToast();
+    interruptWalkGlide();
+    walkKeys[keyName] = true;
+    btn.classList.add('pressed');
+    try { btn.setPointerCapture(e.pointerId); } catch (_) {}
+  };
+  const release = e => {
+    if (e) e.stopPropagation();
+    walkKeys[keyName] = false;
+    btn.classList.remove('pressed');
+  };
+  btn.addEventListener('pointerdown', press);
+  btn.addEventListener('pointerup', release);
+  btn.addEventListener('pointercancel', release);
+  btn.addEventListener('lostpointercapture', release);
+});
 btnEyeHeight.onclick = e => {
   e.stopPropagation();
   walkSeated = !walkSeated;
@@ -3794,7 +3856,22 @@ function syncWalkAnglesFromCamera() {
   camera.rotation.z = 0;
 }
 
-function glideToWalkSpot(tx, tz, lookAt = null, duration = null, smoothStep = true, forceDirect = false) {
+function interruptWalkGlide() {
+  if (!walkGlide) return;
+  if (walkGlide.isEntrySwoop) {
+    // Finish entry swoop cleanly inside the target room so camera is never stranded outside exterior walls
+    camera.position.set(walkGlide.destX, walkEyeY, walkGlide.destZ);
+    if (walkGlide.finalYaw !== null) walkYaw = walkYawTarget = walkGlide.finalYaw;
+    if (walkGlide.pt1 !== null) walkPitch = walkPitchTarget = walkGlide.pt1;
+    camera.rotation.order = 'YXZ';
+    camera.rotation.y = walkYaw;
+    camera.rotation.x = walkPitch;
+    camera.rotation.z = 0;
+  }
+  walkGlide = null;
+}
+
+function glideToWalkSpot(tx, tz, lookAt = null, duration = null, smoothStep = true, forceDirect = false, isEntrySwoop = false) {
   const dest = new THREE.Vector3(
     Math.max(0.28, Math.min(15.62, tx)),
     walkEyeY,
@@ -3814,6 +3891,9 @@ function glideToWalkSpot(tx, tz, lookAt = null, duration = null, smoothStep = tr
     t: 0,
     dur,
     arc,
+    destX: dest.x,
+    destZ: dest.z,
+    isEntrySwoop,
     startY: camera.position.y,
     y0: walkYaw,
     finalYaw,
@@ -3836,6 +3916,7 @@ function goToTourNode(idx, fromAuto = false) {
 }
 
 function enterWalkMode(startPos = null, lookAtPos = null) {
+  if (document.activeElement && document.activeElement.blur) document.activeElement.blur();
   const wasWalking = walkMode;
   if (!wasWalking) preWalkWallMode = currentWallMode;
   walkMode = true;
@@ -3856,6 +3937,7 @@ function enterWalkMode(startPos = null, lookAtPos = null) {
   walkExitBtn.classList.add('show');
   document.getElementById('walk-bar').classList.add('show');
   walkDockEl.classList.add('show');
+  walkPadEl.classList.add('show');
   document.getElementById('minimap-wrap').classList.toggle('show', mmVisible);
   waypointGroup.visible = true;
   labelsLayer.style.display = 'none';
@@ -3879,13 +3961,13 @@ function enterWalkMode(startPos = null, lookAtPos = null) {
       currentTourIdx = matchedIdx >= 0 ? matchedIdx : 0;
       syncWalkAnglesFromCamera();
       const node = WALK_NODES[currentTourIdx];
-      glideToWalkSpot(node.pos[0], node.pos[1], node.look, 0.85, true, true);
+      glideToWalkSpot(node.pos[0], node.pos[1], node.look, 0.65, true, true, true);
       initialLabel = node.label;
     } else {
       syncWalkAnglesFromCamera();
       const targetPt = { x: camera.position.x, z: camera.position.z };
       resolveWalkCollision(targetPt);
-      glideToWalkSpot(targetPt.x, targetPt.z, [controls.target.x, controls.target.z], 0.55, true, true);
+      glideToWalkSpot(targetPt.x, targetPt.z, [controls.target.x, controls.target.z], 0.45, true, true, true);
       initialLabel = detectRoomName(targetPt.x, targetPt.z);
     }
   }
@@ -3931,6 +4013,8 @@ function exitWalkMode(returnToOverview = false) {
   walkExitBtn.classList.remove('show');
   document.getElementById('walk-bar').classList.remove('show');
   walkDockEl.classList.remove('show');
+  walkPadEl.classList.remove('show');
+  walkPadEl.querySelectorAll('.wp-ctl.pressed').forEach(b => b.classList.remove('pressed'));
   document.getElementById('minimap-wrap').classList.remove('show');
   document.getElementById('insp-actions').classList.remove('show');
   if (walkHudWasOpen) hud.classList.remove('collapsed');
@@ -4307,16 +4391,18 @@ window.addEventListener('keydown', e => {
       return;
     }
     if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight'].includes(e.key)) e.preventDefault();
-    if (k === 'w' || e.key === 'ArrowUp') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.fwd = true; }
-    else if (k === 's' || e.key === 'ArrowDown') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.back = true; }
-    else if (k === 'a') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.left = true; }
-    else if (k === 'd') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.right = true; }
-    else if (e.key === 'ArrowLeft' || k === 'q') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.turnL = true; }
-    else if (e.key === 'ArrowRight' || k === 'e') { stopAutoTour(); dismissWalkToast(); walkGlide = null; walkKeys.turnR = true; }
+    if (k === 'w' || e.code === 'KeyW' || e.key === 'ArrowUp') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.fwd = true; }
+    else if (k === 's' || e.code === 'KeyS' || e.key === 'ArrowDown') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.back = true; }
+    else if (k === 'a' || e.code === 'KeyA') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.left = true; }
+    else if (k === 'd' || e.code === 'KeyD') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.right = true; }
+    else if (e.key === 'ArrowLeft' || k === 'q' || e.code === 'KeyQ') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.turnL = true; }
+    else if (e.key === 'ArrowRight' || k === 'e' || e.code === 'KeyE') { stopAutoTour(); dismissWalkToast(); interruptWalkGlide(); walkKeys.turnR = true; }
     else if (e.key === 'Shift') walkKeys.shift = true;
     else if (e.key === '[') goToTourNode(currentTourIdx - 1);
     else if (e.key === ']') goToTourNode(currentTourIdx + 1);
-    else if (k === 'l') setLighting(lightMode === 'active' ? 'evening' : (lightMode === 'evening' ? 'day' : 'active'));
+    else if (e.key === '4') setLightingState(!light4kOn, light3kOn);
+    else if (e.key === '3') setLightingState(light4kOn, !light3kOn);
+    else if (k === 'l') cycleLightingPreset();
     else if (k === 'm') setMinimapVisible(!mmVisible);
     else if (k === 'c') btnEyeHeight.click();
     else if (k === 'f') btnFovToggle.click();
@@ -4344,12 +4430,12 @@ window.addEventListener('keydown', e => {
 });
 window.addEventListener('keyup', e => {
   const k = e.key.toLowerCase();
-  if (k === 'w' || e.key === 'ArrowUp') walkKeys.fwd = false;
-  else if (k === 's' || e.key === 'ArrowDown') walkKeys.back = false;
-  else if (k === 'a') walkKeys.left = false;
-  else if (k === 'd') walkKeys.right = false;
-  else if (e.key === 'ArrowLeft' || k === 'q') walkKeys.turnL = false;
-  else if (e.key === 'ArrowRight' || k === 'e') walkKeys.turnR = false;
+  if (k === 'w' || e.code === 'KeyW' || e.key === 'ArrowUp') walkKeys.fwd = false;
+  else if (k === 's' || e.code === 'KeyS' || e.key === 'ArrowDown') walkKeys.back = false;
+  else if (k === 'a' || e.code === 'KeyA') walkKeys.left = false;
+  else if (k === 'd' || e.code === 'KeyD') walkKeys.right = false;
+  else if (e.key === 'ArrowLeft' || k === 'q' || e.code === 'KeyQ') walkKeys.turnL = false;
+  else if (e.key === 'ArrowRight' || k === 'e' || e.code === 'KeyE') walkKeys.turnR = false;
   else if (e.key === 'Shift') walkKeys.shift = false;
 });
 window.addEventListener('blur', () => {
@@ -4380,7 +4466,24 @@ setWallMode('cut');
 document.querySelectorAll('[data-wall]').forEach(b => b.onclick = () => setWallMode(b.dataset.wall));
 
 function applyLightingIntensities() {
-  if (lightMode === 'active') {
+  const bothOn = light4kOn && light3kOn;
+  const indoorScale = bothOn ? 0.78 : 1.0;
+  activeLightsGroup.children.forEach(pl => {
+    if (pl.userData.baseIntensity !== undefined) pl.intensity = pl.userData.baseIntensity * indoorScale;
+  });
+  nightLightsGroup.children.forEach(pl => {
+    if (pl.userData.baseIntensity !== undefined) pl.intensity = pl.userData.baseIntensity * indoorScale;
+  });
+
+  if (bothOn) {
+    scene.environment = null;
+    dayWindowLightsGroup.visible = false;
+    hemiLight.color.setHex(0xF8F2E8); // Balanced warm-neutral blend when 4000K + 3000K run together
+    hemiLight.groundColor.setHex(0x524A40);
+    hemiLight.intensity = walkMode ? 0.28 : 0.32;
+    sunLight.intensity = 0.02;
+    renderer.toneMappingExposure = walkMode ? 0.92 : 0.95;
+  } else if (light4kOn) {
     scene.environment = null;
     dayWindowLightsGroup.visible = false;
     hemiLight.color.setHex(0xF2F6FF);
@@ -4388,7 +4491,7 @@ function applyLightingIntensities() {
     hemiLight.intensity = walkMode ? 0.30 : 0.34;
     sunLight.intensity = 0.02;
     renderer.toneMappingExposure = walkMode ? 0.94 : 0.98;
-  } else if (lightMode === 'evening') {
+  } else if (light3kOn) {
     scene.environment = null; // COBs-OFF unified 3000K warm evening mood
     dayWindowLightsGroup.visible = false;
     hemiLight.color.setHex(0xFFE0B5);
@@ -4407,37 +4510,55 @@ function applyLightingIntensities() {
     renderer.toneMappingExposure = walkMode ? 0.90 : 0.92;
   }
 }
-function setLighting(mode) {
-  if (mode === true) mode = 'evening';
-  else if (mode === false) mode = 'day';
-  lightMode = mode;
-  const isActive = mode === 'active';
-  const isEvening = mode === 'evening';
-  const isIndoor = isActive || isEvening;
-  document.getElementById('mode-day').classList.toggle('active', mode === 'day');
-  document.getElementById('mode-active').classList.toggle('active', isActive);
-  document.getElementById('mode-night').classList.toggle('active', isEvening);
-  btnWalkMood.classList.toggle('active', isIndoor);
-  btnWalkMood.textContent = isActive ? '💡 4000K' : (isEvening ? '🌙 3000K' : '☀ Day');
-  activeLightsGroup.visible = isActive;
-  nightLightsGroup.visible = isEvening;
+
+function setLightingState(on4k, on3k) {
+  light4kOn = Boolean(on4k);
+  light3kOn = Boolean(on3k);
+  const isDay = !light4kOn && !light3kOn;
+  const isIndoor = light4kOn || light3kOn;
+
+  document.getElementById('mode-day').classList.toggle('active', isDay);
+  document.getElementById('mode-active').classList.toggle('active', light4kOn);
+  document.getElementById('mode-night').classList.toggle('active', light3kOn);
+  btnWalkDay.classList.toggle('active', isDay);
+  btnWalk4k.classList.toggle('active', light4kOn);
+  btnWalk3k.classList.toggle('active', light3kOn);
+
+  if (lightingStatusEl) {
+    if (light4kOn && light3kOn) lightingStatusEl.textContent = 'Both 4000K + 3000K ON simultaneously';
+    else if (light4kOn) lightingStatusEl.textContent = '4000K Only · click 3000K to combine both';
+    else if (light3kOn) lightingStatusEl.textContent = '3000K Only · click 4000K to combine both';
+    else lightingStatusEl.textContent = 'Floor 42 Daylight · click 4000K or 3000K';
+  }
+
+  activeLightsGroup.visible = light4kOn;
+  nightLightsGroup.visible = light3kOn;
   scene.background.set(isIndoor ? 0x0B0D12 : 0x1A202C);
   skyDomeMat.map = isIndoor ? skyNightTex : skyDayTex;
   skyDomeMat.needsUpdate = true;
-  // Two-Kelvin Aqara Scenes: 4000K Active & Task ON in Active; Unified 3000K Mood & Accents ON in Evening (COBs OFF)
-  cobCore4000Mat.emissiveIntensity = isActive ? 2.35 : 0.08;
-  underCabGlowMat.emissiveIntensity = isActive ? 2.10 : 0.12;
-  cobCore3000Mat.emissiveIntensity = isEvening ? 2.20 : 0.10;
-  washLipMat.emissiveIntensity = isEvening ? 2.05 : 0.06;
-  MAT.lampShade.emissiveIntensity = isEvening ? 1.45 : 0.0;
-  MAT.mirrorHalo4000.color.setHex(isActive ? 0xF3F8FF : 0x7A828E);
-  MAT.coveGlow.color.setHex(isEvening ? 0xFFDFAA : 0x8C7E6A);
+
+  // Independent 4000K & 3000K emissive circuits
+  cobCore4000Mat.emissiveIntensity = light4kOn ? 2.35 : 0.08;
+  underCabGlowMat.emissiveIntensity = light4kOn ? 2.10 : 0.12;
+  cobCore3000Mat.emissiveIntensity = light3kOn ? 2.20 : 0.10;
+  washLipMat.emissiveIntensity = light3kOn ? 2.05 : 0.06;
+  MAT.lampShade.emissiveIntensity = light3kOn ? 1.45 : 0.0;
+  MAT.mirrorHalo4000.color.setHex(light4kOn ? 0xF3F8FF : 0x7A828E);
+  MAT.coveGlow.color.setHex(light3kOn ? 0xFFDFAA : 0x8C7E6A);
   applyLightingIntensities();
 }
-setLighting('active');
-document.getElementById('mode-day').onclick = () => setLighting('day');
-document.getElementById('mode-active').onclick = () => setLighting('active');
-document.getElementById('mode-night').onclick = () => setLighting('evening');
+
+function cycleLightingPreset() {
+  if (light4kOn && !light3kOn) setLightingState(false, true);        // 4K -> 3K
+  else if (!light4kOn && light3kOn) setLightingState(true, true);    // 3K -> 4K+3K
+  else if (light4kOn && light3kOn) setLightingState(false, false);   // 4K+3K -> Day
+  else setLightingState(true, false);                                // Day -> 4K
+}
+
+setLightingState(true, false);
+document.getElementById('mode-day').onclick = e => { e.currentTarget.blur(); setLightingState(false, false); };
+document.getElementById('mode-active').onclick = e => { e.currentTarget.blur(); setLightingState(!light4kOn, light3kOn); };
+document.getElementById('mode-night').onclick = e => { e.currentTarget.blur(); setLightingState(light4kOn, !light3kOn); };
 
 let preRcpWallMode = 'cut';
 document.getElementById('chk-furn').onchange = e => furnGroup.visible = e.target.checked;
@@ -4533,7 +4654,7 @@ renderer.domElement.addEventListener('pointermove', e => {
     const dx = e.clientX - walkLastPtr.x;
     const dy = e.clientY - walkLastPtr.y;
     walkLastPtr = { x: e.clientX, y: e.clientY };
-    walkGlide = null;
+    interruptWalkGlide();
     const sens = e.pointerType === 'touch' ? 0.0054 : 0.0042;
     walkYawTarget += dx * sens;
     walkPitchTarget = Math.max(-1.05, Math.min(1.05, walkPitchTarget + dy * (sens * 0.82)));
