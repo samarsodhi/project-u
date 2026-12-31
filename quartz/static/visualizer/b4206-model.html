@@ -63,6 +63,13 @@
   }
   .btn:hover { background: rgba(255,255,255,0.1); border-color: rgba(255,255,255,0.24); }
   .btn.active { background: var(--accent-dim); border-color: var(--accent); color: #f8dfa0; font-weight: 600; }
+  .hud-ext-link {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    margin-top: 7px; padding: 7px 9px; border-radius: 8px; text-decoration: none;
+    background: rgba(212, 168, 83, 0.14); border: 1px solid rgba(212, 168, 83, 0.45);
+    color: #f8dfa0; font-size: 11.5px; font-weight: 600; transition: all 0.15s ease;
+  }
+  .hud-ext-link:hover { background: rgba(212, 168, 83, 0.26); border-color: var(--accent); color: #fff; }
 
   .room-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 5px; }
   .room-btn {
@@ -408,6 +415,7 @@
         <button class="btn" id="mode-night" title="Toggle 3000K Lamps, Gimbals & Accents (Can combine with 4000K)">✨ 3000K</button>
       </div>
       <div class="mood-hint" id="lighting-status">4000K Active · click 3000K to combine both</div>
+      <a class="hud-ext-link" href="b4206-switching-simulator.html" target="_blank" rel="noopener noreferrer" title="Test all 18 switchboards, wiring arcs &amp; dimming scenes">⚡ Switching &amp; Circuits Simulator ↗</a>
     </div>
 
     <div>

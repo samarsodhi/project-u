@@ -30,7 +30,7 @@ const DrawingsLink: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
         <span>Plans & Drawings</span>
       </a>
       <a
-        href="https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24"
+        href="https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=25"
         target="_blank"
         rel="noopener noreferrer"
         class="drawings-link-btn"
@@ -51,6 +51,27 @@ const DrawingsLink: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
           <line x1="12" y1="22.08" x2="12" y2="12" />
         </svg>
         <span>Interactive Model</span>
+      </a>
+      <a
+        href="https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="drawings-link-btn"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="13"
+          height="13"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+        >
+          <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2" />
+        </svg>
+        <span>Switching Simulator</span>
       </a>
     </div>
   )

@@ -12,7 +12,7 @@ status: evergreen
 
 This site hosts the architectural specifications, verified product recommendations, and high-rise engineering protocols for the apartment fit-out.
 
-> **On-the-Road Field Guides:** **[[shop-visit-playbook|Shop Visit & Sourcing Playbook]]** (unified Wave 1 + Wave 2 Hyderabad shop routes, quantities, GST-inclusive budgets, online BIFL+ art & walk-away rules) · **[[finalized-purchases|Finalized Purchases]]** (locked appliances & site clearances) · **[Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)**
+> **On-the-Road Field Guides:** **[[shop-visit-playbook|Shop Visit & Sourcing Playbook]]** (unified Wave 1 + Wave 2 Hyderabad shop routes, quantities, GST-inclusive budgets, online BIFL+ art & walk-away rules) · **[[finalized-purchases|Finalized Purchases]]** (locked appliances & site clearances) · **[Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=25)** · **[Switching Simulator](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25)**
 
 ---
 
@@ -62,4 +62,5 @@ Building envelope resilience, indoor environmental quality, and child safety:
 Permanent cultural heritage and final aesthetic curation:
 
 * **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, Floor-42 ballasted planters, and museum-grade UV glazing.
-* **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.
+* **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=25)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.
+* **[Interactive Switching & Lighting Simulator (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25)** — Interactive floor plan of all 18 builder switchboards, Panasonic rockers, 2-way links, and Shelly dimming scenes.

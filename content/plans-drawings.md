@@ -4,7 +4,7 @@ aliases: [u-drawings, builder-drawings, mep-drawings, floor-plans, drawings, b42
 tags: [u-setup, architecture, mep, hvac, electrical, plumbing, drawings]
 status: evergreen
 created: 2026-10-18
-updated: 2026-12-30
+updated: 2026-12-31
 ---
 
 [[index|← Back to Home Overview]] · [[gotchas-and-tips|Gotchas & Field Protips]]
@@ -19,7 +19,8 @@ Definitive Good-For-Construction (GFC) engineering records for Unit B-6 (B4206, 
 
 | Discipline | Drawing Title | Source File (Vector PDF) | High-Res Preview (PNG / JPG) | Sheet Size & Scale | GFC Date | Key Focus |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Interactive 2D/3D Model** | Unit B4206 Live 3D Visualizer | [Open Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=24) | — | Interactive (Three.js) | 2026-12-25 | True-scale rooms, Homz finishes, Daylight / 4000K Active / 3000K Evening lighting, click-to-inspect |
+| **Interactive 2D/3D Model** | Unit B4206 Live 3D Visualizer | [Open Interactive 2D/3D Model](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=25) | — | Interactive (Three.js) | 2026-12-25 | True-scale rooms, Homz finishes, Daylight / 4000K Active / 3000K Evening lighting, click-to-inspect |
+| **Interactive Switching Simulator** | Unit B4206 Lighting & Switchboard Simulator | [Open Interactive Switching Simulator](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25) | [b4206-switching-map.png](assets/decor/b4206-switching-map.png) | Interactive (SVG) | 2026-12-31 | 18 builder switchboards, Panasonic rockers, Shelly dimming, 2-way links, live room lux & Day-1 scenes |
 | **Brochure Floor Plan (2880 SFT)** | Sumadhura Olympus 2880 Plan | — | [house-plan-2880.jpeg](assets/builder-drawings/house-plan-2880.jpeg) | JPEG (High-Res) | 2021 | Marketing layout with furniture circulation |
 | **Architectural GFC Plan** | 100-TOWER-A&B TYPICAL PLANS | [floor-b6.pdf](assets/builder-drawings/floor-b6.pdf) | [floor-b6.png](assets/builder-drawings/floor-b6.png) | A3 (ZWCAD) | 2024-04-19 | Clear room mm dimensions, doors, windows, balconies |
 | **HVAC (VRV Layout)** | MEP DRAWING TOWER-B FLOOR PLAN | [hvac-b6.pdf](assets/builder-drawings/hvac-b6.pdf) | [hvac-b6.png](assets/builder-drawings/hvac-b6.png) | A3 (AutoCAD) | 2023-08-24 | 10 HP Daikin VRV, 7 IDUs, copper sizes, condensate drains |

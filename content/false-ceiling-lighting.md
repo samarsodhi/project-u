@@ -79,6 +79,8 @@ Mount `24V 3000K` COB tape strictly inside screw-mounted anodized `16×16 mm` `6
 ### Switching, Circuit Legs & Day-1 Electrician Schedule (`electrical-b6` Verified)
 *Day-1 smart scope covers the Social Spine and Kitchen (`4× Aqara T2` + `4× Aqara T1` = `12` channels) plus `3× Shelly Dimmer Gen3` (`+1` spare) for Dining Pendant and L/R MBR sconces. All 4 bedrooms and Puja Walk-In stay pure mechanical Panasonic switches on Day 1 (neutrals + deleted `2M` fan-regulator blank pockets parked for future upgrade). Rescue all 3 builder `2M` Foot Lamp (`FL`) boxes (MBR Entry, BR-01 Entry, Lobby) with warm `1W–2W 3000K` louvered step lights.*
 
+[**Open Interactive Switching & Lighting Simulator**](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25) *(click any room, switchboard, or rocker to test Day-1 scenes, 2-way links, and Shelly dimming).*
+
 ![Unit B4206 False Ceiling Switching, Circuit Legs & Smart Relay Map](assets/decor/b4206-switching-map.png)
 
 | Builder Board | Day-1 Hardware | Switch Slots (S1 = Closest to Door) & Box Cavity Note |
