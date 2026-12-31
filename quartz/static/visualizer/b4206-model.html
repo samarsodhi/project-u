@@ -109,8 +109,17 @@
 
   /* Best-in-Class Virtual Walkthrough Top Bar, Room Picker, Dock, Portals & Mini-Map */
   body.walking #palette,
-  body.walking #zoom-bar,
-  body.walking #hud-toggle { display: none !important; }
+  body.walking #zoom-bar { display: none !important; }
+  body.walking #hud { top: 62px; bottom: 20px; z-index: 27; }
+  body.walking #hud-toggle {
+    top: 14px; left: 132px; height: 40px; padding: 0 13px; border-radius: 12px;
+    border-color: rgba(212, 168, 83, 0.45); color: #f8dfa0; z-index: 29;
+    align-items: center; gap: 5px; box-shadow: 0 12px 30px rgba(0,0,0,0.48);
+  }
+  body.walking #hud.collapsed + #hud-toggle { display: inline-flex; }
+  body.walking #walk-pad { transition: left 0.25s ease; }
+  body.walking.walk-hud-open #walk-pad { left: 304px; }
+  body.walking.walk-hud-open #inspector { left: 304px; }
 
   #walk-exit-btn {
     position: fixed; top: 14px; left: 14px; z-index: 29;
@@ -431,7 +440,7 @@
     </div>
   </div>
 </aside>
-<button id="hud-toggle">☰ B4206 Controls</button>
+<button id="hud-toggle" title="Open Options, Lighting & Layers (H)">⚙ Options</button>
 
 <div id="zoom-bar" title="Easy Room Zoom & Virtual Walkthrough Controls">
   <button class="z-btn sq" id="btn-zoom-out" title="Zoom Out (-)">−</button>
@@ -3573,6 +3582,8 @@ let walkEyeY = WALK_EYE_STAND;
 let walkFovWide = true;
 let walkCustomFov = null;
 let walkHudWasOpen = false;
+let preWalkCeilingChecked = false;
+let preWalkLabelsChecked = false;
 let mmVisible = window.innerWidth >= 1024;
 let autoTour = { active: false, phase: 'glide', timer: 0, baseYaw: 0 };
 let toastTimer = null;
@@ -3929,6 +3940,12 @@ function enterWalkMode(startPos = null, lookAtPos = null) {
   controls.enabled = false;
   orthoControls.enabled = false;
   setWallMode('full');
+  if (!wasWalking) {
+    preWalkCeilingChecked = document.getElementById('chk-ceiling').checked;
+    preWalkLabelsChecked = document.getElementById('chk-labels').checked;
+  }
+  document.getElementById('chk-ceiling').checked = true;
+  document.getElementById('chk-labels').checked = false;
   ceilingSlabsGroup.visible = true;
   ceilingFixturesGroup.visible = true;
   skyDome.visible = true;
@@ -3943,7 +3960,9 @@ function enterWalkMode(startPos = null, lookAtPos = null) {
   labelsLayer.style.display = 'none';
   if (!wasWalking) {
     walkHudWasOpen = !hud.classList.contains('collapsed');
-    hud.classList.add('collapsed');
+    if (window.innerWidth < 1024) hud.classList.add('collapsed');
+    else hud.classList.remove('collapsed');
+    syncWalkHudClass();
     showWalkToast();
   }
 
@@ -3993,8 +4012,10 @@ function exitWalkMode(returnToOverview = false) {
   walkMarker.visible = false;
   clickRipple.visible = false;
   waypointGroup.visible = false;
+  document.getElementById('chk-ceiling').checked = preWalkCeilingChecked;
+  document.getElementById('chk-labels').checked = preWalkLabelsChecked;
   ceilingSlabsGroup.visible = false;
-  ceilingFixturesGroup.visible = document.getElementById('chk-ceiling').checked;
+  ceilingFixturesGroup.visible = preWalkCeilingChecked;
   skyDome.visible = false;
   applyLightingIntensities();
   wpTooltipEl.style.display = 'none';
@@ -4018,6 +4039,7 @@ function exitWalkMode(returnToOverview = false) {
   document.getElementById('minimap-wrap').classList.remove('show');
   document.getElementById('insp-actions').classList.remove('show');
   if (walkHudWasOpen) hud.classList.remove('collapsed');
+  document.body.classList.remove('walk-hud-open');
   renderer.domElement.style.cursor = 'default';
   if (document.getElementById('chk-labels').checked) labelsLayer.style.display = 'block';
 
@@ -4404,6 +4426,7 @@ window.addEventListener('keydown', e => {
     else if (e.key === '3') setLightingState(light4kOn, !light3kOn);
     else if (k === 'l') cycleLightingPreset();
     else if (k === 'm') setMinimapVisible(!mmVisible);
+    else if (k === 'h') { hud.classList.toggle('collapsed'); syncWalkHudClass(); }
     else if (k === 'c') btnEyeHeight.click();
     else if (k === 'f') btnFovToggle.click();
     else if (e.key === 'Escape') {
@@ -4561,26 +4584,33 @@ document.getElementById('mode-active').onclick = e => { e.currentTarget.blur(); 
 document.getElementById('mode-night').onclick = e => { e.currentTarget.blur(); setLightingState(light4kOn, !light3kOn); };
 
 let preRcpWallMode = 'cut';
-document.getElementById('chk-furn').onchange = e => furnGroup.visible = e.target.checked;
-document.getElementById('chk-decor').onchange = e => decorGroup.visible = e.target.checked;
-document.getElementById('chk-curtains').onchange = e => curtainGroup.visible = e.target.checked;
-document.getElementById('chk-labels').onchange = e => { if (!walkMode) labelsLayer.style.display = e.target.checked ? 'block' : 'none'; };
-document.getElementById('chk-paths').onchange = e => pathGroup.visible = e.target.checked;
+document.getElementById('chk-furn').onchange = e => { furnGroup.visible = e.target.checked; e.target.blur(); };
+document.getElementById('chk-decor').onchange = e => { decorGroup.visible = e.target.checked; e.target.blur(); };
+document.getElementById('chk-curtains').onchange = e => { curtainGroup.visible = e.target.checked; e.target.blur(); };
+document.getElementById('chk-labels').onchange = e => { labelsLayer.style.display = e.target.checked ? 'block' : 'none'; e.target.blur(); };
+document.getElementById('chk-paths').onchange = e => { pathGroup.visible = e.target.checked; e.target.blur(); };
 document.getElementById('chk-ceiling').onchange = e => {
-  if (!walkMode) {
-    const show = e.target.checked;
+  const show = e.target.checked;
+  if (walkMode) {
+    ceilingSlabsGroup.visible = show;
+    ceilingFixturesGroup.visible = show;
+  } else {
     ceilingFixturesGroup.visible = show;
     if (!isOrtho2D) {
       if (show && currentWallMode === 'cut') { preRcpWallMode = currentWallMode; setWallMode('full'); }
       else if (!show && currentWallMode === 'full' && preRcpWallMode === 'cut') setWallMode('cut');
     }
   }
+  e.target.blur();
 };
-document.getElementById('chk-grilles').onchange = e => grilleGroup.visible = e.target.checked;
+document.getElementById('chk-grilles').onchange = e => { grilleGroup.visible = e.target.checked; e.target.blur(); };
 
 const hud = document.getElementById('hud');
-document.getElementById('btn-collapse').onclick = () => hud.classList.add('collapsed');
-document.getElementById('hud-toggle').onclick = () => hud.classList.remove('collapsed');
+function syncWalkHudClass() {
+  document.body.classList.toggle('walk-hud-open', walkMode && !hud.classList.contains('collapsed'));
+}
+document.getElementById('btn-collapse').onclick = e => { hud.classList.add('collapsed'); syncWalkHudClass(); e.currentTarget.blur(); };
+document.getElementById('hud-toggle').onclick = e => { hud.classList.remove('collapsed'); syncWalkHudClass(); e.currentTarget.blur(); };
 
 const raycaster = new THREE.Raycaster();
 const mouse = new THREE.Vector2();
@@ -5067,7 +5097,7 @@ function animate() {
   }
 
   const activeCam = getActiveCamera();
-  if (!walkMode && labelsLayer.style.display !== 'none') {
+  if (labelsLayer.style.display !== 'none') {
     labelEls.forEach(({ el, pos }) => {
       const v = pos.clone().project(activeCam);
       if (v.z > 1) { el.style.opacity = '0'; el.style.pointerEvents = 'none'; return; }
