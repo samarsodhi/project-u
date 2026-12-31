@@ -1746,7 +1746,6 @@ addBox(furnGroup, 2.30, 0.40, 0.94, 7.05, 0.25, 6.94, MAT.fabricOat, {
   meta: 'Budget: ₹85k–₹95k · Washable slipcovers'
 });
 addBox(furnGroup, 2.30, 0.42, 0.20, 7.05, 0.62, 7.33, MAT.fabricOat);
-addFloorLamp(5.65, 7.05, 'Orange Tree Ayra Brass & White Dome Floor Lamp', 'Slim soft-brass stem + white dome shade beside South-wall family sofa on Aqara T1 outlet.', 'Budget: ₹12,399');
 addBox(furnGroup, 1.05, 0.40, 0.68, 7.05, 0.20, 5.72, MAT.fabricSand, {
   tag: 'LIVING · OTTOMAN', title: 'Orange Tree Upholstered Storage Ottoman',
   desc: 'Solid wood frame with hidden toy storage and child-safe padded rim in front of South-wall family sofa.',
@@ -2072,8 +2071,7 @@ const serigraphMeta = {
     meta: '1,300mm AFF · ₹2,056 ea'
   });
 });
-// Master Ambient Corner Floor Lamp + Coway Purifier
-addFloorLamp(3.68, 11.12, 'Orange Tree Ayra Brass Corner Floor Lamp', 'Soft 3000K evening wind-down light for co-sleeping years on Aqara T1 outlet.', 'Budget: ₹12,399');
+// Master Coway Purifier (standing corner floor lamp removed; evening wind-down via dimmed EGLO SERAS sconces)
 addCowayPurifier(3.68, 9.65, 'MASTER SUITE');
 
 // South Wall 4-Door Wardrobe (exact 1,880 mm flush West wall x=0.07..1.95, 20-Dec 2D pp. 14–15)
@@ -2252,13 +2250,12 @@ addBox(decorGroup, 0.14, 0.03, 0.14, 7.72, 0.565, 0.24, MAT.offWhite, {
 addBox(decorGroup, 0.02, 0.44, 0.02, 7.72, 0.79, 0.24, MAT.brass);
 addBox(decorGroup, 0.12, 0.10, 0.12, 7.78, 0.99, 0.28, MAT.lampShade);
 
-// NW Reading Nook: KOMPISHÄNG Pouffe + IKEA RÖDFLIK Reading Floor Lamp
+// NW Reading Nook: KOMPISHÄNG Pouffe (wall-mounted NW reading sconce; standing floor lamp removed)
 addBox(furnGroup, 0.80, 0.36, 0.68, 6.55, 0.18, 0.52, MAT.fabricSand, {
   tag: 'BR-02 KABIR · READING NOOK', title: 'IKEA KOMPISHÄNG Pocket-Spring Pouffe / Sleeper',
   desc: 'Tri-fold 80×68 cm reading pouffe by North window; preserves 900mm clear walk to NW washroom.',
   meta: 'Budget: ₹12,990'
 });
-addFloorLamp(6.04, 0.34, 'IKEA RÖDFLIK Light-Beige Floor Reading Lamp', '25 cm Ø slim base + rotatable light-beige enameled shade with brass accents, 3000K CRI 90+ (Non-standing wall option: Whispering Homes Nordic Wall Light LA-WL-07-127, ₹3,399).', 'Leaves 650mm clear on NW path · ₹8,980');
 
 // South Daybed + Henka Wall Sconce + South Wall 3D World Map (Alpha-keyed wood continents direct on Misty Breeze paint!) + Coway
 addBox(furnGroup, 1.95, 0.40, 0.96, 7.55, 0.20, 3.18, MAT.oakLight, {
@@ -2525,11 +2522,10 @@ const eveningPoints = [
   [1.80, 2.05, 4.69, 0xFFDBA4, 2.15, 4.4],    // Drawing South 2× 7W 36D 3000K Honeycomb Gimbals on Persian Carpet
   [0.67, 2.02, 4.83, 0xFFD99E, 2.05, 5.2],    // Drawing SW Corner Pierced Brass Pendant (4–5W 3000K filament)
   [7.24, 2.25, 4.40, 0xFFDBA4, 2.35, 5.8],    // Living North 2× 7W 36D 3000K Art Gimbals on N550 line (W2450 & W3725)
-  [5.20, 1.45, 6.50, 0xFFDEA8, 2.00, 6.4],    // Living 3000K Ayra Floor Lamp
   [12.44, 1.65, 5.65, 0xFFDCA6, 3.05, 7.6],   // Dining Rigid-Rod 3000K Pendant (dimmed, 850–950mm above table)
-  [2.15, 1.45, 9.55, 0xFFDEA8, 2.20, 6.2],    // MBR 2× 3000K Dimmed Sconces + 3000K Corner Floor Lamp
+  [2.15, 1.45, 9.55, 0xFFDEA8, 2.20, 6.2],    // MBR 2× 3000K Dimmed Sconces (15–20% evening wind-down)
   [8.15, 1.55, 9.95, 0xFFDEA8, 2.00, 5.8],    // BR-01 3000K Bookshelf LED + 3000K Ayra Reading Floor Lamp
-  [7.40, 1.50, 2.10, 0xFFDEA8, 1.95, 5.8],    // BR-02 3000K Niche LED + 3000K Henka / RÖDFLIK Lamps
+  [7.40, 1.50, 2.10, 0xFFDEA8, 1.95, 5.8],    // BR-02 3000K Niche LED + 3000K Henka / NW Wall Sconce
   [13.85, 2.45, 1.88, 0xFFD9A0, 2.85, 7.4],   // BR-03 Gurudwara ~7m East+North 3000K Wash (sole 75W 24V IP67 driver) + 3000K Glass Bay
   [10.77, 1.85, 3.18, 0xFFDEA8, 1.75, 4.6],   // Common Vanity Lobby 3000K CRI 95+ Arch Mirror Halo (Evening Feature)
   [15.15, 2.25, 5.03, 0xFFDEA8, 1.65, 5.2],   // East Sit-Out 2× 6W–9W 3000K IP65 Surface Ceiling Lights
