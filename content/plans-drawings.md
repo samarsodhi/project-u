@@ -7,7 +7,7 @@ created: 2026-10-18
 updated: 2027-01-01
 ---
 
-[[index|← Back to Home Overview]] · [[gotchas-and-tips|Gotchas & Field Protips]]
+[[index|← Back to Home Overview]] · [[electrical-switching|Electrical & Switching]] · [[gotchas-and-tips|Gotchas & Field Protips]]
 
 # Plans & Drawings
 

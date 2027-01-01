@@ -30,6 +30,7 @@ const explorerConfig = {
       "kitchen-countertop-backsplash-guide": 31,
       "bathrooms": 40,
       "false-ceiling-lighting": 45,
+      "electrical-switching": 47,
       "lighting-ambience": 50,
       "smart-home-automation": 60,
       "wifi-internet": 70,

@@ -27,7 +27,8 @@ Pre-ceiling and pre-flooring infrastructure. Failure to sequence these before ar
 * **[[finalized-purchases|Finalized Purchases]]** — Committed major appliances, AV envelope (₹4.59L), dedicated 16A radials, and joinery clearances.
 * **[[bathrooms|Bathrooms]]** — 10L/15L horizontal geysers, SS304 flanged curtain rods, floor threshold water bars, silent exhaust CFM, and insect mesh.
 * **[[lighting-ambience|Lighting & Ambience]]** — Architectural CRI 95+ COB spots, 3000K CCT zoning, remote driver enclosures, and 24V dot-free mirror halos.
-* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 47× 12W 3000K wide-beam deep COBs, 4× 7W 36° art gimbals, 3000K Kitchen under-cabinet lighting, 4× BLDC fans (3 bedrooms + 900 mm Kitchen), BR-03 ~7 m 2700K wash, and zero tracks, pelmet LEDs, or hatches.
+* **[[false-ceiling-lighting|False Ceiling Lighting]]** — 47× 12W 4000K wide-beam deep COBs, 4× 7W 36° 3000K art gimbals, 4000K Kitchen under-cabinet lighting, pelmet cutouts, 4× BLDC fans (3 bedrooms + 900 mm Kitchen), BR-03 ~7 m 3000K wash, and zero tracks, pelmet LEDs, or hatches.
+* **[[electrical-switching|Electrical & Switching]]** — All 21 audited switchboards (`electrical-b6`), 2-leg vs. 1-leg circuit rationale, `Shelly Gen4` boxes, Dining+Kitchen same-phase DB lock, `16A` power allocation, and Panasonic switchgear BOM.
 * **[[smart-home-automation|Smart Home & Automation]]** — In-wall Zigbee 3.0 relays, 50mm deep backboxes, neutral line runs, and BLDC fan regulator bypass.
 * **[[wifi-internet|Wi-Fi & Internet]]** — Owned GL.iNet Flint 2 + Beryl AX wired AP over in-wall Cat6, OpenWrt gateway, and DC UPS backup.
 
@@ -63,4 +64,4 @@ Permanent cultural heritage and final aesthetic curation:
 
 * **[[art-wall-decor|Art & Wall Decor]]** — GI-tagged Swamimalai Chola bronzes, Persian wall carpet, Floor-42 ballasted planters, and museum-grade UV glazing.
 * **[Interactive 2D/3D Architectural Model (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-model.html?v=25)** — Full-scale 2D blueprint, 3D dollhouse, and first-person walkthrough of Unit B4206.
-* **[Interactive Switching & Lighting Simulator (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25)** — Interactive floor plan of all 18 builder switchboards, Panasonic rockers, 2-way links, and Shelly dimming scenes.
+* **[Interactive Switching & Lighting Simulator (Unit B4206)](https://samarsodhi.github.io/project-u/static/visualizer/b4206-switching-simulator.html?v=25)** — Interactive floor plan of all 21 audited switchboards, Panasonic rockers, 2-way links, and Shelly + WiZ scenes.
