@@ -1590,11 +1590,11 @@ addBox(decorGroup, 0.185, 0.16, 0.26, 0.30, 0.65, 1.88, MAT.offWhite, {
   desc: 'Standalone spatial music speaker in Drawing Room (not paired as TV surround so Bluetooth/line-in stay enabled).',
   meta: 'Owned · Multi-room sync with Arc Ultra'
 });
-// Aqara Hub M3 (Ethernet RJ-45 LAN 1 PoE/USB-C Zigbee 3.0 + Matter + Thread Border Router) on TV Console
+// Smart-Home Hub Bay (Day-1: Owned Echo Dot Matter-over-Wi-Fi + Flint 2 + Tapo H200 in Linen DC-UPS; Phase-2 optional HA Green)
 addBox(decorGroup, 0.105, 0.032, 0.105, 0.30, 0.586, 2.18, MAT.darkMetal, {
-  tag: 'SMART HOME · PRIMARY ZIGBEE 3.0 & MATTER BRIDGE', title: 'Aqara Hub M3 (Wired Ethernet LAN 1 + Zigbee 3.0 / Thread / IR)',
-  desc: 'Hardwired to TV wall RJ-45 Cat6 port (LAN 1 from Flint 2) to eliminate Wi-Fi jitter. Bridges 100% of in-wall Aqara T1/T2 relays, A100 door lock, smoke/gas/water sensors, and curtain motor locally over Matter.',
-  meta: 'Budget: ₹14,500 · Tier 1 Recommended'
+  tag: 'SMART HOME · DAY-1 MATTER CONTROLLER (OWNED ECHO DOT)', title: 'Matter-over-Wi-Fi Control (Owned Echo Dot + Flint 2 DC-UPS)',
+  desc: 'Eliminates proprietary Aqara Hub M3. Runs 10 active Shelly Gen4 in-wall relays (6× 2PM + 4× 1PM Mini, Normal Mode) & 4× Philips WiZ Matter mood legs locally over Wi-Fi; Tapo H200 Sub-GHz leak hub sits on Linen DC-UPS (Home Assistant Green deferred to Phase 2).',
+  meta: 'Day-1 Cash: ₹0 (Owned Echo Dot + Flint 2)'
 });
 // Wall-Mounted Nataraja Relief on West Limewash Wall (centered at z=4.38m between TV Console z=3.85 & SW Vase z=4.90)
 // Exact 20" (508mm Ø = 0.254m radius) Thanjavur relief plate proportions per art-wall-decor.md
@@ -1804,7 +1804,7 @@ addDiningChair(13.53, 5.65, -Math.PI / 2);    // East end chair
 // Over-Table Rigid-Rod / Stem-Mounted Dining Pendant (900mm above 750mm tabletop = 1650mm AFF, 800mm bar with twin rigid stems at x=12.20 & 12.68 clearing 1.32 TR cassette East edge x=12.035 by 165mm)
 addBox(decorGroup, 0.80, 0.055, 0.12, 12.44, 1.65, 5.65, MAT.cpTeak, {
   tag: 'DINING · RIGID-ROD PENDANT (3000K · 850–950mm ABOVE TABLE)', title: 'Shorter Rigid-Rod Dining Pendant (3000K, <=850–900 mm Bar or Compact Cluster)',
-  desc: 'Shorter rigid-rod / stem-mounted linear wood & brass chandelier (<=850–900 mm bar or compact cluster) hung 850–950mm above tabletop (~1,600–1,700mm AFF) on direct RCC slab drop so it never sways in the 1.32 TR Dining cassette airflow; shaded >=2,000 lm 3000K CRI 90+ dimmable E27 bulbs on Shelly Dimmer Gen3 (bridges 4000K ceilings cleanly and dims warm for evening dinners).',
+  desc: 'Shorter rigid-rod / stem-mounted linear wood & brass chandelier (<=850–900 mm bar or compact cluster) hung 850–950mm above tabletop (~1,600–1,700mm AFF) on direct RCC slab drop so it never sways in the 1.32 TR Dining cassette airflow; shaded >=2,000 lm 3000K CRI 90+ Philips WiZ Matter E27 bulbs (Last State 45%) behind DN 8M Shelly 2PM Gen4 ch2 in Normal Relay Mode (bridges 4000K ceilings cleanly and dims warm for evening dinners).',
   meta: '3000K CRI >=90 · Rigid Downrods · Dimmed Circuit'
 });
 [-0.28, 0, 0.28].forEach(dx => {
@@ -2439,7 +2439,7 @@ function addBathSet(cx, cz, isMaster, bathName, winPos, isBR03 = false) {
       tag: `${bathName} · 150MM EXHAUST & SS304 MESH`,
       title: 'Cata B-15 Plus / X-Mart 15 (150mm) Exhaust Fan + Phifer SS304 Mesh',
       desc: 'Native 148mm circular spigot for builder Ø150mm round cutout (320 m³/h, 41 dB, integrated mechanical backdraft shutter, ₹4,800–₹5,800) paired with Phifer SeeVue black-oxidized SS304 insect mesh (₹450–₹650/sq ft).',
-      meta: 'Tier 1 Recommended · Wired to Aqara T1 relay'
+      meta: 'Tier 1 Recommended · Pure mechanical switch (split exhaust from light)'
     });
   }
 }
